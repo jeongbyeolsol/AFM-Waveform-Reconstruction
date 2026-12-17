@@ -1,0 +1,47 @@
+{
+  "split_hash_equal": true,
+  "test_subset_hash_equal": true,
+  "validation_subset_hash_equal": true,
+  "counts_equal": true,
+  "normalization_equal": true,
+  "train_budgets_equal": true,
+  "init_decoder_hash_equal": true,
+  "batch_order_equal_every_epoch": true,
+  "optimizer_updates_equal": true,
+  "teacher_forced_only": true,
+  "n_test_waveforms_equal": true,
+  "noise_arms": [
+    "S2",
+    "S3"
+  ],
+  "train_noise_matched": true,
+  "val_noise_bank_matched": true,
+  "eval_noise_bank_matched": true,
+  "eval_draws_equal": true,
+  "deterministic_arms_draw_nothing": true,
+  "hard_dc_exact": true,
+  "metrics_finite": true,
+  "param_counts": {
+    "P0": 428356,
+    "S0": 428356,
+    "S1": 428356,
+    "S2": 428356,
+    "S3": 428357
+  },
+  "param_counts_consistent": true,
+  "learned_schedule": {
+    "S3": {
+      "alpha_init": 1.0,
+      "alpha_best_epoch": 1.0023120641708374,
+      "alpha_last": 1.0023120641708374,
+      "alpha_loaded_for_eval": 1.0023120641708374,
+      "best_equals_loaded": true,
+      "schedule_moved": true
+    }
+  },
+  "learned_alpha_checkpoint_consistent": true,
+  "best_epoch_is_min_validation": true,
+  "schedule_note": "S3: alpha MOVED (init 1.000000 -> best-epoch 1.002312, last 1.002312)",
+  "all_invariants_pass": true,
+  "note": "Invariant checks only; a lack of improvement is not a failure. Single training seed: noise-draw spread is not training-seed variance. Exploratory / in-file evaluation."
+}

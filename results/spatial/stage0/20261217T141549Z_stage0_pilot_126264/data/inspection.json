@@ -1,0 +1,395 @@
+{
+  "source": "nhf",
+  "file": "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf",
+  "inspection": {
+    "path": "<DATA_ROOT>/Polzmer_WMNMA/fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf",
+    "name": "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf",
+    "stem": "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08",
+    "signal_id": "fast_in_deflection_16bit",
+    "warnings": [],
+    "segments": {
+      "scan_forward": {
+        "group": "/group_0000/subgroup_0000",
+        "segment_name": "Forward",
+        "dataset": "/group_0000/subgroup_0000/dataset_0018",
+        "shape": [
+          160432128
+        ],
+        "dtype": "int16",
+        "chunks": [
+          612
+        ],
+        "nx": 512,
+        "ny": 512,
+        "n_positions": 262144,
+        "n_samples": 612,
+        "calibration": {
+          "raw_lo": -32767.0,
+          "raw_hi": 32767.0,
+          "phys_lo": -5.0,
+          "phys_hi": 5.0,
+          "unit": "volt (V)",
+          "slope": 0.00015259254737998596,
+          "offset": 0.0
+        },
+        "signal_name": "Fast In Deflection (16bit)"
+      },
+      "scan_backward": {
+        "group": "/group_0000/subgroup_0001",
+        "segment_name": "Backward",
+        "dataset": "/group_0000/subgroup_0001/dataset_0018",
+        "shape": [
+          160432128
+        ],
+        "dtype": "int16",
+        "chunks": [
+          612
+        ],
+        "nx": 512,
+        "ny": 512,
+        "n_positions": 262144,
+        "n_samples": 612,
+        "calibration": {
+          "raw_lo": -32767.0,
+          "raw_hi": 32767.0,
+          "phys_lo": -5.0,
+          "phys_hi": 5.0,
+          "unit": "volt (V)",
+          "slope": 0.00015259254737998596,
+          "offset": 0.0
+        },
+        "signal_name": "Fast In Deflection (16bit)"
+      }
+    },
+    "deflection_sensitivity_m_per_V": 1.3632758675022217e-07,
+    "deflection_sensitivity_nm_per_V": 136.32758675022217,
+    "spring_constant_N_per_m": 0.28575422641699294,
+    "wavemode_frequency_Hz": 4900.000000000001,
+    "free_wave": {
+      "dataset": "/group_0000/dataset_0000",
+      "length": 612,
+      "dtype": "int16",
+      "calibration": {
+        "raw_lo": -32767.0,
+        "raw_hi": 32767.0,
+        "phys_lo": -6.816379337511108e-07,
+        "phys_hi": 6.816379337511108e-07,
+        "unit": "meter (m)",
+        "slope": 2.0802573740382422e-11,
+        "offset": 0.0
+      }
+    },
+    "n_samples": 612,
+    "nx": 512,
+    "ny": 512
+  },
+  "geometry": {
+    "segments": {
+      "scan_forward": {
+        "horizontal_col": {
+          "distance_nm": {
+            "n": 261632,
+            "min": 42.14118501202807,
+            "p01": 42.3905947755382,
+            "p05": 42.4693799002448,
+            "median": 42.670053526557254,
+            "p95": 43.20329514050183,
+            "p99": 43.671360239562524,
+            "max": 44.154198192766366
+          },
+          "dx_nm": {
+            "n": 261632,
+            "min": 42.141181074708584,
+            "p01": 42.39048029360605,
+            "p05": 42.469307553052204,
+            "median": 42.66997589453604,
+            "p95": 43.20310602514191,
+            "p99": 43.671284529675596,
+            "max": 44.15419781308265
+          },
+          "dy_nm": {
+            "n": 261632,
+            "min": -0.37684388923480583,
+            "p01": -0.1992843133400038,
+            "p05": -0.1407458671110362,
+            "median": 0.0019865032300003804,
+            "p95": 0.14526833190798244,
+            "p99": 0.20600461149912008,
+            "max": 0.43588952778009116
+          },
+          "median_dx_nm": 42.66997589453604,
+          "median_dy_nm": 0.0019865032300003804,
+          "physical_axis": "x",
+          "direction_sign": 1,
+          "cross_ratio": 4.6555058641473375e-05,
+          "spread_ratio": 1.0234662633451366,
+          "n_outliers": 0,
+          "outlier_fraction": 0.0,
+          "outlier_examples": [],
+          "n_nonfinite": 0
+        },
+        "vertical_row": {
+          "distance_nm": {
+            "n": 261632,
+            "min": 38.69153459677738,
+            "p01": 38.90836925858751,
+            "p05": 38.975969200378906,
+            "median": 39.14023051590905,
+            "p95": 39.307529840127806,
+            "p99": 39.38277813459698,
+            "max": 42.373663151357356
+          },
+          "dx_nm": {
+            "n": 261632,
+            "min": -17.001279349531615,
+            "p01": -0.353398701295082,
+            "p05": -0.2011753843484257,
+            "median": 0.0,
+            "p95": 0.19912270894201356,
+            "p99": 0.34338262546858467,
+            "max": 7.211921423118838
+          },
+          "dy_nm": {
+            "n": 261632,
+            "min": 38.56018325135028,
+            "p01": 38.90794811458545,
+            "p05": 38.97553149041464,
+            "median": 39.139481405884,
+            "p95": 39.303727183540104,
+            "p99": 39.37109922923754,
+            "max": 39.631669280508504
+          },
+          "median_dx_nm": 0.0,
+          "median_dy_nm": 39.139481405884,
+          "physical_axis": "y",
+          "direction_sign": 1,
+          "cross_ratio": 0.0,
+          "spread_ratio": 1.0061968878438092,
+          "n_outliers": 0,
+          "outlier_fraction": 0.0,
+          "outlier_examples": [],
+          "n_nonfinite": 0
+        },
+        "pitch_min_nm": 39.139481405884,
+        "row_wrap_distance_nm": {
+          "n": 511,
+          "min": 21793.808852542523,
+          "p01": 21825.99938318179,
+          "p05": 21826.630597818035,
+          "median": 21828.21295495484,
+          "p95": 21830.46020864202,
+          "p99": 21830.771894272868,
+          "max": 21830.987040441596
+        },
+        "row_wrap_over_pitch_min": 556.8241598946216,
+        "corners_nm": {
+          "r0c0": [
+            13866.58399687446,
+            6321.596267812325
+          ],
+          "r0cL": [
+            35660.8103592814,
+            6321.5433930136
+          ],
+          "rLc0": [
+            13832.036357666384,
+            26321.03300412308
+          ],
+          "rLcL": [
+            35662.73968567259,
+            26321.88293164311
+          ]
+        },
+        "examples_center_256_256": [
+          [
+            24786.028891671373,
+            16341.469570935831
+          ],
+          [
+            24828.541439237142,
+            16341.563443779929
+          ],
+          [
+            24786.139687135514,
+            16380.723762336711
+          ]
+        ],
+        "checks": {
+          "orthogonal_axes": true,
+          "horizontal_consistent": true,
+          "vertical_consistent": true,
+          "outliers_small": true,
+          "no_row_wrap_adjacency": true,
+          "finite": true
+        },
+        "ok": true
+      },
+      "scan_backward": {
+        "horizontal_col": {
+          "distance_nm": {
+            "n": 261632,
+            "min": 42.15731682918165,
+            "p01": 42.407611413795465,
+            "p05": 42.48458875110416,
+            "median": 42.67744965135468,
+            "p95": 43.26685449422166,
+            "p99": 43.65366479689435,
+            "max": 44.12659950846706
+          },
+          "dx_nm": {
+            "n": 261632,
+            "min": 42.157278272115946,
+            "p01": 42.407595346590824,
+            "p05": 42.48446229160254,
+            "median": 42.67736477203562,
+            "p95": 43.26665414147501,
+            "p99": 43.653615687860004,
+            "max": 44.126489522452175
+          },
+          "dy_nm": {
+            "n": 261632,
+            "min": -0.43407208865028224,
+            "p01": -0.2001165313956517,
+            "p05": -0.14150665558190667,
+            "median": 0.0002113301306962967,
+            "p95": 0.14176025173846937,
+            "p99": 0.20063682617434098,
+            "max": 0.39641305934401316
+          },
+          "median_dx_nm": 42.67736477203562,
+          "median_dy_nm": 0.0002113301306962967,
+          "physical_axis": "x",
+          "direction_sign": 1,
+          "cross_ratio": 4.9518083373969466e-06,
+          "spread_ratio": 1.0228742615483042,
+          "n_outliers": 0,
+          "outlier_fraction": 0.0,
+          "outlier_examples": [],
+          "n_nonfinite": 0
+        },
+        "vertical_row": {
+          "distance_nm": {
+            "n": 261632,
+            "min": 38.68669402808154,
+            "p01": 38.90829061150985,
+            "p05": 38.97670075139561,
+            "median": 39.139601190655966,
+            "p95": 39.30412629334425,
+            "p99": 39.372786634050804,
+            "max": 44.64798260907947
+          },
+          "dx_nm": {
+            "n": 261632,
+            "min": -2.5761170608802786,
+            "p01": -0.3370493018957859,
+            "p05": -0.19962975181024373,
+            "median": -0.0006785703826608369,
+            "p95": 0.19693620437546996,
+            "p99": 0.3362199380948733,
+            "max": 21.551206860014645
+          },
+          "dy_nm": {
+            "n": 261632,
+            "min": 38.66576378469654,
+            "p01": 38.9058056497212,
+            "p05": 38.97540469233677,
+            "median": 39.13880514946868,
+            "p95": 39.302881863018136,
+            "p99": 39.370380706790456,
+            "max": 39.59088256526229
+          },
+          "median_dx_nm": -0.0006785703826608369,
+          "median_dy_nm": 39.13880514946868,
+          "physical_axis": "y",
+          "direction_sign": 1,
+          "cross_ratio": 1.7337534451279707e-05,
+          "spread_ratio": 1.0059577879258133,
+          "n_outliers": 0,
+          "outlier_fraction": 0.0,
+          "outlier_examples": [],
+          "n_nonfinite": 0
+        },
+        "pitch_min_nm": 39.13880515535105,
+        "row_wrap_distance_nm": {
+          "n": 511,
+          "min": 21795.007515586836,
+          "p01": 21831.82055163515,
+          "p05": 21832.27459478894,
+          "median": 21833.95242703296,
+          "p95": 21836.286279444244,
+          "p99": 21836.512976429727,
+          "max": 21836.74827940535
+        },
+        "row_wrap_over_pitch_min": 556.8644067972276,
+        "corners_nm": {
+          "r0c0": [
+            13870.129791012096,
+            6321.4658771216245
+          ],
+          "r0cL": [
+            35665.13232484168,
+            6321.448040858586
+          ],
+          "rLc0": [
+            13865.998579126039,
+            26321.516992388628
+          ],
+          "rLcL": [
+            35702.65112216839,
+            26321.464836112347
+          ]
+        },
+        "examples_center_256_256": [
+          [
+            24787.822240097554,
+            16340.897331207663
+          ],
+          [
+            24830.491386628288,
+            16340.953756352585
+          ],
+          [
+            24787.879730088305,
+            16380.05046454
+          ]
+        ],
+        "checks": {
+          "orthogonal_axes": true,
+          "horizontal_consistent": true,
+          "vertical_consistent": true,
+          "outliers_small": true,
+          "no_row_wrap_adjacency": true,
+          "finite": true
+        },
+        "ok": true
+      }
+    },
+    "criteria": {
+      "max_fb_offset_pitch": 2.0,
+      "max_axis_cross_ratio": 0.1,
+      "max_spread_ratio": 1.5,
+      "min_wrap_ratio": 10.0,
+      "outlier_tolerance": 0.25,
+      "max_outlier_fraction": 0.01
+    },
+    "segments_same_axes": true,
+    "fb_offset": {
+      "available": true,
+      "pitch_um": 0.039140230515910604,
+      "n": 262144,
+      "median_um": 0.001971906732341676,
+      "p99_um": 0.03349781545169331,
+      "max_um": 0.042370332050442834,
+      "p99_pitch": 0.8558410364516469,
+      "fraction_within_one_pitch": 0.99969482421875
+    },
+    "fb_pairing_ok": true,
+    "geometry_ok": true
+  },
+  "free_wave": {
+    "available": true,
+    "unit_conversion": "f_V = f_nm / sensitivity_nm_per_V",
+    "sensitivity_nm_per_V": 136.32758675022217,
+    "note": "calibration reference available before inference"
+  }
+}

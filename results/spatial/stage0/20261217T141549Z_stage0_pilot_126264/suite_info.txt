@@ -1,0 +1,14 @@
+suite_id=20261217T141549Z_stage0_pilot_126264
+mode=pilot
+skip_tests=0
+started_utc=2026-12-17T14:15:49Z
+git_commit=7c392e773db249ff82edf7006ac6650499be14f1
+git_branch=main
+conda_env=microscopy
+source_content_sha256=882a279c0d896c80f25cf135319635991d92c5821d78be344375d0e749d58de0
+config_sha256=4b3205f45dacb94664e786e44bd0368292123c25cab5c2c095c8bcdf45fd5946
+worktree_dirty=no
+policy=tests (spatial + progressive regression) -> smoke gate run -> pilot run
+finished_utc=2026-12-17T14:19:14Z
+exit_code=0
+last_stage=done

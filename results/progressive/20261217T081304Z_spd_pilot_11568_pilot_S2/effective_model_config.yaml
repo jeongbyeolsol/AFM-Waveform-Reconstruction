@@ -1,0 +1,132 @@
+checkpoint_effective:
+  model:
+    cfg:
+      name: interpolation_residual
+      hidden: 128
+      depth: 3
+      cond: log_budget
+      cond_dim: 32
+      n_freq: 6
+      dropout: 0.0
+      input_encoding:
+        version: spd-v1
+        mode: negative_noise
+        voltage_min: -5.0
+        voltage_max: 5.0
+        delta: 0.0001
+        mask_channel: explicit
+        schedule: fixed
+        eps_floor: 1.0e-06
+      interpolation: linear
+      input_mode: xmp
+      zero_init: true
+    input_spec: 'interpolation_residual-v1+spd-v1: p=linear(x_t, m_t active); inputs=[q,
+      m_t, p] (3N), q=where(m, u(mu+sigma*x_t), fill) mode=negative_noise schedule=fixed
+      + Fourier(c(K)); x0_hat = p + r; zero_init=True'
+    n_params: 428356
+  cond:
+    mode: log_budget
+    definition: c = log(N/K) / log(N/K_min)
+    version: budget_code-v1
+    n: 612
+    k_min: 16
+  encoding:
+    version: spd-v1
+    mode: negative_noise
+    voltage_min: -5.0
+    voltage_max: 5.0
+    delta: 0.0001
+    mask_channel: explicit
+    schedule: fixed
+    eps_floor: 1.0e-06
+    representation_version: spd-v1
+    t_definition: t(K) = log(N/K) / log(N/K_min) (== log_budget code c(K))
+    u_definition: u = (v - v_min)/(v_max - v_min) + delta; v = mu + sigma*z (train-only
+      norm)
+    first_feature: q = where(m, u(v), fill)
+    pseudo_value_policy: q-only floor max(u, delta) on m & ~m_obs
+    eps_law: eps = max(|N(0,1)| / sqrt(2/pi), eps_floor), float32, i.i.d. per sample
+      index and waveform
+    rng_algorithm: torch.Generator(device='cpu') (mt19937) + torch.randn float32
+    train_noise_seed: 104771
+    val_noise_seed_base: 155963
+    eval_noise_seed_base: 130405
+    seed_policy: 'train: sequential generator seed+104729, one [B,N] draw per batch;
+      val/eval: keyed bank sha256(''spd-eps-v1|base|draw|file|segment|block'')[:8],
+      val base seed+155921 draw 0, eval base seed+130363'
+  forward:
+    pattern: nested_uniform
+    nested: true
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+    schedule:
+      n: 612
+      mode: explicit
+      budgets:
+      - 612
+      - 306
+      - 153
+      - 128
+      - 77
+      - 64
+      - 39
+      - 32
+      - 16
+      T: 8
+      t_norm:
+      - 0.0
+      - 0.125
+      - 0.25
+      - 0.375
+      - 0.5
+      - 0.625
+      - 0.75
+      - 0.875
+      - 1.0
+      k_over_n:
+      - 1.0
+      - 0.5
+      - 0.25
+      - 0.20915032679738563
+      - 0.12581699346405228
+      - 0.10457516339869281
+      - 0.06372549019607843
+      - 0.05228758169934641
+      - 0.026143790849673203
+      requested_steps: null
+      removed_duplicates: []
+    mask_rule: 'nested: first K entries of the stored priority order'
+  train:
+    budgets:
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    loss: full_mse
+    state_mode: teacher_forced
+    rollout:
+      rollout_prob: 0.25
+      rollout_steps: 1
+      rollout_warmup_epochs: 1
+      rollout_weight: 1.0
+      rollout_method: refresh
+    unroll: null
+    extra_val_criteria: []
+    include_full_budget: false
+    exclude_budgets: []
+  split_hash: 90886218b85caa76c9534ee690c766c2a0cd7d71ceb34ef3f9770fd302a6ab95
+eval_reverse_budgets:
+- 612
+- 306
+- 153
+- 128
+- 77
+- 64
+- 39
+- 32
+- 16

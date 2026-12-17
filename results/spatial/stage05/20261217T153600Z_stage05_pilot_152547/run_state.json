@@ -1,0 +1,14 @@
+{
+  "run_id": "20261217T153600Z_stage05_pilot_152547",
+  "mode": "pilot",
+  "config_sha256": "ec0843737da754631ccd5c668cbdfda46bc00fc4def5e68f103ce5ef657bd96a",
+  "code_sha256": "e43128e273d6df0b836671a03aa177852592d3b03690136ea9c45a15aadb2427",
+  "raw_dir": "<REPO>/runs/spatial/stage05/20261217T153600Z_stage05_pilot_152547",
+  "completed": [
+    "prepare",
+    "fit-p",
+    "oof",
+    "analyze"
+  ],
+  "contract_sha256": "27c35402ad204b1c797cc85292055df664688553b2699fab5b4930ab718f703d"
+}

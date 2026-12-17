@@ -1,0 +1,108 @@
+checkpoint_effective:
+  model:
+    cfg:
+      name: mlp
+      hidden: 128
+      depth: 3
+      cond: log_budget
+      cond_dim: 32
+      n_freq: 6
+      dropout: 0.0
+    input_spec: 'mlp-v1: concat[x_t*m_t, m_t] (2N) + Fourier(c(K)) embedding -> x0_hat'
+    n_params: 350020
+  cond:
+    mode: log_budget
+    definition: c = log(N/K) / log(N/K_min)
+    version: budget_code-v1
+    n: 612
+    k_min: 16
+  encoding:
+    mode: legacy
+    representation_version: legacy-zero-fill-v1
+    first_feature: z * m (normalized zero-filled state)
+  forward:
+    pattern: nested_uniform
+    nested: true
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+    schedule:
+      n: 612
+      mode: explicit
+      budgets:
+      - 612
+      - 306
+      - 153
+      - 128
+      - 77
+      - 64
+      - 39
+      - 32
+      - 16
+      T: 8
+      t_norm:
+      - 0.0
+      - 0.125
+      - 0.25
+      - 0.375
+      - 0.5
+      - 0.625
+      - 0.75
+      - 0.875
+      - 1.0
+      k_over_n:
+      - 1.0
+      - 0.5
+      - 0.25
+      - 0.20915032679738563
+      - 0.12581699346405228
+      - 0.10457516339869281
+      - 0.06372549019607843
+      - 0.05228758169934641
+      - 0.026143790849673203
+      requested_steps: null
+      removed_duplicates: []
+    mask_rule: 'nested: first K entries of the stored priority order'
+  train:
+    budgets:
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    loss: full_mse
+    state_mode: rollout
+    rollout:
+      rollout_prob: 0.25
+      rollout_steps: 1
+      rollout_warmup_epochs: 1
+      rollout_weight: 1.0
+      rollout_method: refresh
+    unroll: null
+    extra_val_criteria: []
+    include_full_budget: false
+    schedule_lr: null
+    save_epochs:
+    - 5
+    - 10
+    - 20
+    - 25
+    - 30
+    - 50
+    - 75
+    - 100
+    exclude_budgets: []
+  split_hash: 90886218b85caa76c9534ee690c766c2a0cd7d71ceb34ef3f9770fd302a6ab95
+eval_reverse_budgets:
+- 612
+- 306
+- 153
+- 128
+- 77
+- 64
+- 39
+- 32
+- 16

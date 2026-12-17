@@ -1,0 +1,102 @@
+{
+  "policy": "all four arms and all milestone validation-best checkpoints fixed before any new test evaluation; no test-based checkpoint selection",
+  "epoch_caps": [
+    25,
+    50,
+    100
+  ],
+  "arms": {
+    "A": {
+      "25": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_A/checkpoints/best_through_025.pt",
+        "sha256": "cb3ebe6939fd9c6f5e1cb1499f1367a424fa310dfd2f75db6d06448b772f9dd1",
+        "epoch": 25,
+        "val_score": 0.02717301933941544,
+        "config_sha256": "dd4002decf8e5eab925dd9da454537385e6c0ae4c3bc4665b294d655ceafdba2"
+      },
+      "50": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_A/checkpoints/best_through_050.pt",
+        "sha256": "ea54788343e86c282447c3ef08c97e24a4b4390d4a3c1c93d552e349b4773fb6",
+        "epoch": 49,
+        "val_score": 0.020633421133893916,
+        "config_sha256": "dd4002decf8e5eab925dd9da454537385e6c0ae4c3bc4665b294d655ceafdba2"
+      },
+      "100": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_A/checkpoints/best_through_100.pt",
+        "sha256": "65cd627ef7c750a7c1ba02b8b0dfa5b4fc45051aaed0b1c749d0848e02ef94de",
+        "epoch": 94,
+        "val_score": 0.015849106170965854,
+        "config_sha256": "dd4002decf8e5eab925dd9da454537385e6c0ae4c3bc4665b294d655ceafdba2"
+      }
+    },
+    "I": {
+      "25": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_I/checkpoints/best_through_025.pt",
+        "sha256": "f047bc7e2258e6dd2d5086df0b640154629de89b43f2d5f168d1fd5703c82801",
+        "epoch": 25,
+        "val_score": 0.18459689115625894,
+        "config_sha256": "c96cd8b2ee6f95e5a5e05084a8a12f39547d810ea3695a2a36996d726eca7edb"
+      },
+      "50": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_I/checkpoints/best_through_050.pt",
+        "sha256": "e7aa8685bce92d52f87eca9d56082caf808b9ec99971c81ba55f4484533bf3be",
+        "epoch": 50,
+        "val_score": 0.11044146885071093,
+        "config_sha256": "c96cd8b2ee6f95e5a5e05084a8a12f39547d810ea3695a2a36996d726eca7edb"
+      },
+      "100": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_I/checkpoints/best_through_100.pt",
+        "sha256": "c065e550500030b379308564bf247680e6038641bb02a5739a0aa9746243da0f",
+        "epoch": 99,
+        "val_score": 0.03012849509663753,
+        "config_sha256": "c96cd8b2ee6f95e5a5e05084a8a12f39547d810ea3695a2a36996d726eca7edb"
+      }
+    },
+    "R": {
+      "25": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_R/checkpoints/best_through_025.pt",
+        "sha256": "5caf53e566ee6fb6f2d42ae85dc214e380f3e5817b77c0d61afce96aed0a2123",
+        "epoch": 20,
+        "val_score": 0.030383211292560535,
+        "config_sha256": "4a720120670200df82aa54efff0db81cd01e7728435d3d41e468afab7fdd0e6c"
+      },
+      "50": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_R/checkpoints/best_through_050.pt",
+        "sha256": "ac6468938229c9a826ddeee86e934cf4a7ff198ee7e18af1da9743ea33531f59",
+        "epoch": 47,
+        "val_score": 0.02188407064874998,
+        "config_sha256": "4a720120670200df82aa54efff0db81cd01e7728435d3d41e468afab7fdd0e6c"
+      },
+      "100": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_R/checkpoints/best_through_100.pt",
+        "sha256": "b3a37f8a3400d3164240a75a3a7c9be5abf52986e22fea47d8ca010d724127fa",
+        "epoch": 99,
+        "val_score": 0.016829517371580248,
+        "config_sha256": "4a720120670200df82aa54efff0db81cd01e7728435d3d41e468afab7fdd0e6c"
+      }
+    },
+    "P": {
+      "25": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_P/checkpoints/best_through_025.pt",
+        "sha256": "5d64274ccc75abdb38bb68250be758975c94341934aaac21a87fea5e78666b37",
+        "epoch": 24,
+        "val_score": 0.011362666535215619,
+        "config_sha256": "cd2c76d466a3c58b2b41f1497b7fabd43be547879a600bb111656125a02ae9ff"
+      },
+      "50": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_P/checkpoints/best_through_050.pt",
+        "sha256": "410521c764f6b3f379f24fa623c2df299b1316ddf9a846517105f3f4387e25a6",
+        "epoch": 39,
+        "val_score": 0.009410251741421988,
+        "config_sha256": "cd2c76d466a3c58b2b41f1497b7fabd43be547879a600bb111656125a02ae9ff"
+      },
+      "100": {
+        "checkpoint": "results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_P/checkpoints/best_through_100.pt",
+        "sha256": "7c800b77b33655a62dddfe70d471d31674f0d86ce6a1c3230719368740da852f",
+        "epoch": 99,
+        "val_score": 0.008047398731718986,
+        "config_sha256": "cd2c76d466a3c58b2b41f1497b7fabd43be547879a600bb111656125a02ae9ff"
+      }
+    }
+  }
+}

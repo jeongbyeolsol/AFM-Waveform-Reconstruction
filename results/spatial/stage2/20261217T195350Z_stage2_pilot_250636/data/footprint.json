@@ -1,0 +1,30 @@
+{
+  "MS-CONCAT-S4-S16": {
+    "train": {
+      "unique_xy": 16467,
+      "references": 17408,
+      "reuse_factor": 1.0571445922147324,
+      "observed_samples_per_center_per_segment": "17K (center + 16 neighbours)"
+    },
+    "val": {
+      "unique_xy": 3918,
+      "references": 4352,
+      "reuse_factor": 1.1107708014293007,
+      "observed_samples_per_center_per_segment": "17K (center + 16 neighbours)"
+    }
+  },
+  "MS-CONCAT-S16-EXT": {
+    "train": {
+      "unique_xy": 16487,
+      "references": 17408,
+      "reuse_factor": 1.0558621944562383,
+      "observed_samples_per_center_per_segment": "17K (center + 16 neighbours)"
+    },
+    "val": {
+      "unique_xy": 4049,
+      "references": 4352,
+      "reuse_factor": 1.0748332921709065,
+      "observed_samples_per_center_per_segment": "17K (center + 16 neighbours)"
+    }
+  }
+}

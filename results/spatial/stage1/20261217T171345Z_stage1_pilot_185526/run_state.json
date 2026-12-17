@@ -1,0 +1,62 @@
+{
+  "run_id": "20261217T171345Z_stage1_pilot_185526",
+  "mode": "pilot",
+  "status": "complete",
+  "config_sha256": "a8f3d4a09c8fd1279f4b6520e03ec7e5f879c701315f5f2290ee512834e17727",
+  "base_config_sha256": "a8f3d4a09c8fd1279f4b6520e03ec7e5f879c701315f5f2290ee512834e17727",
+  "code_sha256": "c66ed62ad3a0e43cabae4c403890195002d72c1b1e931f4f0aca6993b11aa255",
+  "raw_dir": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+  "completed": [
+    "prepare",
+    "report"
+  ],
+  "arms_done": {
+    "SP-B0": {
+      "seconds": 45.90299628399953,
+      "primary_sha256": "3e9210860f47683ed1570afb29fa6da6d69ab3e1f488f061d9e7e283bde95bb0"
+    },
+    "SP-UNIFORM-S1": {
+      "seconds": 56.1241914140046,
+      "primary_sha256": "14d74bed6cea8ecc97745c56ca93504c8a9c74023824cf91c08c547be6425bac"
+    },
+    "SP-WMEAN-S1": {
+      "seconds": 60.858986949999235,
+      "primary_sha256": "e4988314c065ad8668ccdd13ce52900fa33a7a2fb587acea161b8079274f1db4"
+    },
+    "SP-WMEAN-S4": {
+      "seconds": 62.32865269300237,
+      "primary_sha256": "b36af7b5864a32bcbd027678cf481ad6f94a879880f7fafb477e96cfa2468469"
+    },
+    "SP-WMEAN-S16": {
+      "seconds": 62.02285441300046,
+      "primary_sha256": "02dede6664999148a568f6ceeb6a3547cd1868c68fd37c7afec194541e384c60"
+    },
+    "SP-CONCAT-S1": {
+      "seconds": 64.80814093999652,
+      "primary_sha256": "23019e4a2f29201f3782815c317c5d14c47784aeacbf997844d42faba59b20b6"
+    },
+    "SP-CONCAT-S4": {
+      "seconds": 65.70906567000202,
+      "primary_sha256": "0faf022d6cccef9c6e29b6c9453d9214a0cfd02b646d122dc835716d8dfc9ece"
+    },
+    "SP-CONCAT-S16": {
+      "seconds": 64.5056826459986,
+      "primary_sha256": "59ad5811952fc1b7993421341f7873b79593eef6cb5dfde67357307a1172633f"
+    },
+    "SP-RAND-CONCAT": {
+      "seconds": 64.3935165139992,
+      "primary_sha256": "b3e20d116bd9b981346c6e90cf03f418426d0bf194e5445ed6c4127826579cc9"
+    },
+    "SP-CAP-MEAN": {
+      "seconds": 51.652929641997616,
+      "primary_sha256": "29141839ff09066efe08ab0c7da27da479ee9f6800d3e93e10c2918f18d5145c"
+    },
+    "SP-CAP-CONCAT": {
+      "seconds": 60.878229968002415,
+      "primary_sha256": "cd04e60ba6f2e4c9773d4ce975e94643e8497972bc6164e820424295cf113936"
+    }
+  },
+  "arms_failed": {},
+  "data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95"
+}

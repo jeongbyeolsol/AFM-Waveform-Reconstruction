@@ -1,0 +1,453 @@
+{
+  "run_dir": "<REPO>/results/progressive/20261216T143449Z_pilot_P_nfe2_86538_D-M",
+  "seconds": 127.08797878599944,
+  "train_device": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1
+  },
+  "eval_device": {
+    "requested": "cpu",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cpu"
+  },
+  "data_source": "nhf",
+  "smoke": false,
+  "counts": {
+    "train": {
+      "waveforms": 5734,
+      "positions": 2867
+    },
+    "val": {
+      "waveforms": 1228,
+      "positions": 614
+    },
+    "test": {
+      "waveforms": 1228,
+      "positions": 614
+    }
+  },
+  "split_hash": "90886218b85caa76c9534ee690c766c2a0cd7d71ceb34ef3f9770fd302a6ab95",
+  "subset_hashes": {
+    "test_eval": "d504757b9652c1e928f18e5dbaeb4dab62a37a46e51aeca01f2d9e6c548cff51",
+    "validation": "758894ed4b2bd80790c496209f7a157f7bf4fa5fabcbfe4d3fa2fef339cd0623",
+    "diagnostic": "a98211d8998b941b16ee2b7ec6232f98522ab9783880fc7a40760d9e53c542b4"
+  },
+  "subset_counts": {
+    "test_eval": {
+      "n_waveforms": 1228,
+      "segments": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      }
+    },
+    "validation": {
+      "n_waveforms": 1228,
+      "segments": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      }
+    },
+    "diagnostic": {
+      "n_waveforms": 256,
+      "segments": {
+        "scan_forward": 128,
+        "scan_backward": 128
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 256
+      }
+    }
+  },
+  "forward_checks": {
+    "nested_uniform": {
+      "exact_k_binary_all_budgets": true,
+      "nested_over_all_K": true,
+      "claimed_nested": true,
+      "endpoints_kept_for_K_ge_2": true,
+      "full_rate_mask_all_ones": true,
+      "schedule_masks_nested": true
+    },
+    "independent_uniform": {
+      "exact_k_binary_all_budgets": true,
+      "nested_over_all_K": false,
+      "claimed_nested": false,
+      "endpoints_kept_for_K_ge_2": true,
+      "full_rate_mask_all_ones": true,
+      "schedule_masks_nested": false
+    }
+  },
+  "train": {
+    "history": [
+      {
+        "epoch": 1,
+        "batches": 89,
+        "train_loss": 0.0005526309783879165,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.018471712018784545,
+        "val_per_budget": {
+          "306": 0.009662100579632949,
+          "153": 0.00948084392201279,
+          "128": 0.009651645871739023,
+          "77": 0.010869903867876868,
+          "64": 0.012355668388894975,
+          "39": 0.020889668305072186,
+          "32": 0.02834679477587365,
+          "16": 0.046517070439173906
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 2.1949424619997444,
+        "batch_order_sha256": "8d689f81a4c8bcf03bd333f6e5c4c05dfb93caed73de3930ace2d433e400e2b0",
+        "unroll_active": false,
+        "train_seconds_excl_val": 1.8434863739967113,
+        "tf_loss": null,
+        "traj_loss": null,
+        "traj_final_e_L": null,
+        "traj_mid_mean_e": null,
+        "traj_batches": 0,
+        "val_refresh2_missing_rmse_norm": 0.021638336575745553,
+        "val_refresh2_per_budget": {
+          "153": 0.015473566012775664,
+          "128": 0.010818673726066352,
+          "77": 0.014683086998371443,
+          "64": 0.013443210174789966,
+          "39": 0.022311417583337777,
+          "32": 0.02872857733436103,
+          "16": 0.04600982420051666
+        },
+        "val_refresh2_budgets_skipped": [
+          306
+        ]
+      },
+      {
+        "epoch": 2,
+        "batches": 89,
+        "train_loss": 0.001939108962810525,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.017413873137037756,
+        "val_per_budget": {
+          "306": 0.008725723795891807,
+          "153": 0.008061677894226814,
+          "128": 0.007946042105656562,
+          "77": 0.00934807984024856,
+          "64": 0.010898495609023071,
+          "39": 0.020714882786041378,
+          "32": 0.028320850728196026,
+          "16": 0.045295232337017835
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 18.43478419299936,
+        "batch_order_sha256": "b8ed6c98b26ff27db8c328d912d153b845e4c6e25cca5342d9133f9282427e5b",
+        "unroll_active": true,
+        "train_seconds_excl_val": 18.16313756999807,
+        "tf_loss": 0.0006292788674819461,
+        "traj_loss": 0.001309830089442411,
+        "traj_final_e_L": 0.0008429074142703394,
+        "traj_mid_mean_e": 0.0017767527082533927,
+        "traj_batches": 89,
+        "val_refresh2_missing_rmse_norm": 0.020624506283420368,
+        "val_refresh2_per_budget": {
+          "153": 0.014919064359838813,
+          "128": 0.008470685146940422,
+          "77": 0.011014078884547881,
+          "64": 0.01149734696024488,
+          "39": 0.024056948006910196,
+          "32": 0.028148515406953272,
+          "16": 0.046264905218507096
+        },
+        "val_refresh2_budgets_skipped": [
+          306
+        ]
+      },
+      {
+        "epoch": 3,
+        "batches": 89,
+        "train_loss": 0.0012878719377174472,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.01596297854656473,
+        "val_per_budget": {
+          "306": 0.004723776079878633,
+          "153": 0.005252543540014651,
+          "128": 0.00574889090198397,
+          "77": 0.008482017086334394,
+          "64": 0.010359715955154497,
+          "39": 0.020377851758408536,
+          "32": 0.02798573308720348,
+          "16": 0.04477329996353969
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 13.339274065001518,
+        "batch_order_sha256": "0ff55a1ed19468e6737bf659747313680dba79ef5124deec2eace456ecaf20f1",
+        "unroll_active": true,
+        "train_seconds_excl_val": 13.102487445001316,
+        "tf_loss": 0.00045637470595486293,
+        "traj_loss": 0.0008314972288195002,
+        "traj_final_e_L": 0.0005622127848163423,
+        "traj_mid_mean_e": 0.0011007816426066334,
+        "traj_batches": 89,
+        "val_refresh2_missing_rmse_norm": 0.018570913167861358,
+        "val_refresh2_per_budget": {
+          "153": 0.00697704305865547,
+          "128": 0.005982574800364307,
+          "77": 0.010638492551683107,
+          "64": 0.011060456918130445,
+          "39": 0.022195007889820637,
+          "32": 0.028313205453406123,
+          "16": 0.044829611502969435
+        },
+        "val_refresh2_budgets_skipped": [
+          306
+        ]
+      },
+      {
+        "epoch": 4,
+        "batches": 89,
+        "train_loss": 0.0011846914631052968,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.017019306765038524,
+        "val_per_budget": {
+          "306": 0.007284712294166892,
+          "153": 0.007479990267886261,
+          "128": 0.007445275057074218,
+          "77": 0.009440295368978712,
+          "64": 0.011242971335978522,
+          "39": 0.02041116373371812,
+          "32": 0.027941280732790546,
+          "16": 0.044908765329714925
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 14.609373555002094,
+        "batch_order_sha256": "89dd2cf79109fa72515013a2e009b0f2480e2e56e8542e9fd9255655bad3aed4",
+        "unroll_active": true,
+        "train_seconds_excl_val": 14.36093996999989,
+        "tf_loss": 0.00042193462049295563,
+        "traj_loss": 0.0007627568396692573,
+        "traj_final_e_L": 0.0005141431815132543,
+        "traj_mid_mean_e": 0.0010113704675186019,
+        "traj_batches": 89,
+        "val_refresh2_missing_rmse_norm": 0.019747902632649528,
+        "val_refresh2_per_budget": {
+          "153": 0.011724157669055046,
+          "128": 0.007774347567335667,
+          "77": 0.011483724205228673,
+          "64": 0.011458851776349298,
+          "39": 0.021404447332508517,
+          "32": 0.028084435426351095,
+          "16": 0.046305354451718385
+        },
+        "val_refresh2_budgets_skipped": [
+          306
+        ]
+      },
+      {
+        "epoch": 5,
+        "batches": 89,
+        "train_loss": 0.001126146196450494,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.015469623152291768,
+        "val_per_budget": {
+          "306": 0.003563658811898365,
+          "153": 0.005055875617898339,
+          "128": 0.005716650711216931,
+          "77": 0.007755150499605809,
+          "64": 0.009734725054739895,
+          "39": 0.019482389348508312,
+          "32": 0.02758523750031946,
+          "16": 0.04486329767414704
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 16.70632178500091,
+        "batch_order_sha256": "650bc79077237fb6db89d1136f78df47dd372d814a0d2a03210ea48d394d9a23",
+        "unroll_active": true,
+        "train_seconds_excl_val": 16.43371475999811,
+        "tf_loss": 0.0004050688537850118,
+        "traj_loss": 0.0007210773506772108,
+        "traj_final_e_L": 0.0004950838284520253,
+        "traj_mid_mean_e": 0.0009470708279067204,
+        "traj_batches": 89,
+        "val_refresh2_missing_rmse_norm": 0.017813015750903712,
+        "val_refresh2_per_budget": {
+          "153": 0.006426387163846851,
+          "128": 0.006991625839628201,
+          "77": 0.009419515143821174,
+          "64": 0.00957996391765082,
+          "39": 0.019434430480351712,
+          "32": 0.028806344383917392,
+          "16": 0.044032843327109834
+        },
+        "val_refresh2_budgets_skipped": [
+          306
+        ]
+      }
+    ],
+    "best_epoch": 5,
+    "best_val_score": 0.015469623152291768,
+    "train_budgets": [
+      306,
+      153,
+      128,
+      77,
+      64,
+      39,
+      32,
+      16
+    ],
+    "val_budgets": [
+      306,
+      153,
+      128,
+      77,
+      64,
+      39,
+      32,
+      16
+    ],
+    "val_criterion": "direct_missing_rmse (normalized, hard DC)",
+    "loss": "full_mse",
+    "state_mode": "unrolled",
+    "n_params": 428356,
+    "train_device": "cuda",
+    "cost": {
+      "grad_forward_calls": 4759,
+      "grad_forward_rows": 38450,
+      "nograd_rollout_calls": 0,
+      "nograd_rollout_rows": 0,
+      "rollout_rows_selected": 0,
+      "rollout_rows_skipped_no_intermediate": 0,
+      "optimizer_updates": 445,
+      "unroll_rows_selected": 5653,
+      "unroll_rows_skipped_no_path": 668,
+      "unroll_trajectories": 2157,
+      "unroll_step_calls": 4314,
+      "unroll_step_rows": 9970
+    },
+    "train_seconds": 67.5790280700021,
+    "best_checkpoint": "<REPO>/results/progressive/20261216T143449Z_pilot_P_nfe2_86538_D-M/checkpoints/best.pt",
+    "last_checkpoint": "<REPO>/results/progressive/20261216T143449Z_pilot_P_nfe2_86538_D-M/checkpoints/last.pt",
+    "init_param_sha256": "7faf00c7c58596f9652cc382149f5ea267fce472b7f02985f4ca37c9db372005",
+    "unroll": {
+      "supervision": "multi",
+      "detach_between_steps": true,
+      "reverse_method": "refresh",
+      "nfe": 2,
+      "prob": 0.25,
+      "warmup_epochs": 1,
+      "weight": 1.0,
+      "final_weight": 0.5
+    },
+    "unroll_paths": {
+      "306": null,
+      "153": [
+        153,
+        306,
+        612
+      ],
+      "128": [
+        128,
+        153,
+        612
+      ],
+      "77": [
+        77,
+        128,
+        612
+      ],
+      "64": [
+        64,
+        77,
+        612
+      ],
+      "39": [
+        39,
+        64,
+        612
+      ],
+      "32": [
+        32,
+        39,
+        612
+      ],
+      "16": [
+        16,
+        32,
+        612
+      ]
+    },
+    "extra_val_criteria": [
+      "refresh2"
+    ],
+    "best_refresh2": {
+      "epoch": 5,
+      "val_score": 0.017813015750903712,
+      "criterion": "val_refresh2_missing_rmse",
+      "checkpoint": "<REPO>/results/progressive/20261216T143449Z_pilot_P_nfe2_86538_D-M/checkpoints/best_refresh2.pt"
+    },
+    "peak_memory_bytes": 134552576,
+    "peak_memory_note": "torch.cuda.max_memory_allocated on the training device (ROCm/HIP)"
+  },
+  "train_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "eval_reverse_budgets": [
+    612,
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "model": {
+    "cfg": {
+      "name": "interpolation_residual",
+      "hidden": 128,
+      "depth": 3,
+      "cond": "log_budget",
+      "cond_dim": 32,
+      "n_freq": 6,
+      "dropout": 0.0,
+      "interpolation": "linear",
+      "input_mode": "xmp",
+      "zero_init": true
+    },
+    "input_spec": "interpolation_residual-v1: p=linear(x_t, m_t active); inputs=[x_t*m_t, m_t, p] (3N) + Fourier(c(K)); x0_hat = p + r; zero_init=True",
+    "n_params": 428356
+  },
+  "n_summary_rows": 94,
+  "n_skipped": 18,
+  "n_exposure_rows": 46,
+  "n_trajectory_rows": 178,
+  "rerun_command": "git checkout <commit> && conda run -n microscopy python experiments/01_progressive_benchmark.py --config <REPO>/runs/progressive_multistep/20261216T143449Z_pilot_P_nfe2_86538/progressive.yaml --no-smoke --set seed=42 --set data.source=nhf --set data.max_waveforms=8192 --set train.epochs=5 --set train.batch_size=64 --set train.lr=0.001 --set train.grad_clip=1.0 --set train.subset_seed=42 --set eval.subset_seed=42 --set eval.max_test_waveforms=null --set run.progress=true --set train.extra_val_criteria=[refresh2] --set eval.nearest_path_nfe=[2] --set eval.trajectory_metrics=true --set model.name=interpolation_residual --set model.interpolation_residual.interpolation=linear --set model.interpolation_residual.input_mode=xmp --set model.interpolation_residual.zero_init=true --set train.state_mode=unrolled --set train.unroll.reverse_method=refresh --set train.unroll.nfe=2 --set train.unroll.prob=0.25 --set train.unroll.warmup_epochs=1 --set train.unroll.weight=1.0 --set train.unroll.final_weight=0.5 --set train.unroll.supervision=multi --set train.unroll.detach_between_steps=true --set run.tag=ms_D-M --run-id 20261216T143449Z_pilot_P_nfe2_86538_D-M",
+  "comparability_note": "v0.2 evaluation subsets are seeded whole-position groups; numbers are not comparable with v0.1 runs that used test_idx[:cap]",
+  "evaluation_scope": "exploratory / in-file (spatial block split of an explored file)"
+}

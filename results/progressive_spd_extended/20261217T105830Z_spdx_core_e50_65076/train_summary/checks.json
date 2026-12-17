@@ -1,0 +1,301 @@
+{
+  "scope": "validation only (train-only runs); test checks are N/A here, not passed",
+  "epochs_cap": 50,
+  "all_histories_present": true,
+  "all_runs_complete": true,
+  "epoch_cap_equal": true,
+  "no_test_evaluation": true,
+  "split_hash_equal": true,
+  "validation_subset_hash_equal": true,
+  "test_subset_manifest_hash_equal": true,
+  "counts_equal": true,
+  "normalization_equal": true,
+  "train_budgets_equal": true,
+  "init_decoder_hash_equal": true,
+  "batch_order_equal_every_epoch": true,
+  "decoder_lr_equal": true,
+  "teacher_forced_only": true,
+  "source_commit_equal": true,
+  "updates": {
+    "P0": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    },
+    "S0": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    },
+    "S1": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    },
+    "S2": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    },
+    "S3": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    },
+    "A01": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    },
+    "A025": {
+      "expected_per_epoch": 89,
+      "actual_per_epoch": [
+        89
+      ],
+      "expected_total": 4450,
+      "actual_total": 4450
+    }
+  },
+  "updates_ok": true,
+  "effective_config": {
+    "P0": {
+      "mode": "legacy",
+      "schedule": null,
+      "amplitude": null,
+      "alpha_fixed": null,
+      "alpha_init": null,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "S0": {
+      "mode": "positive_zero",
+      "schedule": "none",
+      "amplitude": null,
+      "alpha_fixed": null,
+      "alpha_init": null,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "S1": {
+      "mode": "negative_constant",
+      "schedule": "fixed",
+      "amplitude": 1.0,
+      "alpha_fixed": null,
+      "alpha_init": null,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "S2": {
+      "mode": "negative_noise",
+      "schedule": "fixed",
+      "amplitude": 1.0,
+      "alpha_fixed": null,
+      "alpha_init": null,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "S3": {
+      "mode": "negative_noise",
+      "schedule": "learned_power",
+      "amplitude": 1.0,
+      "alpha_fixed": null,
+      "alpha_init": 1.0,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "A01": {
+      "mode": "negative_noise",
+      "schedule": "fixed",
+      "amplitude": 0.1,
+      "alpha_fixed": null,
+      "alpha_init": null,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    },
+    "A025": {
+      "mode": "negative_noise",
+      "schedule": "fixed",
+      "amplitude": 0.25,
+      "alpha_fixed": null,
+      "alpha_init": null,
+      "schedule_lr": null,
+      "epochs": 50,
+      "lr": 0.001,
+      "batch_size": 64
+    }
+  },
+  "arm_config_matches_spec": {
+    "P0": true,
+    "S0": true,
+    "S1": true,
+    "S2": true,
+    "S3": true,
+    "A01": true,
+    "A025": true
+  },
+  "arm_configs_ok": true,
+  "noise_arms": [
+    "S2",
+    "S3",
+    "A01",
+    "A025"
+  ],
+  "train_noise_matched": true,
+  "val_noise_bank_matched": true,
+  "deterministic_arms_draw_nothing": true,
+  "milestones": {
+    "P0": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    },
+    "S0": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    },
+    "S1": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    },
+    "S2": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    },
+    "S3": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    },
+    "A01": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    },
+    "A025": {
+      "save_epochs": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ],
+      "excluded_beyond_cap": [],
+      "ok": true
+    }
+  },
+  "milestones_ok": true,
+  "best_epoch_is_min_validation": true,
+  "learned_alpha_checkpoint": {
+    "S3": {
+      "alpha_best_epoch": 1.418919324874878,
+      "alpha_loaded": 1.418919324874878,
+      "ok": true
+    }
+  },
+  "learned_alpha_checkpoint_ok": true,
+  "metrics_finite": true,
+  "param_counts": {
+    "P0": 428356,
+    "S0": 428356,
+    "S1": 428356,
+    "S2": 428356,
+    "S3": 428357,
+    "A01": 428356,
+    "A025": 428356
+  },
+  "param_counts_ok": true,
+  "not_converged_flag": [],
+  "pilot_expectations": {
+    "counts": {
+      "train": 5734,
+      "val": 1228,
+      "test": 1228
+    },
+    "counts_ok": true,
+    "split_hash_ok": true,
+    "test_subset_hash_ok": true,
+    "val_subset_hash_ok": true,
+    "norm_ok": true,
+    "updates_per_epoch_ok": true,
+    "decoder_init_hash_ok": true,
+    "train_noise_seed_ok": true
+  },
+  "prefix_vs_v04": {
+    "P0": true,
+    "S0": true,
+    "S1": true,
+    "S2": true,
+    "S3": true
+  },
+  "all_invariants_pass": true,
+  "note": "Invariant checks only. 50 epochs do not guarantee convergence (see not_converged_flag). Single training seed, exploratory in-file data."
+}

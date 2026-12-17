@@ -1,0 +1,4 @@
+arm,hidden,n_params,updates,epochs,train_seconds,seconds_per_epoch,infer_waves_per_second,nfe,device,device_name,peak_gpu_memory_bytes,peak_rss_mb,resumed_from_epoch,note
+P-W256,256,1051204,9600,300,132.77409914108284,0.4425803304702761,31778.82532119814,1,cuda,AMD Radeon(TM) 780M Graphics,128006656,1642.08984375,NA,timing is noisy
+S16-W256,256,2304580,9600,300,193.21311930406955,0.6440437310135652,20466.504386697587,1,cuda,AMD Radeon(TM) 780M Graphics,219073024,1791.21875,NA,timing is noisy
+MS-W256,256,3557956,9600,300,244.08474195600138,0.8136158065200046,15469.954403962043,1,cuda,AMD Radeon(TM) 780M Graphics,334092800,1807.0390625,NA,timing is noisy

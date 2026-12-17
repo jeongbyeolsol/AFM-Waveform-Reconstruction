@@ -1,0 +1,171 @@
+config:
+  seed: 42
+  stage0:
+    run_dir: results/spatial/stage0/20261217T141549Z_stage0_pilot_126264
+  stage05_reference: results/spatial/stage05/20261217T153600Z_stage05_pilot_152547
+  data:
+    read_slab_blocks: 4096
+    out_of_range: drop_position
+  selection:
+    strides:
+    - 1
+    - 4
+    - 16
+    center_seed: 42
+    targets:
+      train: 1024
+      val: 256
+    reuse_stage0_if_eligible: true
+    random:
+      seed: 4201
+      n_slots: 8
+      min_chebyshev: 32
+      candidates_per_center: 256
+    example_centers: 4
+    example_seed: 42
+  model:
+    name: interpolation_residual
+    hidden: 128
+    depth: 3
+    cond: log_budget
+    cond_dim: 32
+    n_freq: 6
+    dropout: 0.0
+    interpolation_residual:
+      interpolation: linear
+      input_mode: xmp
+      zero_init: true
+    input_encoding:
+      mode: legacy
+  capacity:
+    tolerance: 0.02
+    search_max_width: 4096
+    allow_out_of_tolerance: false
+  arms:
+  - id: SP-B0
+    context: none
+    source: none
+  - id: SP-UNIFORM-S1
+    context: uniform
+    source: local
+    stride: 1
+  - id: SP-WMEAN-S1
+    context: wmean
+    source: local
+    stride: 1
+  - id: SP-WMEAN-S4
+    context: wmean
+    source: local
+    stride: 4
+  - id: SP-WMEAN-S16
+    context: wmean
+    source: local
+    stride: 16
+  - id: SP-CONCAT-S1
+    context: concat
+    source: local
+    stride: 1
+  - id: SP-CONCAT-S4
+    context: concat
+    source: local
+    stride: 4
+  - id: SP-CONCAT-S16
+    context: concat
+    source: local
+    stride: 16
+  - id: SP-RAND-CONCAT
+    context: concat
+    source: random
+  - id: SP-CAP-MEAN
+    context: none
+    source: none
+    hidden: match:SP-WMEAN-S1
+  - id: SP-CAP-CONCAT
+    context: none
+    source: none
+    hidden: match:SP-CONCAT-S1
+  forward:
+    pattern: nested_uniform
+    schedule: explicit
+    budgets:
+    - 612
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    k_min: 16
+    steps: 8
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+    synthetic_budgets:
+    - 160
+    - 128
+    - 64
+    - 32
+    - 16
+  train:
+    plan_seed: 42
+    batch_size: 64
+    epochs: 100
+    save_epochs:
+    - 25
+    - 50
+    - 100
+    primary_epoch: 100
+    lr: 0.001
+    weight_decay: 0.0
+    grad_clip: 1.0
+    loss: full_mse
+    loss_after_dc: false
+    include_full_budget: false
+    max_batches_per_epoch: null
+    device: auto
+    cpu_threads: 1
+    deterministic: true
+    eval_batch: 1024
+  eval:
+    budgets:
+    - 16
+    - 32
+    - 64
+    - 128
+    primary:
+    - 16
+    - 32
+    train_metrics: milestones
+    runtime_budget: 16
+  bootstrap:
+    seed: 42
+    draws: 2000
+    block_size: 64
+  heuristic_rel_gain: 0.01
+  figures:
+    example_arms:
+    - SP-B0
+    - SP-WMEAN-S1
+    - SP-CONCAT-S1
+    - SP-RAND-CONCAT
+    example_budget: 16
+  run:
+    output: results/spatial/stage1
+    raw_output: runs/spatial/stage1
+  modes:
+    smoke:
+      selection.targets:
+        train: 48
+        val: 24
+      train.epochs: 2
+      train.save_epochs:
+      - 1
+      - 2
+      train.primary_epoch: 2
+      bootstrap.draws: 200
+    pilot: {}
+applied_overrides: []
+mode: pilot
+version: 0.1.0

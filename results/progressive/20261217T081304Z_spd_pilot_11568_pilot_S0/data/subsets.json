@@ -1,0 +1,64 @@
+{
+  "split_hash": "90886218b85caa76c9534ee690c766c2a0cd7d71ceb34ef3f9770fd302a6ab95",
+  "segments": [
+    "scan_forward",
+    "scan_backward"
+  ],
+  "policy": "whole position groups (file, storage block) with every segment; n_groups = floor(cap / n_segments), remainder dropped; seeded choice without replacement over groups sorted by (file, block); cap=null -> all complete groups",
+  "subsets": {
+    "test_eval": {
+      "name": "test_eval",
+      "seed": 42,
+      "requested_cap": null,
+      "rounded_down": false,
+      "n_groups": 614,
+      "n_waveforms": 1228,
+      "available_complete_groups": 614,
+      "incomplete_groups_excluded": 0,
+      "segment_counts": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "file_counts": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      },
+      "hash": "d504757b9652c1e928f18e5dbaeb4dab62a37a46e51aeca01f2d9e6c548cff51"
+    },
+    "validation": {
+      "name": "validation",
+      "seed": 42,
+      "requested_cap": 2048,
+      "rounded_down": false,
+      "n_groups": 614,
+      "n_waveforms": 1228,
+      "available_complete_groups": 614,
+      "incomplete_groups_excluded": 0,
+      "segment_counts": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "file_counts": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      },
+      "hash": "758894ed4b2bd80790c496209f7a157f7bf4fa5fabcbfe4d3fa2fef339cd0623"
+    },
+    "diagnostic": {
+      "name": "diagnostic",
+      "seed": 42,
+      "requested_cap": 256,
+      "rounded_down": false,
+      "n_groups": 128,
+      "n_waveforms": 256,
+      "available_complete_groups": 614,
+      "incomplete_groups_excluded": 0,
+      "segment_counts": {
+        "scan_forward": 128,
+        "scan_backward": 128
+      },
+      "file_counts": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 256
+      },
+      "hash": "a98211d8998b941b16ee2b7ec6232f98522ab9783880fc7a40760d9e53c542b4"
+    }
+  }
+}

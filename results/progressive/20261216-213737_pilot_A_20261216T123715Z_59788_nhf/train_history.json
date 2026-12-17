@@ -1,0 +1,143 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "batches": 89,
+      "train_loss": 0.08095306628959233,
+      "rollout_loss": null,
+      "rollout_active": false,
+      "val_missing_rmse_norm": 0.11485267172485192,
+      "val_per_budget": {
+        "306": 0.11425356160025125,
+        "153": 0.11356487513047372,
+        "128": 0.11322124683507558,
+        "77": 0.11402969712924041,
+        "64": 0.11444725846318402,
+        "39": 0.1156603964687162,
+        "32": 0.11638336158719921,
+        "16": 0.11726097658467491
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 1.7444091030010895
+    },
+    {
+      "epoch": 2,
+      "batches": 89,
+      "train_loss": 0.009256344877204366,
+      "rollout_loss": null,
+      "rollout_active": false,
+      "val_missing_rmse_norm": 0.06588969257062707,
+      "val_per_budget": {
+        "306": 0.06817150881112073,
+        "153": 0.06532363982750534,
+        "128": 0.06430963212574613,
+        "77": 0.06479480775325024,
+        "64": 0.0641827157767423,
+        "39": 0.06489226218915707,
+        "32": 0.06497683974551996,
+        "16": 0.07046613433597482
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 1.1937861049991625
+    },
+    {
+      "epoch": 3,
+      "batches": 89,
+      "train_loss": 0.0033584126517218487,
+      "rollout_loss": null,
+      "rollout_active": false,
+      "val_missing_rmse_norm": 0.05302875827634116,
+      "val_per_budget": {
+        "306": 0.05608198339524815,
+        "153": 0.05349597795539526,
+        "128": 0.05162109136249291,
+        "77": 0.05177509558572138,
+        "64": 0.05063248221416772,
+        "39": 0.052205819482930745,
+        "32": 0.05256493612182366,
+        "16": 0.05585268009294947
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 1.4675797229992895
+    },
+    {
+      "epoch": 4,
+      "batches": 89,
+      "train_loss": 0.0020911207794096697,
+      "rollout_loss": null,
+      "rollout_active": false,
+      "val_missing_rmse_norm": 0.04245912137367858,
+      "val_per_budget": {
+        "306": 0.043655343331793474,
+        "153": 0.042333789324946185,
+        "128": 0.04190479799196111,
+        "77": 0.04204253559297521,
+        "64": 0.0411837807510511,
+        "39": 0.042123982273682234,
+        "32": 0.04092015981718342,
+        "16": 0.04550858190583592
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 1.2798883240011492
+    },
+    {
+      "epoch": 5,
+      "batches": 89,
+      "train_loss": 0.001510957894281725,
+      "rollout_loss": null,
+      "rollout_active": false,
+      "val_missing_rmse_norm": 0.03916221819640491,
+      "val_per_budget": {
+        "306": 0.04006754204278237,
+        "153": 0.038566211790046115,
+        "128": 0.0380657903121641,
+        "77": 0.038682736871363636,
+        "64": 0.03802995882634084,
+        "39": 0.03803421268093702,
+        "32": 0.038387644563769384,
+        "16": 0.04346364848383584
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 1.2391590340012044
+    }
+  ],
+  "best_epoch": 5,
+  "best_val_score": 0.03916221819640491,
+  "train_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "val_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "val_criterion": "direct_missing_rmse (normalized, hard DC)",
+  "loss": "full_mse",
+  "state_mode": "teacher_forced",
+  "n_params": 350020,
+  "train_device": "cuda",
+  "cost": {
+    "grad_forward_calls": 445,
+    "grad_forward_rows": 28480,
+    "nograd_rollout_calls": 0,
+    "nograd_rollout_rows": 0,
+    "rollout_rows_selected": 0,
+    "rollout_rows_skipped_no_intermediate": 0,
+    "optimizer_updates": 445
+  },
+  "train_seconds": 7.187257407000288,
+  "best_checkpoint": "<REPO>/results/progressive/20261216-213737_pilot_A_20261216T123715Z_59788_nhf/checkpoints/best.pt",
+  "last_checkpoint": "<REPO>/results/progressive/20261216-213737_pilot_A_20261216T123715Z_59788_nhf/checkpoints/last.pt"
+}

@@ -1,0 +1,282 @@
+{
+  "run_dir": "<REPO>/results/progressive/20261216-213940_pilot_P_20261216T123715Z_59788_nhf",
+  "seconds": 30.221847638000327,
+  "train_device": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1
+  },
+  "eval_device": {
+    "requested": "cpu",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cpu"
+  },
+  "data_source": "nhf",
+  "smoke": false,
+  "counts": {
+    "train": {
+      "waveforms": 5734,
+      "positions": 2867
+    },
+    "val": {
+      "waveforms": 1228,
+      "positions": 614
+    },
+    "test": {
+      "waveforms": 1228,
+      "positions": 614
+    }
+  },
+  "split_hash": "90886218b85caa76c9534ee690c766c2a0cd7d71ceb34ef3f9770fd302a6ab95",
+  "subset_hashes": {
+    "test_eval": "d504757b9652c1e928f18e5dbaeb4dab62a37a46e51aeca01f2d9e6c548cff51",
+    "validation": "758894ed4b2bd80790c496209f7a157f7bf4fa5fabcbfe4d3fa2fef339cd0623",
+    "diagnostic": "a98211d8998b941b16ee2b7ec6232f98522ab9783880fc7a40760d9e53c542b4"
+  },
+  "subset_counts": {
+    "test_eval": {
+      "n_waveforms": 1228,
+      "segments": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      }
+    },
+    "validation": {
+      "n_waveforms": 1228,
+      "segments": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      }
+    },
+    "diagnostic": {
+      "n_waveforms": 256,
+      "segments": {
+        "scan_forward": 128,
+        "scan_backward": 128
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 256
+      }
+    }
+  },
+  "forward_checks": {
+    "nested_uniform": {
+      "exact_k_binary_all_budgets": true,
+      "nested_over_all_K": true,
+      "claimed_nested": true,
+      "endpoints_kept_for_K_ge_2": true,
+      "full_rate_mask_all_ones": true,
+      "schedule_masks_nested": true
+    },
+    "independent_uniform": {
+      "exact_k_binary_all_budgets": true,
+      "nested_over_all_K": false,
+      "claimed_nested": false,
+      "endpoints_kept_for_K_ge_2": true,
+      "full_rate_mask_all_ones": true,
+      "schedule_masks_nested": false
+    }
+  },
+  "train": {
+    "history": [
+      {
+        "epoch": 1,
+        "batches": 89,
+        "train_loss": 0.0005526309783879165,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.018471712018784545,
+        "val_per_budget": {
+          "306": 0.009662100579632949,
+          "153": 0.00948084392201279,
+          "128": 0.009651645871739023,
+          "77": 0.010869903867876868,
+          "64": 0.012355668388894975,
+          "39": 0.020889668305072186,
+          "32": 0.02834679477587365,
+          "16": 0.046517070439173906
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 2.2497209749999456
+      },
+      {
+        "epoch": 2,
+        "batches": 89,
+        "train_loss": 0.0004383010616110052,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.017040121392542844,
+        "val_per_budget": {
+          "306": 0.007025870478580511,
+          "153": 0.00774303648485181,
+          "128": 0.007944553423268962,
+          "77": 0.009707195360754272,
+          "64": 0.011369745390827015,
+          "39": 0.02049714418502428,
+          "32": 0.027815778366169976,
+          "16": 0.044217647450865934
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.589256559000205
+      },
+      {
+        "epoch": 3,
+        "batches": 89,
+        "train_loss": 0.0004247127060276153,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.016445122556362497,
+        "val_per_budget": {
+          "306": 0.006233079729913943,
+          "153": 0.0068184774523713035,
+          "128": 0.006968352363347267,
+          "77": 0.008988617773233575,
+          "64": 0.010946870387628942,
+          "39": 0.02038265615987032,
+          "32": 0.027755769881731524,
+          "16": 0.04346715670280311
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.2201397949993407
+      },
+      {
+        "epoch": 4,
+        "batches": 89,
+        "train_loss": 0.00039661441552923634,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.016320711046530944,
+        "val_per_budget": {
+          "306": 0.005989531825149079,
+          "153": 0.007269293270935305,
+          "128": 0.007365513149657031,
+          "77": 0.00885351676902557,
+          "64": 0.010588911030570554,
+          "39": 0.019855416094895377,
+          "32": 0.027359312420483166,
+          "16": 0.04328419381153146
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.2992441989990766
+      },
+      {
+        "epoch": 5,
+        "batches": 89,
+        "train_loss": 0.0003821664575482143,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.015154038399530502,
+        "val_per_budget": {
+          "306": 0.005759521188715177,
+          "153": 0.00476230224909127,
+          "128": 0.004598609696099509,
+          "77": 0.0074094621411551955,
+          "64": 0.009586004672100695,
+          "39": 0.019659711020733436,
+          "32": 0.02717950472169735,
+          "16": 0.042277191506651386
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.2118526220001513
+      }
+    ],
+    "best_epoch": 5,
+    "best_val_score": 0.015154038399530502,
+    "train_budgets": [
+      306,
+      153,
+      128,
+      77,
+      64,
+      39,
+      32,
+      16
+    ],
+    "val_budgets": [
+      306,
+      153,
+      128,
+      77,
+      64,
+      39,
+      32,
+      16
+    ],
+    "val_criterion": "direct_missing_rmse (normalized, hard DC)",
+    "loss": "full_mse",
+    "state_mode": "teacher_forced",
+    "n_params": 428356,
+    "train_device": "cuda",
+    "cost": {
+      "grad_forward_calls": 445,
+      "grad_forward_rows": 28480,
+      "nograd_rollout_calls": 0,
+      "nograd_rollout_rows": 0,
+      "rollout_rows_selected": 0,
+      "rollout_rows_skipped_no_intermediate": 0,
+      "optimizer_updates": 445
+    },
+    "train_seconds": 7.800007185998766,
+    "best_checkpoint": "<REPO>/results/progressive/20261216-213940_pilot_P_20261216T123715Z_59788_nhf/checkpoints/best.pt",
+    "last_checkpoint": "<REPO>/results/progressive/20261216-213940_pilot_P_20261216T123715Z_59788_nhf/checkpoints/last.pt"
+  },
+  "train_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "eval_reverse_budgets": [
+    612,
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "model": {
+    "cfg": {
+      "name": "interpolation_residual",
+      "hidden": 128,
+      "depth": 3,
+      "cond": "log_budget",
+      "cond_dim": 32,
+      "n_freq": 6,
+      "dropout": 0.0,
+      "interpolation": "linear",
+      "input_mode": "xmp",
+      "zero_init": true
+    },
+    "input_spec": "interpolation_residual-v1: p=linear(x_t, m_t active); inputs=[x_t*m_t, m_t, p] (3N) + Fourier(c(K)); x0_hat = p + r; zero_init=True",
+    "n_params": 428356
+  },
+  "n_summary_rows": 80,
+  "n_skipped": 18,
+  "n_exposure_rows": 46,
+  "rerun_command": "git checkout <commit> && conda run -n microscopy python experiments/01_progressive_benchmark.py --config <REPO>/runs/progressive_pilot/20261216T123715Z_59788/progressive.yaml --no-smoke --set seed=42 --set data.source=nhf --set data.max_waveforms=8192 --set train.epochs=5 --set train.batch_size=64 --set train.subset_seed=42 --set eval.subset_seed=42 --set eval.max_test_waveforms=null --set run.tag=pilot_P_20261216T123715Z_59788 --set model.name=interpolation_residual --set train.loss=full_mse --set train.state_mode=teacher_forced --set model.interpolation_residual.interpolation=linear --set model.interpolation_residual.zero_init=true",
+  "comparability_note": "v0.2 evaluation subsets are seeded whole-position groups; numbers are not comparable with v0.1 runs that used test_idx[:cap]",
+  "evaluation_scope": "exploratory / in-file (spatial block split of an explored file)"
+}

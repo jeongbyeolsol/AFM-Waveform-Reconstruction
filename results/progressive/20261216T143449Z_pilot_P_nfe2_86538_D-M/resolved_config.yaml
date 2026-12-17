@@ -1,0 +1,180 @@
+config:
+  seed: 42
+  run:
+    output: results/progressive
+    tag: ms_D-M
+    progress: true
+  data:
+    source: nhf
+    root: datasets/Polzmer_WMNMA
+    files:
+    - fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf
+    signal_id: fast_in_deflection_16bit
+    segments:
+    - scan_forward
+    - scan_backward
+    unit: V
+    max_waveforms: 8192
+    out_of_range: drop_position
+    split:
+      mode: spatial_block
+      block_size: 64
+      buffer: 2
+      fractions:
+      - 0.7
+      - 0.15
+      - 0.15
+      max_fb_offset_pitch: 2.0
+      files:
+        train: []
+        val: []
+        test: []
+    synthetic:
+      grid: 48
+      n: 612
+      seed: 0
+      block_size: 8
+      buffer: 1
+  forward:
+    pattern: nested_uniform
+    schedule: explicit
+    budgets:
+    - 612
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    k_min: 16
+    steps: 8
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+  model:
+    name: interpolation_residual
+    hidden: 128
+    depth: 3
+    cond: log_budget
+    cond_dim: 32
+    n_freq: 6
+    dropout: 0.0
+    interpolation_residual:
+      interpolation: linear
+      input_mode: xmp
+      zero_init: true
+  train:
+    batch_size: 64
+    epochs: 5
+    lr: 0.001
+    weight_decay: 0.0
+    grad_clip: 1.0
+    loss: full_mse
+    include_full_budget: false
+    exclude_budgets: []
+    val_budgets: null
+    val_max_waveforms: 2048
+    subset_seed: 42
+    state_mode: unrolled
+    rollout_prob: 0.25
+    rollout_steps: 1
+    rollout_warmup_epochs: 1
+    rollout_weight: 1.0
+    rollout_method: refresh
+    unroll:
+      supervision: multi
+      detach_between_steps: true
+      reverse_method: refresh
+      nfe: 2
+      prob: 0.25
+      warmup_epochs: 1
+      weight: 1.0
+      final_weight: 0.5
+    extra_val_criteria:
+    - refresh2
+    max_batches_per_epoch: null
+    device: auto
+    cpu_threads: 1
+    deterministic: true
+    smoke: false
+  eval:
+    budgets:
+    - 16
+    - 32
+    - 64
+    - 128
+    heldout_budgets:
+    - 24
+    - 48
+    - 96
+    methods:
+    - linear
+    - pchip
+    - direct
+    - cold
+    - refresh
+    reverse_steps:
+    - 2
+    - 4
+    - all
+    nearest_path_nfe:
+    - 2
+    extra_patterns:
+    - independent_uniform
+    batch_size: 512
+    max_test_waveforms: null
+    subset_seed: 42
+    subset_manifest: null
+    device: cpu
+    reverse_budgets: null
+    feature_max_shift: 40
+    trajectory_metrics: true
+    diagnostic_max_waveforms: 256
+    plot_waveforms: 2
+    plot_budgets:
+    - 16
+    - 32
+  smoke:
+    data.max_waveforms: 1024
+    train.epochs: 2
+    train.max_batches_per_epoch: 15
+    train.val_max_waveforms: 256
+    eval.max_test_waveforms: 128
+    eval.diagnostic_max_waveforms: 32
+    run.tag: smoke
+cli_overrides:
+- seed: 42
+- data.source: nhf
+- data.max_waveforms: 8192
+- train.epochs: 5
+- train.batch_size: 64
+- train.lr: 0.001
+- train.grad_clip: 1.0
+- train.subset_seed: 42
+- eval.subset_seed: 42
+- eval.max_test_waveforms: null
+- run.progress: true
+- train.extra_val_criteria:
+  - refresh2
+- eval.nearest_path_nfe:
+  - 2
+- eval.trajectory_metrics: true
+- model.name: interpolation_residual
+- model.interpolation_residual.interpolation: linear
+- model.interpolation_residual.input_mode: xmp
+- model.interpolation_residual.zero_init: true
+- train.state_mode: unrolled
+- train.unroll.reverse_method: refresh
+- train.unroll.nfe: 2
+- train.unroll.prob: 0.25
+- train.unroll.warmup_epochs: 1
+- train.unroll.weight: 1.0
+- train.unroll.final_weight: 0.5
+- train.unroll.supervision: multi
+- train.unroll.detach_between_steps: true
+- run.tag: ms_D-M
+smoke_overrides_applied: []
+checkpoint: null
+track_version: 0.2.0

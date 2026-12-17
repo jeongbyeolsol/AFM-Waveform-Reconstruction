@@ -1,0 +1,3 @@
+role	run_id	run_dir
+smoke_gate	20261217T141549Z_stage0_pilot_126264_smokegate	results/spatial/stage0/20261217T141549Z_stage0_pilot_126264_smokegate
+pilot	20261217T141549Z_stage0_pilot_126264	results/spatial/stage0/20261217T141549Z_stage0_pilot_126264

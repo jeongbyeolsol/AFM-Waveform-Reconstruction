@@ -1,0 +1,15 @@
+{
+  "arm": "SP-CONCAT-S1",
+  "epoch": 100,
+  "weights_sha256": "7c6e053c7063bb69b5d8ee4d5781a79475fb400741bdb4bbdb811c860719fce3",
+  "parent_weights_sha256": "7c6e053c7063bb69b5d8ee4d5781a79475fb400741bdb4bbdb811c860719fce3",
+  "weights_exact": true,
+  "weights_max_abs_diff": 0.0,
+  "metrics_n_values": 96,
+  "metrics_exact": true,
+  "metrics_max_abs_diff": 0.0,
+  "metrics_max_rel_diff": 0.0,
+  "metrics_missing_rows": [],
+  "metric_rel_tol": 1e-06,
+  "metrics_within_tolerance": true
+}

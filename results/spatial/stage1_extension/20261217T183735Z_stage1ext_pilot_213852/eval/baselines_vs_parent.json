@@ -1,0 +1,16 @@
+{
+  "LIN": {
+    "n_values": 96,
+    "exact": true,
+    "max_abs_diff": 0.0,
+    "max_rel_diff": 0.0,
+    "missing_rows": []
+  },
+  "PCHIP": {
+    "n_values": 96,
+    "exact": true,
+    "max_abs_diff": 0.0,
+    "max_rel_diff": 0.0,
+    "missing_rows": []
+  }
+}

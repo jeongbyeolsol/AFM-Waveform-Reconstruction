@@ -1,0 +1,17 @@
+suite_id=20261217T171345Z_stage1_pilot_185526
+mode=pilot
+stage=prepare
+resume=none
+gate=none
+arms=all
+skip_tests=1
+started_utc=2026-12-17T17:13:45Z
+git_commit=2c7401b5bd872d4752d923dfdfc0694e869e3bbc
+git_branch=main
+conda_env=microscopy
+source_content_sha256=f9d0b7035c1c82e580b0e6d991d41dbbf4807c0a9e857f56291852072239fcd2
+config_sha256=3f4dd825d9fbc8390c7bb4e4b67e4ba51c2c04e59427f65ad1bf0bdc4d9c154e
+worktree_dirty=yes
+finished_utc=2026-12-17T17:13:59Z
+exit_code=0
+last_stage=done

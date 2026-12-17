@@ -1,0 +1,19 @@
+{
+  "sparse_only": {
+    "K": 16,
+    "rows": 8,
+    "prediction_unchanged": true,
+    "prediction_finite": true,
+    "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+  },
+  "runtime": {
+    "K": 16,
+    "rows": 512,
+    "seconds": 0.015300191000278573,
+    "waves_per_second": 33463.634538332095,
+    "nfe": 1,
+    "batch": 1024,
+    "device": "cuda",
+    "protocol": "1 warm-up batch, then one timed pass (includes host<->device copies and DC-free model calls)"
+  }
+}

@@ -1,0 +1,3 @@
+arm,target_arm,width,count,target,rel_mismatch,within_tolerance,tolerance,search,rule
+SP-CAP-MEAN,SP-WMEAN-S1,147,508384,506700,0.0033234655614762187,True,0.02,"[128, 4096]","argmin |count - target| over integer widths, ties -> smaller width; no training/validation"
+SP-CAP-CONCAT,SP-CONCAT-S1,257,1056844,1055044,0.0017060899829770132,True,0.02,"[128, 4096]","argmin |count - target| over integer widths, ties -> smaller width; no training/validation"

@@ -1,0 +1,247 @@
+{
+  "arm": "S16-W256",
+  "slots": [
+    "S16"
+  ],
+  "n_slots": 8,
+  "hidden": 256,
+  "input_dim": 6732,
+  "context_input_dim": 4896,
+  "n_params": 2304580,
+  "n_params_expected": 2304580,
+  "n_params_config": 2304580,
+  "ctx_proj_params": 1253376,
+  "init_sha256": "9b71130a8832e8ec171dbe2847ccc41502e58945416f587913ac8a0bbc086848",
+  "base_init_sha256": "6fc11d1c0e6e3036b2ac30bf58267d7e303503f3231424c4ed9ecf981925ff92",
+  "ctx_proj_zero_init": true,
+  "epochs": 300,
+  "updates": 9600,
+  "plan_updates": 9600,
+  "plan_consumed_ok": true,
+  "consumed_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "resumed_from_epoch": null,
+  "history_monotone": true,
+  "milestones_done": [
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "milestones_expected": [
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "milestone_evals_done": [
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "checkpoints": {
+    "25": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_025.pt",
+      "sha256": "86eac0367462fc3966841dcac1c69bd731c92af82fc48e4885f29713c7bc2785",
+      "weights_sha256": "8b3dd7bdc7ee026b33b146612c1f0ff1cd5c5d4e8dffa489ed71df9fe0ab46ef",
+      "optimizer_sha256": "22209591d468d578ebd95c4cd6a7ea35bf26b7b2683db6bf037d0e984b820061",
+      "updates": 800,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 800.0,
+        "step_max": 800.0,
+        "complete": true
+      }
+    },
+    "50": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_050.pt",
+      "sha256": "d5ee5f326e41a980efe14ec9f25459d5159b3e4390812e7d29ce321635ada302",
+      "weights_sha256": "65b1f441ff1a7797a7c32d37eb1fd452491c0b200a938ea2138d436f09e2c067",
+      "optimizer_sha256": "d26d5ed67b8e85b13684d2f53fbc7fa934e585a27fe2d632aef37f1749d84d60",
+      "updates": 1600,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 1600.0,
+        "step_max": 1600.0,
+        "complete": true
+      }
+    },
+    "100": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_100.pt",
+      "sha256": "3ea219153be27491890d4433fcdcccc1d4cdf3ff84f174659f03648c1d17159f",
+      "weights_sha256": "c58412a1bd89c11f73bcd506b79c971aa5c8f0282afb624b275d8cd12acb9c62",
+      "optimizer_sha256": "11707d9642276a4ed7cbd0f81b67c42b62f5e147443a2f7197e88d4a1f09baa8",
+      "updates": 3200,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 3200.0,
+        "step_max": 3200.0,
+        "complete": true
+      }
+    },
+    "150": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_150.pt",
+      "sha256": "a66d2188067e8c37bc877cb2ebae43980363019d5ffdd1865a5f749f4cb255c2",
+      "weights_sha256": "5cb09719b9078c6a847eab8e699597939bf92388ccc67520cc8e923326e0e363",
+      "optimizer_sha256": "07c7125ae4ef7918c4c45e3a1945b4603cc7b5426a50fdc48d631a8aefbe0cb0",
+      "updates": 4800,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 4800.0,
+        "step_max": 4800.0,
+        "complete": true
+      }
+    },
+    "200": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_200.pt",
+      "sha256": "b3c1217f78b1cc36f7637cb7f989f5336591f537c78950ab595c6a70ce80c91e",
+      "weights_sha256": "e0c420bd9745ecf74ac35dcfdf3f7b4593b0e143c839252fbe56e5758f9b16c7",
+      "optimizer_sha256": "7b8868ac5a526ead98219e17412627115b641b6e09021cfb1d01f0da2ba11ed8",
+      "updates": 6400,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 6400.0,
+        "step_max": 6400.0,
+        "complete": true
+      }
+    },
+    "250": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_250.pt",
+      "sha256": "2156aaba9ec164c1a23a6b52a9cd92f9f8cedeba7ba33682e7625cf67a92bb64",
+      "weights_sha256": "6164c0113712a1b13505267fa40bdcb10c2c0b80b17b958f7de37dee938b8777",
+      "optimizer_sha256": "5a3c48f9802e05b99d34cd75e60616b48ebb0e06e8898c0327e391d94fdfe898",
+      "updates": 8000,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 8000.0,
+        "step_max": 8000.0,
+        "complete": true
+      }
+    },
+    "300": {
+      "path": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/epoch_300.pt",
+      "sha256": "c3b01b01609e2ad7de9ca6c7945788f6c513b19c7097790b3612b2212014691d",
+      "weights_sha256": "c8900cce7498621315e81b4c57e6a1e724ff10a996620b185da0b3089dfe2201",
+      "optimizer_sha256": "1dbe454a67053662991c63985f38386f76b6c441673c61ec93a55c100c0282f5",
+      "updates": 9600,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 9600.0,
+        "step_max": 9600.0,
+        "complete": true
+      }
+    }
+  },
+  "checkpoints_complete": true,
+  "last_checkpoint": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272/arms/S16-W256/checkpoints/last.pt",
+  "device": "cuda",
+  "device_info": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1,
+    "torch": "2.14.0+rocm10.1.0",
+    "deterministic_algorithms": true
+  },
+  "train_seconds": 193.21311930406955,
+  "peak_gpu_memory_bytes": 219073024,
+  "peak_rss_mb": 1791.21875,
+  "sparse_only": {
+    "16": {
+      "K": 16,
+      "rows": 8,
+      "prediction_unchanged": true,
+      "prediction_finite": true,
+      "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+    },
+    "32": {
+      "K": 32,
+      "rows": 8,
+      "prediction_unchanged": true,
+      "prediction_finite": true,
+      "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+    },
+    "64": {
+      "K": 64,
+      "rows": 8,
+      "prediction_unchanged": true,
+      "prediction_finite": true,
+      "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+    },
+    "128": {
+      "K": 128,
+      "rows": 8,
+      "prediction_unchanged": true,
+      "prediction_finite": true,
+      "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+    }
+  },
+  "runtime": {
+    "K": 16,
+    "rows": 512,
+    "seconds": 0.025016485000378452,
+    "waves_per_second": 20466.504386697587,
+    "nfe": 1,
+    "batch": 1024,
+    "device": "cuda",
+    "protocol": "1 warm-up batch, then one timed pass (includes host<->device copies and DC-free model calls)"
+  },
+  "observed_exact": true,
+  "metrics_finite": true
+}

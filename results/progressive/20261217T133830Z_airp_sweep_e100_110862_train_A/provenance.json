@@ -1,0 +1,84 @@
+{
+  "executable": "<CONDA_ROOT>/envs/microscopy/bin/python",
+  "environment": {
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "CONDA_PREFIX": "<CONDA_ROOT>/envs/microscopy",
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "version": "0.3.31.dev"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "version": "0.3.34.106.0"
+    }
+  ],
+  "torch_interop_threads": 16,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "numpy": "2.5.3",
+  "torch": "2.14.0+rocm10.1.0",
+  "scipy": "1.18.1",
+  "h5py": "3.16.0",
+  "yaml": "6.0.5",
+  "torch_threads": 1,
+  "commit": "b8dbe7cfd47ce463574ced5e36104e500ee38406",
+  "branch": "main",
+  "dirty": true,
+  "dirty_files": [
+    "?? results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_A/",
+    "?? results/progressive_airp_extended/",
+    "?? scripts/run_progressive_airp_budget_sweep.sh"
+  ],
+  "argv": [
+    "experiments/01_progressive_benchmark.py",
+    "--config",
+    "results/progressive_airp_extended/20261217T133830Z_airp_sweep_e100_110862/configs/A.yaml",
+    "--no-smoke",
+    "--train-only",
+    "--run-id",
+    "20261217T133830Z_airp_sweep_e100_110862_train_A"
+  ],
+  "cwd": "<REPO>",
+  "time": "2026-12-17T22:39:52+0900",
+  "seeds": {
+    "seed": 42,
+    "python_random": true,
+    "numpy_global": true,
+    "torch_manual_seed": true,
+    "torch_deterministic_algorithms": true,
+    "note": "CPU float32 runs with the same thread count are expected to be repeatable; bitwise determinism across devices/thread counts is not guaranteed."
+  },
+  "device": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1
+  },
+  "progress_bars": {
+    "mode": "log",
+    "interval_s": 30.0,
+    "line_mode": true,
+    "stderr_isatty": false
+  }
+}

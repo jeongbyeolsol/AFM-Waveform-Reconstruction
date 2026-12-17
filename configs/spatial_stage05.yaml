@@ -1,0 +1,100 @@
+# Spatial / SCSE Stage 0.5 (instruction.md, 2026-12-17): predicted interpolation-residual similarity.
+# The split, centers, contexts, masks, Stage 0 normalization and POD basis come from the Stage 0 run
+# (stage0.run_dir); nothing here redefines them. Values are the instruction's protocol, not tuned optima.
+# Overrides: experiments/spatial_stage05.py --set key.sub=value (recorded in resolved_config.yaml).
+seed: 42
+
+stage0:
+  run_dir: results/spatial/stage0/20261217T141549Z_stage0_pilot_126264   # Stage 0 pilot (commit 7c392e7)
+
+data:
+  read_slab_blocks: 4096
+  out_of_range: drop_position     # Stage 0 QC already excluded invalid XY groups; any invalid read fails
+  subset: null                    # null = full manifest; smoke: {train_groups, val_groups, seed}
+  chunk_centers: 128              # centers per feature chunk (memory bound)
+
+p_model:                          # = effective_model_config of results/progressive/..._eval_e100_P
+  name: interpolation_residual
+  hidden: 128
+  depth: 3
+  cond: log_budget
+  cond_dim: 32
+  n_freq: 6
+  dropout: 0.0
+  interpolation_residual: {interpolation: linear, input_mode: xmp, zero_init: true}
+  input_encoding: {mode: legacy}
+
+p_forward:
+  pattern: nested_uniform
+  schedule: explicit
+  budgets: [612, 306, 153, 128, 77, 64, 39, 32, 16]   # training K = all but N (include_full_budget: false)
+  k_min: 16
+  steps: 8
+  include_endpoints: true
+  priority_seed: 0
+  noise_std: 0.0
+  synthetic_budgets: [160, 128, 64, 32, 16]          # used only when the Stage 0 run is synthetic (N = 160)
+
+p_train:
+  batch_size: 64
+  epochs: 100
+  lr: 0.001
+  weight_decay: 0.0
+  grad_clip: 1.0
+  loss: full_mse
+  state_mode: teacher_forced
+  include_full_budget: false
+  exclude_budgets: []
+  save_epochs: [25, 50, 100]
+  primary_epoch: 100              # fixed milestone (never replaced by a "best" checkpoint)
+  max_batches_per_epoch: null
+  device: auto                    # auto: ROCm GPU if a real kernel runs, else CPU (fallback recorded)
+  cpu_threads: 1
+  deterministic: true
+  infer_batch: 2048
+
+oof:
+  folds: 2
+  fold_seed: 42
+  buffer: 2                       # Chebyshev cells removed around the predicted fold from training centers
+  model_seed: same                # same = p seed (fresh init, no warm start); or an integer
+
+eval:
+  budgets: [16, 32, 64, 128]      # must equal the Stage 0 budgets
+  primary: [16, 32]
+
+similarity:
+  norm_threshold: 1.0e-12
+  saturation: [0.99, 0.999]
+  analysis_radii: [1, 2]          # similarity statistics; R2 = optional diagnostic
+  oracle_flat_range: 0.05         # centers whose 8 ORACLE-E cosines span < this are aggregated separately
+
+probe:
+  ridge_lambda: 0.01
+  softmax_beta: 4.0
+  scale_floor: 1.0e-8
+  radii: [1]                      # probe arms (R1 primary); add 2 for the optional 5x5 diagnostic
+  descs_a: [RAW, RES, POD8, PRES, LOORES]
+  descs_b: [RAW, RES, POD8, PRES, LOORES]          # POD8 optional in Probe B (instruction §5.2)
+  beta_sweep: []                  # optional validation diagnostic only, e.g. [1, 16, 64]; never selected
+  bootstrap: {seed: 42, draws: 2000, block_size: 64}
+  heuristic_rel_gain: 0.01
+
+oracle:
+  enabled: true                   # false: operational arms only (identical results), no ORACLE arms
+
+analysis:
+  example_centers: 4
+
+run:
+  output: results/spatial/stage05
+  raw_output: runs/spatial/stage05
+
+modes:                            # applied before --set
+  smoke:
+    data.subset: {train_groups: 48, val_groups: 24, seed: 42}
+    p_train.epochs: 2
+    p_train.save_epochs: [1, 2]
+    p_train.primary_epoch: 2
+    probe.bootstrap.draws: 200
+  pilot: {}

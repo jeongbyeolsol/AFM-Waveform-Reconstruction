@@ -1,0 +1,8 @@
+rank,arm,best_val_missing_rmse_norm,best_epoch,rel_improvement_vs_P0,comparator,rel_improvement_vs_comparator,heuristic_ge_1pct_vs_comparator,note
+1,S0,0.009337458480888645,46,0.0077355274368401915,P0,0.0077355274368401915,False,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+2,A025,0.009342657531446781,46,0.007183039501235714,S2,0.09294911815181811,True,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+3,P0,0.009410251741421988,39,0.0,NA,NA,False,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+4,A01,0.009565057695396386,43,-0.016450777112898562,S2,0.07135694652884413,True,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+5,S2,0.010300036876002413,46,-0.09455487047852024,P0,-0.09455487047852024,False,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+6,S3,0.0103017967852147,48,-0.09474189089632061,P0,-0.09474189089632061,False,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+7,S1,0.010451226873596063,43,-0.11062139045567901,P0,-0.11062139045567901,False,"validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"

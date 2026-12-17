@@ -1,0 +1,33 @@
+{
+  "run_id": "20261217T171345Z_stage1_pilot_185526",
+  "mode": "pilot",
+  "version": "0.1.0",
+  "status": "complete",
+  "completed": [
+    "prepare",
+    "report"
+  ],
+  "arms_done": [
+    "SP-B0",
+    "SP-CAP-CONCAT",
+    "SP-CAP-MEAN",
+    "SP-CONCAT-S1",
+    "SP-CONCAT-S16",
+    "SP-CONCAT-S4",
+    "SP-RAND-CONCAT",
+    "SP-UNIFORM-S1",
+    "SP-WMEAN-S1",
+    "SP-WMEAN-S16",
+    "SP-WMEAN-S4"
+  ],
+  "arms_failed": {},
+  "all_invariants_pass": true,
+  "stage_seconds_this_invocation": {
+    "train": 661.6074137980031,
+    "report": 2.603111436998006
+  },
+  "total_seconds_this_invocation": 664.6244985399971,
+  "peak_rss_mb": 1755.34375,
+  "no_test_evaluation": true,
+  "raw_dir": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526"
+}

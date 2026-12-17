@@ -1,0 +1,111 @@
+{
+  "parent_run": "20261217T171345Z_stage1_pilot_185526",
+  "parent_commit_recorded": "5799be4a4fef35b9cc9643c771ce26274263fac0",
+  "extension_run": "20261217T183735Z_stage1ext_pilot_213852",
+  "extension_commit_recorded": "2583fc2312132a960bd466d20c71b8de9c0b8178",
+  "parent_data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "expected_data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "parent_plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "expected_prefix_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "recomputed_prefix_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "extension_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "recomputed_full_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "extension_data_sha256": "2a01b364fbea1f199c611189f28bdf017ec5ee0b20a494ead7049e3ba93d7bd0",
+  "extension_full_data_digest_recomputed": "2a01b364fbea1f199c611189f28bdf017ec5ee0b20a494ead7049e3ba93d7bd0",
+  "arrays_source": "parent_raw_cache (read-only)",
+  "arrays_dir": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+  "config_differences": {},
+  "normalization": {
+    "mean": 0.1370011388793652,
+    "std": 1.0828900789458937,
+    "recomputed_mean": 0.1370011388793652,
+    "recomputed_std": 1.0828900789458937,
+    "equal": true
+  },
+  "counts": {
+    "train_groups": 1024,
+    "val_groups": 256,
+    "train_waves": 2048,
+    "val_waves": 512
+  },
+  "used": {
+    "subset": false,
+    "train_groups": 1024,
+    "val_groups": 256,
+    "used_digest": "2a01b364fbea1f199c611189f28bdf017ec5ee0b20a494ead7049e3ba93d7bd0"
+  },
+  "new_context": {
+    "kind": "EXT",
+    "offsets": [
+      [
+        -16,
+        -8
+      ],
+      [
+        -16,
+        8
+      ],
+      [
+        -8,
+        -16
+      ],
+      [
+        -8,
+        16
+      ],
+      [
+        8,
+        -16
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        16,
+        -8
+      ],
+      [
+        16,
+        8
+      ]
+    ],
+    "sha256": {
+      "train": "143c85710589f81d92882f0e1625d8e3f4037d9fac1b5af199712742debe0017",
+      "val": "9ccc4d76eafc10d076b199da18897a527ab9bcc2f2d132a071779fab5d95b35d"
+    },
+    "units": "V",
+    "shape": {
+      "train": [
+        2048,
+        8,
+        306
+      ],
+      "val": [
+        512,
+        8,
+        306
+      ]
+    }
+  },
+  "combined_data_sha256": "6a7e8c90941f180639b98e73de2ba9d15d58148bc718d08f233366b46a7dbf00",
+  "identity": {
+    "parent": "<REPO>/results/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+    "parent_expected": {
+      "data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+      "plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95"
+    },
+    "extension": "<REPO>/results/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852",
+    "references": [
+      "SP-B0",
+      "SP-CONCAT-S4",
+      "SP-CONCAT-S16"
+    ]
+  },
+  "references": [
+    "SP-B0",
+    "SP-CONCAT-S4",
+    "SP-CONCAT-S16"
+  ],
+  "note": "parent hashes (data / plan) are verified separately from the new context digest and the combined input digest (combined = parent data + used subset + EXT arrays + offsets)"
+}

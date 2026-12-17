@@ -1,0 +1,15 @@
+{
+  "arm": "SP-B0",
+  "epoch": 50,
+  "weights_sha256": "069e72ed29a06dc2f29b202678bfa75bb1092df7bfbedb8eed358b0a3a78276c",
+  "parent_weights_sha256": "069e72ed29a06dc2f29b202678bfa75bb1092df7bfbedb8eed358b0a3a78276c",
+  "weights_exact": true,
+  "weights_max_abs_diff": 0.0,
+  "metrics_n_values": 96,
+  "metrics_exact": true,
+  "metrics_max_abs_diff": 0.0,
+  "metrics_max_rel_diff": 0.0,
+  "metrics_missing_rows": [],
+  "metric_rel_tol": 1e-06,
+  "metrics_within_tolerance": true
+}

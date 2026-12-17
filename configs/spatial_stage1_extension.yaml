@@ -1,0 +1,98 @@
+# Spatial Stage 1 epoch extension (instruction.md, Research Log 09-1): SP-B0 and SP-CONCAT-S1/S4/S16
+# retrained from the same initialization for 300 epochs on the parent Stage 1 data contract.
+# The fixed settings below MUST equal the parent run's resolved config (checked; mismatch = blocker).
+# Overrides: --set key.sub=value (recorded); modes.<mode> is applied before --set.
+seed: 42
+
+parent:
+  run_dir: results/spatial/stage1/20261217T171345Z_stage1_pilot_185526
+  expected:                         # hard checks against the parent run (null = take the parent's own record)
+    data_sha256: ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a
+    plan_sha256: 6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95   # 100-epoch prefix digest
+  commit: 5799be4a4fef35b9cc9643c771ce26274263fac0                                   # recorded only
+  force_rebuild: false              # true: rebuild train/val arrays from the parent manifests (verified by digest)
+
+arms:                               # training order; same initialization rule as Stage 1
+  - {id: SP-B0, context: none, source: none}
+  - {id: SP-CONCAT-S1, context: concat, source: local, stride: 1}
+  - {id: SP-CONCAT-S4, context: concat, source: local, stride: 4}
+  - {id: SP-CONCAT-S16, context: concat, source: local, stride: 16}
+
+model:                              # = parent (checked)
+  name: interpolation_residual
+  hidden: 128
+  depth: 3
+  cond: log_budget
+  cond_dim: 32
+  n_freq: 6
+  dropout: 0.0
+  interpolation_residual: {interpolation: linear, input_mode: xmp, zero_init: true}
+  input_encoding: {mode: legacy}
+
+forward:                            # = parent (checked)
+  pattern: nested_uniform
+  schedule: explicit
+  budgets: [612, 306, 153, 128, 77, 64, 39, 32, 16]
+  k_min: 16
+  steps: 8
+  include_endpoints: true
+  priority_seed: 0
+  noise_std: 0.0
+  synthetic_budgets: [160, 128, 64, 32, 16]
+
+train:
+  plan_seed: 42                     # same generator, never re-seeded at epoch 100 (prefix = parent plan)
+  batch_size: 64
+  epochs: 300
+  save_epochs: [25, 50, 100, 150, 200, 250, 300]
+  primary_epoch: 300                # fixed in advance; never replaced by a best checkpoint
+  lr: 0.001
+  weight_decay: 0.0
+  grad_clip: 1.0
+  loss: full_mse
+  loss_after_dc: false
+  include_full_budget: false
+  max_batches_per_epoch: null
+  device: auto
+  cpu_threads: 1
+  deterministic: true
+  eval_batch: 1024
+  save_last_every_epoch: true       # full checkpoint (model + AdamW + RNG + history) after every epoch
+
+eval:
+  budgets: [16, 32, 64, 128]
+  primary: [16, 32]
+  runtime_budget: 16
+
+bootstrap: {seed: 42, draws: 2000, block_size: 64}
+
+comparisons:                        # [arm, reference]; every milestone, primary and per K
+  - [SP-CONCAT-S1, SP-B0]
+  - [SP-CONCAT-S4, SP-B0]
+  - [SP-CONCAT-S16, SP-B0]
+  - [SP-CONCAT-S4, SP-CONCAT-S1]
+  - [SP-CONCAT-S16, SP-CONCAT-S1]
+  - [SP-CONCAT-S16, SP-CONCAT-S4]
+
+prefix_check:                       # pilot: new run vs parent at common milestones (25 / 50 / 100)
+  metric_rel_tol: 1.0e-6            # explicit tolerance; larger differences are reported (not hidden)
+
+curves: {windows: [10, 25]}
+
+smoke:                              # used only in --mode smoke
+  train_groups: 64                  # seeded subset of the parent train / val XY groups (F + B kept together)
+  val_groups: 32
+  seed: 42
+  prefix_probe_epochs: 1            # full-data, full-plan probe: epoch 1 of every arm vs the parent history
+
+run:
+  output: results/spatial/stage1_extension
+  raw_output: runs/spatial/stage1_extension
+
+modes:
+  smoke:
+    train.epochs: 3
+    train.save_epochs: [1, 2, 3]
+    train.primary_epoch: 3
+    bootstrap.draws: 200
+  pilot: {}

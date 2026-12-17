@@ -1,0 +1,13 @@
+{
+  "parent_contract_ok": true,
+  "parent_data_sha_expected": true,
+  "parent_complete": true,
+  "config_matches_parent": true,
+  "arm_strides_in_parent": true,
+  "normalization_recomputed_equal": true,
+  "plan_prefix_digest_ok": true,
+  "plan_prefix_history_ok": true,
+  "init_matches_parent": true,
+  "no_test_waveform_read": true,
+  "run_plan_prefix_ok": true
+}

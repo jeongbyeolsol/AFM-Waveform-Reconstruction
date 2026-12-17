@@ -1,0 +1,85 @@
+{
+  "run_id": "20261217T153600Z_stage05_pilot_152547",
+  "mode": "pilot",
+  "version": "0.1.0",
+  "status": "complete",
+  "completed_stages": [
+    "prepare",
+    "fit-p",
+    "oof",
+    "analyze"
+  ],
+  "stage_seconds_this_invocation": {
+    "prepare": 0.018889036000473425,
+    "fit-p": 65.12666118700145,
+    "oof": 94.14577096499852,
+    "analyze": 137.27665038399937
+  },
+  "peak_rss_mb_by_stage": {
+    "prepare": 803.203125,
+    "fit-p": 1494.98828125,
+    "oof": 1494.98828125,
+    "analyze": 3706.3671875
+  },
+  "total_seconds_this_invocation": 297.09180933800235,
+  "no_test_evaluation": true,
+  "raw_dir": "<REPO>/runs/spatial/stage05/20261217T153600Z_stage05_pilot_152547",
+  "note": null,
+  "analyze": {
+    "timings": {
+      "read": 2.04826680199767,
+      "p_inference_cache": 20.886189769997145,
+      "oracle_strata": 0.4932477329966787,
+      "features_probes": 97.07261625599858,
+      "analysis": 11.628252333001,
+      "paired_bootstrap": 0.4547652660003223,
+      "figures": 2.2903182660011225
+    },
+    "reader": {
+      "requests": 1,
+      "h5_reads": 51116,
+      "blocks_read": 54418,
+      "refused_requests": 0,
+      "cache_rows": 54418,
+      "cache_bytes": 266539364
+    },
+    "cache": {
+      "built": 32,
+      "reused": 0,
+      "rows_predicted": 606128,
+      "bytes": 1338334720,
+      "seconds": 20.858878705999814,
+      "total_bytes": 1338334720,
+      "dc": {
+        "val": {
+          "max_abs_ehat_observed": 0.0,
+          "xhat_observed_exact": true,
+          "finite": true,
+          "rows": 256176
+        },
+        "oof": {
+          "max_abs_ehat_observed": 0.0,
+          "xhat_observed_exact": true,
+          "finite": true,
+          "rows": 349952
+        }
+      }
+    },
+    "device": {
+      "requested": "auto",
+      "torch_hip": "7.16.26385",
+      "torch_cuda": null,
+      "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+      "CONDA_DEFAULT_ENV": "microscopy",
+      "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+      "device": "cuda",
+      "name": "AMD Radeon(TM) 780M Graphics",
+      "torch_cpu_threads": 1,
+      "torch": "2.14.0+rocm10.1.0",
+      "deterministic_algorithms": true
+    },
+    "seconds": 137.27655061199766
+  },
+  "all_invariants_pass": true,
+  "neural_network": "point-wise P only (Stage 0.5-A)"
+}

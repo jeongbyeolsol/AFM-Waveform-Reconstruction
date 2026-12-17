@@ -1,0 +1,16 @@
+suite_id=20261217T183735Z_stage1ext_pilot_213852
+mode=pilot
+resume=none
+gate=<REPO>/results/spatial/stage1_extension/20261217T181347Z_stage1ext_smoke_204058
+arms=all
+skip_tests=0
+started_utc=2026-12-17T18:37:35Z
+git_commit=bcbfc9765942d2d41c0a853b927ef01aca83e74c
+git_branch=main
+conda_env=microscopy
+source_content_sha256=de074348b0711b238d4145a3698e7cf9b702124ec7cd81e520e1ee3c5409c111
+config_sha256=671b01f8265bccb5ad030055fdd8e38f088c5d6a0b736225ddc3bfa041bc404b
+worktree_dirty=no
+finished_utc=2026-12-17T19:03:23Z
+exit_code=0
+last_stage=done

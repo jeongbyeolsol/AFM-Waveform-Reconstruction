@@ -1,0 +1,10 @@
+{
+  "mean": 0.13160930470556884,
+  "std": 1.0844571511756902,
+  "n_values": 1253376,
+  "source": "train",
+  "unit": "V",
+  "fitted_on": "train center waveforms (F + B), full-rate (offline supervision stat)",
+  "n_train_waves": 2048,
+  "preprocessing_sha256": "357ec01c6c111ecad37a58238645a292e5808493ee96bc1c000970f15a015ccc"
+}

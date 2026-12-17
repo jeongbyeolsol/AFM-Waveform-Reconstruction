@@ -1,0 +1,20 @@
+ D results/ablation/.gitkeep
+ D results/baselines/.gitkeep
+ D results/learnable/.gitkeep
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_A01/
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_A025/
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_P0/
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S0/
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S1/
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S2/
+?? results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S3/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_A01/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_A025/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_P0/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_S0/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_S1/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_S2/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_eval_S3/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_prog_P0/
+?? results/progressive/20261217T111259Z_spdx_evaluate_e50_73469_prog_S0/
+?? results/progressive_spd_extended/20261217T105830Z_spdx_core_e50_65076/

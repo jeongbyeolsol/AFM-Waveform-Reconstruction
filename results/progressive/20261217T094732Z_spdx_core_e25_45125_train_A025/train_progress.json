@@ -1,0 +1,209 @@
+{
+  "status": "complete",
+  "epochs_done": 25,
+  "epochs": 25,
+  "best_epoch": 23,
+  "best_val_score": 0.012095450182962373,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0005554793002947202,
+      "val": 0.01870548351497506,
+      "batches": 89,
+      "batch_order_sha256": "8d689f81a4c8bcf03bd333f6e5c4c05dfb93caed73de3930ace2d433e400e2b0",
+      "alpha": null
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.00045660045324939856,
+      "val": 0.016799788404849414,
+      "batches": 89,
+      "batch_order_sha256": "b8ed6c98b26ff27db8c328d912d153b845e4c6e25cca5342d9133f9282427e5b",
+      "alpha": null
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.00043901188342879117,
+      "val": 0.0169697951048587,
+      "batches": 89,
+      "batch_order_sha256": "0ff55a1ed19468e6737bf659747313680dba79ef5124deec2eace456ecaf20f1",
+      "alpha": null
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0004086963059982348,
+      "val": 0.01675132513925373,
+      "batches": 89,
+      "batch_order_sha256": "89dd2cf79109fa72515013a2e009b0f2480e2e56e8542e9fd9255655bad3aed4",
+      "alpha": null
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.00039282507293208845,
+      "val": 0.016006207474635853,
+      "batches": 89,
+      "batch_order_sha256": "650bc79077237fb6db89d1136f78df47dd372d814a0d2a03210ea48d394d9a23",
+      "alpha": null
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.00037923161142500476,
+      "val": 0.01638649717536509,
+      "batches": 89,
+      "batch_order_sha256": "5fbe8aae7660d3fe182306f1b3067382bb0ed992eef79201a1baeb56463fb272",
+      "alpha": null
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00039351621271226176,
+      "val": 0.01602640763613429,
+      "batches": 89,
+      "batch_order_sha256": "eb87b53c3a051099ff67af98582b2f08825f497e6bf75d32f7ebe9c2653b044c",
+      "alpha": null
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0003943088197272292,
+      "val": 0.01572707741450494,
+      "batches": 89,
+      "batch_order_sha256": "4f54db4e6f441ea80eab8464dbf0b49ea5a83911120448ef471ab0f90ee3b8d6",
+      "alpha": null
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.00035186444544573473,
+      "val": 0.01442730736491181,
+      "batches": 89,
+      "batch_order_sha256": "c849cc1d346d74cde9805998b915185f25a84f3b373236196a27e0fa2efcbcad",
+      "alpha": null
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0003359825172124096,
+      "val": 0.014336875142906344,
+      "batches": 89,
+      "batch_order_sha256": "6e9d61e8455592ad5eb4b447bd104c6607b9ef225e51978113c74bcd1dd6dc4f",
+      "alpha": null
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.000332581123279596,
+      "val": 0.014388952984963137,
+      "batches": 89,
+      "batch_order_sha256": "0a8b4ab8314805c28926f6f811a844bc9eb0ecf91311f3d265e21bcf212bba11",
+      "alpha": null
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.00032191784457915744,
+      "val": 0.014110252530037448,
+      "batches": 89,
+      "batch_order_sha256": "b6ccb9783055477eb03f79ca086386084013900ae44a9dc766685f34c45ac8c7",
+      "alpha": null
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0003126808703782853,
+      "val": 0.014033242067258402,
+      "batches": 89,
+      "batch_order_sha256": "2da1831318fbeec2f08db585cc07158c49114825d6eda76f197aabbed8a75767",
+      "alpha": null
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.00030849146914375383,
+      "val": 0.01470158891647774,
+      "batches": 89,
+      "batch_order_sha256": "905d262c98935c71d95521d06677fa9bb4387b69ad7086d08e41b9a871aa4be9",
+      "alpha": null
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0003121849202604577,
+      "val": 0.013881268299424605,
+      "batches": 89,
+      "batch_order_sha256": "1a526c7bf2eccda606c645cbf02aaf55726cd79969748c45b2206c7c4497dacf",
+      "alpha": null
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.00029410526654787694,
+      "val": 0.013252988958579194,
+      "batches": 89,
+      "batch_order_sha256": "be47f27ee165cbadea9bf86a85ce33c07c95a1f02deeec85fa80afc57b8c5320",
+      "alpha": null
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0002708023036647002,
+      "val": 0.013321252612362519,
+      "batches": 89,
+      "batch_order_sha256": "04f9d974a4ff7a4caddc5fa17d3c2ad294a67a56f665b82b0ee084665f3adc67",
+      "alpha": null
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.00027677236913619665,
+      "val": 0.014461695089389711,
+      "batches": 89,
+      "batch_order_sha256": "0e740b7dc03be05e45b4d415b2d7e37079f836349ade03ed9cd14238775745a5",
+      "alpha": null
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.00028309265277191495,
+      "val": 0.012812247131191095,
+      "batches": 89,
+      "batch_order_sha256": "7411951230a7e166b656606aec6a30c2766eb725da822742ad972916fee8a7a8",
+      "alpha": null
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.0002728398961899279,
+      "val": 0.01333261957686824,
+      "batches": 89,
+      "batch_order_sha256": "e0f1c0faccc1c13484fb2261650265187056074b045dbc473cd928699647b4c0",
+      "alpha": null
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.00023480658151282604,
+      "val": 0.01248516420153888,
+      "batches": 89,
+      "batch_order_sha256": "d0215b251232a202bef6974fdb24a084d14505e33bc79ab266c62819c60d8531",
+      "alpha": null
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.00023195310414041487,
+      "val": 0.012196647594921879,
+      "batches": 89,
+      "batch_order_sha256": "0bfb686776a469f38491df80d9ccd1e793a089cddeb12497676f6fc422207d6f",
+      "alpha": null
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.00022898348654277643,
+      "val": 0.012095450182962373,
+      "batches": 89,
+      "batch_order_sha256": "7cf1830e3359b7306cd9162f74265ec12ba584b39bc0ac11c922f2d6fdd77902",
+      "alpha": null
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.00022967382735740184,
+      "val": 0.012536529956563926,
+      "batches": 89,
+      "batch_order_sha256": "e5b6a71f8b4a201d45e4d3551f8701d101d40a109faaa784add872e017018cb2",
+      "alpha": null
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.00023283372596207105,
+      "val": 0.012441005309585381,
+      "batches": 89,
+      "batch_order_sha256": "15491e8060c823a908a22db76109e5ca8bc454b875a166bb4dbb9b4c397737e4",
+      "alpha": null
+    }
+  ]
+}

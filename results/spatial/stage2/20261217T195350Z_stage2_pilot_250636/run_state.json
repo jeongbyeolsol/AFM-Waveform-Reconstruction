@@ -1,0 +1,38 @@
+{
+  "run_id": "20261217T195350Z_stage2_pilot_250636",
+  "mode": "pilot",
+  "status": "complete",
+  "config_sha256": "f95646cb0d99e46a6f483c14bbf886ff8b2b25e10ac6d52e2ffe5a177a2a5c31",
+  "base_config_sha256": "f95646cb0d99e46a6f483c14bbf886ff8b2b25e10ac6d52e2ffe5a177a2a5c31",
+  "code_sha256": "bed7dfbc4e34072377a74133f3039f4ec2d18131a9f1723296603d9932d0de17",
+  "identity": {
+    "parent": "<REPO>/results/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+    "parent_expected": {
+      "data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+      "plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95"
+    },
+    "extension": "<REPO>/results/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852",
+    "references": [
+      "SP-B0",
+      "SP-CONCAT-S4",
+      "SP-CONCAT-S16"
+    ]
+  },
+  "raw_dir": "<REPO>/runs/spatial/stage2/20261217T195350Z_stage2_pilot_250636",
+  "completed": [
+    "prepare",
+    "report"
+  ],
+  "arms_done": {
+    "MS-CONCAT-S4-S16": {
+      "train_seconds": 176.69428922693623
+    },
+    "MS-CONCAT-S16-EXT": {
+      "train_seconds": 168.4294600449648
+    }
+  },
+  "arms_failed": {},
+  "arms_progress": {},
+  "data_sha256": "6a7e8c90941f180639b98e73de2ba9d15d58148bc718d08f233366b46a7dbf00",
+  "plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8"
+}

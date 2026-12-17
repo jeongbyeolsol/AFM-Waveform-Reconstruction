@@ -1,0 +1,108 @@
+config:
+  seed: 42
+  data:
+    source: nhf
+    root: datasets/Polzmer_WMNMA
+    file: fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf
+    signal_id: fast_in_deflection_16bit
+    segments:
+    - scan_forward
+    - scan_backward
+    expected_unit: volt (V)
+    out_of_range: drop_position
+    read_slab_blocks: 4096
+    synthetic:
+      nx: 96
+      ny: 96
+      n: 160
+      seed: 0
+      sentinel_fraction: 0.002
+  geometry:
+    max_fb_offset_pitch: 2.0
+    max_axis_cross_ratio: 0.1
+    max_spread_ratio: 1.5
+    min_wrap_ratio: 10.0
+    outlier_tolerance: 0.25
+    max_outlier_fraction: 0.01
+  split:
+    block_size: 64
+    fractions:
+    - 0.7
+    - 0.15
+    - 0.15
+    buffer: 2
+    max_radius: 2
+    radii:
+    - 1
+    - 2
+  sampling:
+    center_seed: 42
+    random_seed: 4201
+    pilot:
+      train_groups: 1024
+      val_groups: 256
+    smoke:
+      train_groups: 32
+      val_groups: 16
+    random_min_chebyshev: 16
+    random_candidates_per_center: 256
+  masks:
+    pattern: nested_uniform
+    include_endpoints: true
+    budgets:
+    - 16
+    - 32
+    - 64
+    - 128
+    primary_budgets:
+    - 16
+    - 32
+    independent_diagnostic: false
+  similarity:
+    norm_threshold: 1.0e-12
+    descriptors:
+    - RAW
+    - RES
+    - POD3
+    - POD8
+    - POD16
+    res:
+      max_shift: 40
+      min_points: 6
+      tie_rtol: 1.0e-12
+      tie_atol: 1.0e-12
+    pod:
+      dims:
+      - 3
+      - 8
+      - 16
+      ridge_rel: 0.0001
+      max_condition: 100000000.0
+    phase_maps:
+    - angular
+    - linear
+    - power0.5
+    - power2
+    saturation:
+    - 0.99
+    - 0.999
+  probe:
+    ridge_lambda: 0.01
+    softmax_beta: 4.0
+    scale_floor: 1.0e-08
+    bootstrap:
+      seed: 42
+      draws: 2000
+      block_size: 64
+    heuristic_rel_gain: 0.01
+    valid_pair_gate: 0.95
+  analysis:
+    example_centers: 4
+    per_pair_export: true
+  run:
+    output: results/spatial/stage0
+    raw_output: runs/spatial
+cli_overrides: []
+mode: pilot
+source: nhf
+version: 0.1.0

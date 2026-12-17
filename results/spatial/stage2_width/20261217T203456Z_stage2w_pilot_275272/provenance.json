@@ -1,0 +1,90 @@
+{
+  "executable": "<CONDA_ROOT>/envs/microscopy/bin/python",
+  "environment": {
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "CONDA_PREFIX": "<CONDA_ROOT>/envs/microscopy",
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "version": "0.3.31.dev"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "version": "0.3.34.106.0"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 16,
+      "version": null
+    }
+  ],
+  "torch_interop_threads": 16,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "numpy": "2.5.3",
+  "torch": "2.14.0+rocm10.1.0",
+  "scipy": "1.18.1",
+  "h5py": "3.16.0",
+  "yaml": "6.0.5",
+  "torch_threads": 16,
+  "commit": "005197d72446086a269b365ff19584054e4d019a",
+  "branch": "main",
+  "dirty": true,
+  "dirty_files": [
+    "?? configs/spatial_stage2_width.yaml",
+    "?? experiments/spatial_stage2_width.py",
+    "?? results/spatial/STAGE2_WIDTH_NOTES.md",
+    "?? results/spatial/stage2_width/",
+    "?? scripts/run_spatial_stage2_width.sh",
+    "?? tests/test_spatial_stage2_width.py"
+  ],
+  "argv": [
+    "experiments/spatial_stage2_width.py",
+    "--config",
+    "<REPO>/runs/spatial/suites/20261217T203456Z_stage2w_pilot_275272/spatial_stage2_width.yaml",
+    "--mode",
+    "pilot",
+    "--run-id",
+    "20261217T203456Z_stage2w_pilot_275272",
+    "--stage",
+    "prepare"
+  ],
+  "cwd": "<REPO>",
+  "time": "2026-12-18T05:35:00+0900",
+  "code_sha256": "2e78598cea2cc890e9b1b2cf8b8abf29a4aa5e70032668e41073fc3ceed8f7ed",
+  "config_sha256": "53fe0287071c6273f57b694b88be1ef55cf464dd007c553854bf354bafccc995",
+  "identity": {
+    "parent": "<REPO>/results/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+    "parent_expected": {
+      "data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+      "plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95"
+    },
+    "extension": "<REPO>/results/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852",
+    "stage2": "<REPO>/results/spatial/stage2/20261217T195350Z_stage2_pilot_250636",
+    "references": [
+      {
+        "id": "SP-B0",
+        "run": "extension"
+      },
+      {
+        "id": "SP-CONCAT-S16",
+        "run": "extension"
+      },
+      {
+        "id": "MS-CONCAT-S4-S16",
+        "run": "stage2"
+      }
+    ],
+    "hidden": 256
+  }
+}

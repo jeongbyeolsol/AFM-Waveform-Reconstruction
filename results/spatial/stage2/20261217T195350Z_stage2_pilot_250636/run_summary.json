@@ -1,0 +1,51 @@
+{
+  "run_id": "20261217T195350Z_stage2_pilot_250636",
+  "mode": "pilot",
+  "version": "0.1.0",
+  "status": "complete",
+  "completed": [
+    "prepare",
+    "report"
+  ],
+  "arms_done": [
+    "MS-CONCAT-S16-EXT",
+    "MS-CONCAT-S4-S16"
+  ],
+  "arms_failed": {},
+  "all_invariants_pass": true,
+  "references": {
+    "note": "paired comparisons against reused references need a stored / re-inferred per-wave error; listed below",
+    "paired_available": [
+      "SP-B0@100",
+      "SP-B0@150",
+      "SP-B0@200",
+      "SP-B0@25",
+      "SP-B0@250",
+      "SP-B0@300",
+      "SP-B0@50",
+      "SP-CONCAT-S16@100",
+      "SP-CONCAT-S16@150",
+      "SP-CONCAT-S16@200",
+      "SP-CONCAT-S16@25",
+      "SP-CONCAT-S16@250",
+      "SP-CONCAT-S16@300",
+      "SP-CONCAT-S16@50",
+      "SP-CONCAT-S4@100",
+      "SP-CONCAT-S4@150",
+      "SP-CONCAT-S4@200",
+      "SP-CONCAT-S4@25",
+      "SP-CONCAT-S4@250",
+      "SP-CONCAT-S4@300",
+      "SP-CONCAT-S4@50"
+    ],
+    "paired_unavailable": []
+  },
+  "stage_seconds_this_invocation": {
+    "train": 482.9929000530028,
+    "report": 7.40936102699925
+  },
+  "total_seconds_this_invocation": 490.416939241004,
+  "peak_rss_mb": 1818.578125,
+  "no_test_evaluation": true,
+  "raw_dir": "<REPO>/runs/spatial/stage2/20261217T195350Z_stage2_pilot_250636"
+}

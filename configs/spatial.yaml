@@ -1,0 +1,69 @@
+# Spatial / SCSE Stage 0 (instruction.md, 2026-12-17). Independent of configs/progressive.yaml
+# (read-only reference). All values are fixed protocol choices of the instruction, not tuned optima.
+# Overrides: experiments/02_spatial_stage0.py --set key.sub=value (recorded in resolved_config.yaml).
+seed: 42
+
+data:
+  source: nhf                      # nhf | synthetic (synthetic = generated fixture NHF, pipeline test only)
+  root: datasets/Polzmer_WMNMA
+  file: fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf   # explored in-file data
+  signal_id: fast_in_deflection_16bit
+  segments: [scan_forward, scan_backward]
+  expected_unit: volt (V)
+  out_of_range: drop_position      # drop_position | error  (never clip; a dropped XY drops F and B)
+  read_slab_blocks: 4096           # max consecutive storage blocks per h5py read (sorted, deduplicated)
+  synthetic: {nx: 96, ny: 96, n: 160, seed: 0, sentinel_fraction: 0.002}   # used only when source: synthetic
+
+geometry:
+  max_fb_offset_pitch: 2.0         # required p99 F/B same-index XY offset (grid pitches)
+  max_axis_cross_ratio: 0.1        # |median cross-axis step| / median along-axis step
+  max_spread_ratio: 1.5            # p99 / median neighbour distance per axis
+  min_wrap_ratio: 10.0             # row wrap distance / pitch must exceed this (no wrap = not neighbours)
+  outlier_tolerance: 0.25          # |d - median| > tol * median counts as an outlier (reported)
+  max_outlier_fraction: 0.01       # geometry_ok requires fewer outliers than this per axis and segment
+
+split:
+  block_size: 64                   # spatial_block_labels of src/progressive/data.py (reused unchanged)
+  fractions: [0.7, 0.15, 0.15]
+  buffer: 2
+  max_radius: 2                    # common eligible pool: full 5x5 patch inside one split label
+  radii: [1, 2]                    # 3x3 and 5x5 contexts on the same centers
+
+sampling:
+  center_seed: 42                  # train/val group draw (without replacement, then canonical sort)
+  random_seed: 4201                # non-local random controls
+  pilot: {train_groups: 1024, val_groups: 256}
+  smoke: {train_groups: 32, val_groups: 16}
+  random_min_chebyshev: 16         # random control distance from the center (storage grid units)
+  random_candidates_per_center: 256
+
+masks:
+  pattern: nested_uniform          # existing exact rule (src/progressive/forward.py), include_endpoints
+  include_endpoints: true
+  budgets: [16, 32, 64, 128]
+  primary_budgets: [16, 32]
+  independent_diagnostic: false    # optional independent_uniform validation diagnostic (never selection)
+
+similarity:
+  norm_threshold: 1.0e-12          # float64, feature units
+  descriptors: [RAW, RES, POD3, POD8, POD16]
+  res: {max_shift: 40, min_points: 6, tie_rtol: 1.0e-12, tie_atol: 1.0e-12}
+  pod: {dims: [3, 8, 16], ridge_rel: 1.0e-4, max_condition: 1.0e+8}
+  phase_maps: [angular, linear, power0.5, power2]
+  saturation: [0.99, 0.999]
+
+probe:
+  ridge_lambda: 1.0e-2             # mean_rows ||F W - E||^2 + lambda ||W||_F^2 ; fixed (no sweep)
+  softmax_beta: 4.0                # w = softmax(beta * s); fixed (no sweep)
+  scale_floor: 1.0e-8
+  bootstrap: {seed: 42, draws: 2000, block_size: 64}
+  heuristic_rel_gain: 0.01         # 1 % exploratory heuristic, not a significance test
+  valid_pair_gate: 0.95            # descriptor valid-pair fraction gate (local R1, both primary K)
+
+analysis:
+  example_centers: 4               # fixed-seed representative examples (val split, distinct shift groups)
+  per_pair_export: true            # gzip per-pair rows to runs/spatial/<run_id>/ (ignored by git)
+
+run:
+  output: results/spatial/stage0
+  raw_output: runs/spatial         # large / per-pair artifacts (git-ignored)

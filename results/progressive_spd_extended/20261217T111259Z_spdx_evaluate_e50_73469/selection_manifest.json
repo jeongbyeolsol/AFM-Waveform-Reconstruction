@@ -1,0 +1,234 @@
+{
+  "locked_utc": "2026-12-17T11:13:02Z",
+  "source_content_sha256": "392306eaf7d37f2690b288aba6eae7ba749e0d724f42fbe6d42cfa066f2bcb1f",
+  "selection_rule": "each arm: best.pt = epoch with the lowest validation direct missing RMSE (normalized, mean over training K); test data never used",
+  "arms": {
+    "P0": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_P0",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_P0/checkpoints/best.pt",
+      "best_checkpoint_sha256": "0773a7ab970e6ff507154e9f5513158b688b65d1f589b80b27dec7bb67ceec71",
+      "best_epoch": 39,
+      "best_val_missing_rmse_norm": 0.009410251741421988,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "legacy",
+        "schedule": null,
+        "amplitude": null,
+        "alpha_fixed": null,
+        "alpha_init": null,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": null
+    },
+    "S0": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S0",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S0/checkpoints/best.pt",
+      "best_checkpoint_sha256": "feab7a2a544aa5ff78740279b32d12d6c9add5d0764be8d36b47c3fc624a6ac4",
+      "best_epoch": 46,
+      "best_val_missing_rmse_norm": 0.009337458480888645,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "positive_zero",
+        "schedule": "none",
+        "amplitude": null,
+        "alpha_fixed": null,
+        "alpha_init": null,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": null
+    },
+    "S1": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S1",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S1/checkpoints/best.pt",
+      "best_checkpoint_sha256": "00ed1f3232eb7aea1bc9390805bdac26de2db0f9127a599703d96548ef40cbdc",
+      "best_epoch": 43,
+      "best_val_missing_rmse_norm": 0.010451226873596063,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "negative_constant",
+        "schedule": "fixed",
+        "amplitude": 1.0,
+        "alpha_fixed": null,
+        "alpha_init": null,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": null
+    },
+    "S2": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S2",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S2/checkpoints/best.pt",
+      "best_checkpoint_sha256": "a2d50d0896fc83b497b4cc213ae6575f09afb0643c6936cb9a9f47c73c0e14f3",
+      "best_epoch": 46,
+      "best_val_missing_rmse_norm": 0.010300036876002413,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "negative_noise",
+        "schedule": "fixed",
+        "amplitude": 1.0,
+        "alpha_fixed": null,
+        "alpha_init": null,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": null
+    },
+    "S3": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S3",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_S3/checkpoints/best.pt",
+      "best_checkpoint_sha256": "83c7fe6e09299b942480e9c28b9deec593f44af8644d67577a668e66a47d043f",
+      "best_epoch": 48,
+      "best_val_missing_rmse_norm": 0.0103017967852147,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "negative_noise",
+        "schedule": "learned_power",
+        "amplitude": 1.0,
+        "alpha_fixed": null,
+        "alpha_init": 1.0,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": 1.418919324874878
+    },
+    "A01": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_A01",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_A01/checkpoints/best.pt",
+      "best_checkpoint_sha256": "5f8bb5a7d4660cb9bb9dd730622569388d88cc26405ff326d1fb367721605a57",
+      "best_epoch": 43,
+      "best_val_missing_rmse_norm": 0.009565057695396386,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "negative_noise",
+        "schedule": "fixed",
+        "amplitude": 0.1,
+        "alpha_fixed": null,
+        "alpha_init": null,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": null
+    },
+    "A025": {
+      "train_run": "results/progressive/20261217T105830Z_spdx_core_e50_65076_train_A025",
+      "best_checkpoint": "<REPO>/results/progressive/20261217T105830Z_spdx_core_e50_65076_train_A025/checkpoints/best.pt",
+      "best_checkpoint_sha256": "339fa698f8a777357a6b0be0616ef0d3abb455b95918e4b8ec4206b56ec1dd89",
+      "best_epoch": 46,
+      "best_val_missing_rmse_norm": 0.009342657531446781,
+      "epochs": 50,
+      "effective_config": {
+        "mode": "negative_noise",
+        "schedule": "fixed",
+        "amplitude": 0.25,
+        "alpha_fixed": null,
+        "alpha_init": null,
+        "schedule_lr": null,
+        "epochs": 50,
+        "lr": 0.001,
+        "batch_size": 64
+      },
+      "alpha_best_epoch": null
+    }
+  },
+  "validation_ranking": [
+    {
+      "rank": 1,
+      "arm": "S0",
+      "best_val_missing_rmse_norm": 0.009337458480888645,
+      "best_epoch": 46,
+      "rel_improvement_vs_P0": 0.0077355274368401915,
+      "comparator": "P0",
+      "rel_improvement_vs_comparator": 0.0077355274368401915,
+      "heuristic_ge_1pct_vs_comparator": false,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    },
+    {
+      "rank": 2,
+      "arm": "A025",
+      "best_val_missing_rmse_norm": 0.009342657531446781,
+      "best_epoch": 46,
+      "rel_improvement_vs_P0": 0.007183039501235714,
+      "comparator": "S2",
+      "rel_improvement_vs_comparator": 0.09294911815181811,
+      "heuristic_ge_1pct_vs_comparator": true,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    },
+    {
+      "rank": 3,
+      "arm": "P0",
+      "best_val_missing_rmse_norm": 0.009410251741421988,
+      "best_epoch": 39,
+      "rel_improvement_vs_P0": 0.0,
+      "comparator": null,
+      "rel_improvement_vs_comparator": null,
+      "heuristic_ge_1pct_vs_comparator": false,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    },
+    {
+      "rank": 4,
+      "arm": "A01",
+      "best_val_missing_rmse_norm": 0.009565057695396386,
+      "best_epoch": 43,
+      "rel_improvement_vs_P0": -0.016450777112898562,
+      "comparator": "S2",
+      "rel_improvement_vs_comparator": 0.07135694652884413,
+      "heuristic_ge_1pct_vs_comparator": true,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    },
+    {
+      "rank": 5,
+      "arm": "S2",
+      "best_val_missing_rmse_norm": 0.010300036876002413,
+      "best_epoch": 46,
+      "rel_improvement_vs_P0": -0.09455487047852024,
+      "comparator": "P0",
+      "rel_improvement_vs_comparator": -0.09455487047852024,
+      "heuristic_ge_1pct_vs_comparator": false,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    },
+    {
+      "rank": 6,
+      "arm": "S3",
+      "best_val_missing_rmse_norm": 0.0103017967852147,
+      "best_epoch": 48,
+      "rel_improvement_vs_P0": -0.09474189089632061,
+      "comparator": "P0",
+      "rel_improvement_vs_comparator": -0.09474189089632061,
+      "heuristic_ge_1pct_vs_comparator": false,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    },
+    {
+      "rank": 7,
+      "arm": "S1",
+      "best_val_missing_rmse_norm": 0.010451226873596063,
+      "best_epoch": 43,
+      "rel_improvement_vs_P0": -0.11062139045567901,
+      "comparator": "P0",
+      "rel_improvement_vs_comparator": -0.11062139045567901,
+      "heuristic_ge_1pct_vs_comparator": false,
+      "note": "validation (normalized units); 1 % is a pre-set exploratory heuristic, not significance"
+    }
+  ],
+  "progressive": {
+    "arms": [
+      "P0",
+      "S0"
+    ],
+    "rule": "P0 + the non-P0 arm with the lowest best validation score (validation only)"
+  },
+  "test_protocol": "direct (linear/pchip baselines), eval K + held-out K, nested + independent, draws 0/1/2"
+}

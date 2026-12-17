@@ -1,0 +1,17 @@
+suite_id=20261217T171808Z_stage1_pilot_187037
+mode=pilot
+stage=all
+resume=<REPO>/results/spatial/stage1/20261217T171345Z_stage1_pilot_185526
+gate=<REPO>/results/spatial/stage1/20261217T170558Z_stage1_smoke_180132
+arms=all
+skip_tests=1
+started_utc=2026-12-17T17:18:09Z
+git_commit=1d53a48548f6e88db0b98f22806489a71b45c8d3
+git_branch=main
+conda_env=microscopy
+source_content_sha256=f9d0b7035c1c82e580b0e6d991d41dbbf4807c0a9e857f56291852072239fcd2
+config_sha256=3f4dd825d9fbc8390c7bb4e4b67e4ba51c2c04e59427f65ad1bf0bdc4d9c154e
+worktree_dirty=no
+finished_utc=2026-12-17T17:29:40Z
+exit_code=0
+last_stage=done

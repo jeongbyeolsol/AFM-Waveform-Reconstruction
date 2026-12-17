@@ -1,0 +1,17 @@
+# Project metadata only. The code is run from the repository root as scripts
+# (`python experiments/...`, `bash scripts/...`); it is not installed as a package.
+[project]
+name = "afm-waveform-reconstruction"
+version = "0.1.0"
+description = "Sparse-sampling reconstruction of AFM WaveMode NMA waveforms (ML for Microscopy Hackathon 3, Challenge 1.14)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.3",
+    "scipy==1.18.1",
+    "h5py==3.16.0",
+    "PyYAML==6.0.5",
+    "matplotlib==3.11.2",
+    "tqdm==4.70.1",
+    "torch==2.14.0",
+]

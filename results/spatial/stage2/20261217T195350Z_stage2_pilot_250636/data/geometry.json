@@ -1,0 +1,222 @@
+{
+  "geometry": {
+    "arms": {
+      "MS-CONCAT-S4-S16": {
+        "n_offsets": 16,
+        "n_unique": 16,
+        "has_center": false,
+        "max_chebyshev": 16,
+        "first8_is_outer_ring": true,
+        "ok": true
+      },
+      "MS-CONCAT-S16-EXT": {
+        "n_offsets": 16,
+        "n_unique": 16,
+        "has_center": false,
+        "max_chebyshev": 16,
+        "first8_is_outer_ring": true,
+        "ok": true
+      }
+    },
+    "ext": {
+      "n": 8,
+      "all_on_outer_perimeter": true,
+      "distinct": true,
+      "disjoint_from_outer_ring": true,
+      "lexicographic": true,
+      "euclid": [
+        17.88854381999832
+      ],
+      "note": "denser sampling of the same Chebyshev-R square; not a larger stride, not a constant-Euclidean ring",
+      "ok": true
+    },
+    "common_first8": true,
+    "geometry_ok": true
+  },
+  "measured_distance_nm": {
+    "EXT": {
+      "scan_forward": {
+        "min": 706.1677382479711,
+        "p05": 712.9235356936921,
+        "median": 734.6687764428441,
+        "p95": 754.6473973453549,
+        "max": 766.2691895427356,
+        "slot_median": [
+          713.1919392639915,
+          713.1781583168861,
+          750.997130749726,
+          750.9686704129176,
+          751.0021289953308,
+          750.9873673379565,
+          713.1824693896654,
+          713.1840640092072
+        ]
+      },
+      "scan_backward": {
+        "min": 710.8587988605879,
+        "p05": 712.936207724656,
+        "median": 733.2645946069251,
+        "p95": 755.5685642815482,
+        "max": 765.7485836049002,
+        "slot_median": [
+          713.2099886948884,
+          713.222697014711,
+          751.0722443627881,
+          751.0135147654257,
+          751.0491389900797,
+          751.0452587288534,
+          713.2047519810977,
+          713.2095309651233
+        ]
+      }
+    },
+    "S16": {
+      "scan_forward": {
+        "min": 625.8214762242814,
+        "p05": 626.140870250912,
+        "median": 807.5154403719255,
+        "p95": 929.3206705200321,
+        "max": 939.0481804251621,
+        "slot_median": [
+          926.3520226274862,
+          626.2323609124971,
+          926.3168451934467,
+          682.6038472084101,
+          682.5823773221202,
+          926.3485354145719,
+          626.2243918968345,
+          926.3347115332228
+        ]
+      },
+      "scan_backward": {
+        "min": 625.8428823279818,
+        "p05": 626.1428056587262,
+        "median": 810.8959644351294,
+        "p95": 930.0716631014722,
+        "max": 938.5164987936238,
+        "slot_median": [
+          926.402905321615,
+          626.2292508787334,
+          926.3766806645538,
+          682.6763051626627,
+          682.6667710572992,
+          926.3734126853115,
+          626.2305456098268,
+          926.3949109750565
+        ]
+      }
+    },
+    "S4": {
+      "scan_forward": {
+        "min": 156.19778768151886,
+        "p05": 156.47280083436854,
+        "median": 202.59894659152081,
+        "p95": 232.41036140559135,
+        "max": 234.37741318952902,
+        "slot_median": [
+          231.5898991152398,
+          156.55728898791295,
+          231.58063488204598,
+          170.65361730923536,
+          170.6427152045252,
+          231.58887356814654,
+          156.5519070858773,
+          231.58625667517427
+        ]
+      },
+      "scan_backward": {
+        "min": 156.23660064306975,
+        "p05": 156.47344711810587,
+        "median": 202.73566444955406,
+        "p95": 232.54041411507367,
+        "max": 234.46716027474898,
+        "slot_median": [
+          231.59279600564568,
+          156.5603881392642,
+          231.601272925153,
+          170.66942604178385,
+          170.67782177061292,
+          231.59894399669514,
+          156.55386983774798,
+          231.60059588159467
+        ]
+      }
+    }
+  },
+  "nominal_pitch_nm": 39.13880515535105,
+  "nominal_note": "nominal distance = grid offset x pitch (axis) ; measured = in_position_x / y difference per segment; offsets are (row, col) storage-grid steps",
+  "input_positions": {
+    "per_arm": {
+      "MS-CONCAT-S4-S16": {
+        "label_purity": {
+          "train": true,
+          "val": true
+        },
+        "n_input_positions": {
+          "train": 16467,
+          "val": 3918
+        },
+        "kinds": [
+          "0:S16",
+          "1:S4"
+        ],
+        "same_split_center_overlap": {
+          "train": 141,
+          "val": 52
+        },
+        "train_val_intersection": 0,
+        "test_or_buffer_positions": 0,
+        "per_center_positions_distinct": true,
+        "ok": true,
+        "note": "same-split overlap (a context position that is also a center, or shared between centers) is allowed and counted; such rows are not independent samples"
+      },
+      "MS-CONCAT-S16-EXT": {
+        "label_purity": {
+          "train": true,
+          "val": true
+        },
+        "n_input_positions": {
+          "train": 16487,
+          "val": 4049
+        },
+        "kinds": [
+          "0:S16",
+          "1:EXT"
+        ],
+        "same_split_center_overlap": {
+          "train": 109,
+          "val": 36
+        },
+        "train_val_intersection": 0,
+        "test_or_buffer_positions": 0,
+        "per_center_positions_distinct": true,
+        "ok": true,
+        "note": "same-split overlap (a context position that is also a center, or shared between centers) is allowed and counted; such rows are not independent samples"
+      }
+    },
+    "all_kinds": {
+      "label_purity": {
+        "train": true,
+        "val": true
+      },
+      "n_input_positions": {
+        "train": 23654,
+        "val": 5565
+      },
+      "kinds": [
+        "EXT",
+        "S16",
+        "S4"
+      ],
+      "same_split_center_overlap": {
+        "train": 182,
+        "val": 62
+      },
+      "train_val_intersection": 0,
+      "test_or_buffer_positions": 0,
+      "per_center_positions_distinct": true,
+      "ok": true,
+      "note": "same-split overlap (a context position that is also a center, or shared between centers) is allowed and counted; such rows are not independent samples"
+    }
+  }
+}

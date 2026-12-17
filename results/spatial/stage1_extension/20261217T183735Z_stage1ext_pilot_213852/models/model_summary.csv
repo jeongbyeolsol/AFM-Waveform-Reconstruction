@@ -1,0 +1,5 @@
+arm,status,context,stride,hidden,input_dim,n_params,parent_n_params,init_equals_parent,epochs,updates,primary_checkpoint_sha256,device,train_seconds
+SP-B0,complete,none,NA,128,1836,428356,428356,True,300,9600,2a7ad7df3f4c223e01873b47c0525ad853e9690038d221a6a1f1cf0b69b95bd2,cuda,147.43839492104598
+SP-CONCAT-S1,complete,concat,1,128,6732,1055044,1055044,True,300,9600,3598e83ec162eb2863ba9795c7c0840ba75530b309e1ca095fa3986dd5f099cc,cuda,177.6514060979316
+SP-CONCAT-S4,complete,concat,4,128,6732,1055044,1055044,True,300,9600,b7fb020e3d133480fe0b71264c4be3e3cc7e4b78a3c728725113311ec0bd7293,cuda,193.73584498611308
+SP-CONCAT-S16,complete,concat,16,128,6732,1055044,1055044,True,300,9600,b5dbc41c284957ff1c21a4dbf4670d4ddabfd27ed80cbd3332c0157163b00213,cuda,181.9628852450187

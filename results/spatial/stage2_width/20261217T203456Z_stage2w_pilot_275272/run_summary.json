@@ -1,0 +1,15 @@
+{
+  "run_id": "20261217T203456Z_stage2w_pilot_275272",
+  "mode": "pilot",
+  "status": "complete",
+  "arms_done": [
+    "MS-W256",
+    "P-W256",
+    "S16-W256"
+  ],
+  "all_invariants_pass": true,
+  "total_seconds_this_invocation": 811.0446496420045,
+  "peak_rss_mb": 1807.0390625,
+  "no_test_evaluation": true,
+  "raw_dir": "<REPO>/runs/spatial/stage2_width/20261217T203456Z_stage2w_pilot_275272"
+}

@@ -1,0 +1,112 @@
+# Spatial Stage 2 width extension (Research Log 10-1): hidden 128 -> 256 only. Same parent data contract /
+# centers / normalization / masks / 300-epoch plan / lr / loss as Stage 2 and the epoch extension (checked; a
+# mismatch except model.hidden is a blocker). Width-128 results are reused (not retrained).
+# Overrides: --set key.sub=value (recorded); modes.<mode> is applied before --set.
+seed: 42
+
+width: {hidden: 256}                # must equal model.hidden (checked)
+
+parent:                             # Stage 1 parent: data contract (manifests, arrays, normalization, masks)
+  run_dir: results/spatial/stage1/20261217T171345Z_stage1_pilot_185526
+  expected:
+    data_sha256: ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a
+    plan_sha256: 6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95   # 100-epoch prefix digest
+  commit: 5799be4a4fef35b9cc9643c771ce26274263fac0                                   # recorded only
+  force_rebuild: false
+
+extension:                          # epoch-extension pilot (width 128): 300-epoch plan, SP-B0 / SP-CONCAT-S16
+  run_dir: results/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852
+  commit: 2583fc2312132a960bd466d20c71b8de9c0b8178
+
+stage2:                             # Stage 2 pilot (width 128): MS-CONCAT-S4-S16
+  run_dir: results/spatial/stage2/20261217T195350Z_stage2_pilot_250636
+  commit: 005197d72446086a269b365ff19584054e4d019a
+
+references:                         # width-128 arms reused via stored per-wave errors (+ checkpoint re-inference)
+  - {id: SP-B0, run: extension}
+  - {id: SP-CONCAT-S16, run: extension}
+  - {id: MS-CONCAT-S4-S16, run: stage2}
+
+arms:                               # slots: 8-slot parent stride rings in slot order; n_params checked (N = 612)
+  - {id: P-W256, slots: [], n_params: 1051204}
+  - {id: S16-W256, slots: [S16], n_params: 2304580}
+  - {id: MS-W256, slots: [S16, S4], n_params: 3557956}
+
+model:                              # = Stage 2 / extension except hidden (checked)
+  name: interpolation_residual
+  hidden: 256
+  depth: 3
+  cond: log_budget
+  cond_dim: 32
+  n_freq: 6
+  dropout: 0.0
+  interpolation_residual: {interpolation: linear, input_mode: xmp, zero_init: true}
+  input_encoding: {mode: legacy}
+
+forward:                            # = Stage 2 / extension (checked)
+  pattern: nested_uniform
+  schedule: explicit
+  budgets: [612, 306, 153, 128, 77, 64, 39, 32, 16]
+  k_min: 16
+  steps: 8
+  include_endpoints: true
+  priority_seed: 0
+  noise_std: 0.0
+  synthetic_budgets: [160, 128, 64, 32, 16]
+
+train:                              # = Stage 2 / extension (checked; epochs / milestones / primary checked in pilot)
+  plan_seed: 42
+  batch_size: 64
+  epochs: 300
+  save_epochs: [25, 50, 100, 150, 200, 250, 300]
+  primary_epoch: 300                # fixed in advance; never replaced by a best checkpoint
+  lr: 0.001
+  weight_decay: 0.0
+  grad_clip: 1.0
+  loss: full_mse
+  loss_after_dc: false
+  include_full_budget: false
+  max_batches_per_epoch: null
+  device: auto
+  cpu_threads: 1
+  deterministic: true
+  eval_batch: 1024
+  save_last_every_epoch: true
+
+eval:
+  budgets: [16, 32, 64, 128]
+  primary: [16, 32]
+  runtime_budget: 16
+
+bootstrap: {seed: 42, draws: 2000, block_size: 64}
+
+comparisons:                        # [arm, reference, question]; every milestone, primary and per K
+  - [P-W256, SP-B0, "1 width effect: center-only"]
+  - [S16-W256, SP-CONCAT-S16, "1 width effect: S16 context"]
+  - [MS-W256, MS-CONCAT-S4-S16, "1 width effect: S4 + S16 context"]
+  - [S16-W256, P-W256, "2 context effect at width 256"]
+  - [MS-W256, P-W256, "2 context effect at width 256"]
+  - [MS-W256, S16-W256, "3 multi-scale vs single-scale at width 256"]
+
+reference_check:
+  per_wave_rel_tol: 1.0e-6
+  metric_rel_tol: 1.0e-9
+
+curves: {windows: [10, 25, 50]}
+
+smoke:                              # used only in --mode smoke
+  train_groups: 64
+  val_groups: 32
+  seed: 42
+
+run:
+  output: results/spatial/stage2_width
+  raw_output: runs/spatial/stage2_width
+
+modes:
+  smoke:
+    train.epochs: 3
+    train.save_epochs: [1, 2, 3]
+    train.primary_epoch: 3
+    bootstrap.draws: 200
+  pilot: {}

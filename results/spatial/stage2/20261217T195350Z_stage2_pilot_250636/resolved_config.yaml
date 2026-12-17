@@ -1,0 +1,183 @@
+config:
+  seed: 42
+  parent:
+    run_dir: results/spatial/stage1/20261217T171345Z_stage1_pilot_185526
+    expected:
+      data_sha256: ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a
+      plan_sha256: 6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95
+    commit: 5799be4a4fef35b9cc9643c771ce26274263fac0
+    force_rebuild: false
+  extension:
+    run_dir: results/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852
+    commit: 2583fc2312132a960bd466d20c71b8de9c0b8178
+    references:
+    - SP-B0
+    - SP-CONCAT-S4
+    - SP-CONCAT-S16
+    historical:
+    - SP-CONCAT-S1
+  geometry:
+    outer_stride: 16
+    ext_offsets:
+    - - -16
+      - -8
+    - - -16
+      - 8
+    - - -8
+      - -16
+    - - -8
+      - 16
+    - - 8
+      - -16
+    - - 8
+      - 16
+    - - 16
+      - -8
+    - - 16
+      - 8
+  arms:
+  - id: MS-CONCAT-S4-S16
+    slots:
+    - S16
+    - S4
+  - id: MS-CONCAT-S16-EXT
+    slots:
+    - S16
+    - EXT
+  model:
+    name: interpolation_residual
+    hidden: 128
+    depth: 3
+    cond: log_budget
+    cond_dim: 32
+    n_freq: 6
+    dropout: 0.0
+    interpolation_residual:
+      interpolation: linear
+      input_mode: xmp
+      zero_init: true
+    input_encoding:
+      mode: legacy
+  forward:
+    pattern: nested_uniform
+    schedule: explicit
+    budgets:
+    - 612
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    k_min: 16
+    steps: 8
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+    synthetic_budgets:
+    - 160
+    - 128
+    - 64
+    - 32
+    - 16
+  train:
+    plan_seed: 42
+    batch_size: 64
+    epochs: 300
+    save_epochs:
+    - 25
+    - 50
+    - 100
+    - 150
+    - 200
+    - 250
+    - 300
+    primary_epoch: 300
+    lr: 0.001
+    weight_decay: 0.0
+    grad_clip: 1.0
+    loss: full_mse
+    loss_after_dc: false
+    include_full_budget: false
+    max_batches_per_epoch: null
+    device: auto
+    cpu_threads: 1
+    deterministic: true
+    eval_batch: 1024
+    save_last_every_epoch: true
+  eval:
+    budgets:
+    - 16
+    - 32
+    - 64
+    - 128
+    primary:
+    - 16
+    - 32
+    runtime_budget: 16
+  bootstrap:
+    seed: 42
+    draws: 2000
+    block_size: 64
+  comparisons:
+  - - MS-CONCAT-S4-S16
+    - MS-CONCAT-S16-EXT
+    - 1 multi-scale vs matched single-perimeter control (primary contrast)
+  - - MS-CONCAT-S4-S16
+    - SP-CONCAT-S16
+    - 2 incremental vs strongest single-scale
+  - - MS-CONCAT-S16-EXT
+    - SP-CONCAT-S16
+    - 2 incremental vs strongest single-scale
+  - - MS-CONCAT-S4-S16
+    - SP-CONCAT-S4
+    - 3 context / practical gain (not capacity-matched)
+  - - MS-CONCAT-S4-S16
+    - SP-B0
+    - 3 context / practical gain (not capacity-matched)
+  - - MS-CONCAT-S16-EXT
+    - SP-B0
+    - 4 secondary (not capacity-matched)
+  - - MS-CONCAT-S16-EXT
+    - SP-CONCAT-S4
+    - 4 secondary (not capacity-matched)
+  reference_check:
+    per_wave_rel_tol: 1.0e-06
+    metric_rel_tol: 1.0e-09
+  curves:
+    windows:
+    - 10
+    - 25
+    - 50
+  ablation:
+    enabled: true
+    arm: MS-CONCAT-S4-S16
+    zero_slot_groups:
+      zero_S16_slots_0_7:
+      - 0
+      - 8
+      zero_S4_slots_8_15:
+      - 8
+      - 16
+  smoke:
+    train_groups: 64
+    val_groups: 32
+    seed: 42
+  run:
+    output: results/spatial/stage2
+    raw_output: runs/spatial/stage2
+  modes:
+    smoke:
+      train.epochs: 3
+      train.save_epochs:
+      - 1
+      - 2
+      - 3
+      train.primary_epoch: 3
+      bootstrap.draws: 200
+    pilot: {}
+applied_overrides: []
+mode: pilot
+version: 0.1.0

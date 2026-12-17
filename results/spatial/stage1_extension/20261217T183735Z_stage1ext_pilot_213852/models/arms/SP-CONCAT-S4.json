@@ -1,0 +1,225 @@
+{
+  "arm": "SP-CONCAT-S4",
+  "context": "concat",
+  "source": "local",
+  "stride": 4,
+  "ctx_kind": "S4",
+  "hidden": 128,
+  "input_dim": 6732,
+  "n_params": 1055044,
+  "n_params_expected": 1055044,
+  "parent_n_params": 1055044,
+  "init_sha256": "4e9ac0cc4e655a36c4077a28f2685a1422b31864dd2f52d6253bd14fff2ee2d8",
+  "parent_init_sha256": "4e9ac0cc4e655a36c4077a28f2685a1422b31864dd2f52d6253bd14fff2ee2d8",
+  "base_init_sha256": "44d6cf618c5412a1bacd0bdfe2f8ae213bb1a9996d370608b2c2e6a56a1b5d37",
+  "base_init_equals_reference": true,
+  "ctx_proj_zero_init": true,
+  "epochs": 300,
+  "updates": 9600,
+  "plan_updates": 9600,
+  "plan_consumed_ok": true,
+  "consumed_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "resumed_from_epoch": null,
+  "milestones_done": [
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "milestones_expected": [
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "milestone_evals_done": [
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "checkpoints": {
+    "25": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_025.pt",
+      "sha256": "f47cb645e4d256c10d4caa353498d72280f8fc6af707d55b3595a888795f830b",
+      "weights_sha256": "add992c906e0eb9627d2342d432bc453073386e6c56f903b48ee011d6bb42cd4",
+      "optimizer_sha256": "465a177f2d9aa40b7c796a2a43076b5acf714f38aca9b68dea4136665f785720",
+      "updates": 800,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 800.0,
+        "step_max": 800.0,
+        "complete": true
+      }
+    },
+    "50": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_050.pt",
+      "sha256": "8723bfefd0207b59049f062dacc0535ec14e118afdcff614c3e047d500d3d7a2",
+      "weights_sha256": "c198da654388dd9075af99c48c5bacd89c397c8e916e448280f235253de5f6d8",
+      "optimizer_sha256": "9502ef1d9e376d263ed35de7fc420ca5aac508fadd229592da962ff22b3a645a",
+      "updates": 1600,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 1600.0,
+        "step_max": 1600.0,
+        "complete": true
+      }
+    },
+    "100": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_100.pt",
+      "sha256": "f020ac48a27c10029bb7384518eb11f94d8b6df196f0ac0dab35e2188c32bf3d",
+      "weights_sha256": "460491f8744a9162efd1c9245cbd52c8c6f47c246fbf755bbf7de5f763ef8a9f",
+      "optimizer_sha256": "54727d74fd5cca6d5a30d6126fc3f8fa1136a92d2a7e2c417e3d9b48246bc946",
+      "updates": 3200,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 3200.0,
+        "step_max": 3200.0,
+        "complete": true
+      }
+    },
+    "150": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_150.pt",
+      "sha256": "3e859e8c13ed20ff53d0dd3c3e4342d277247a6511ac8f0bfbba34f1d9e6d0c6",
+      "weights_sha256": "4bf663e04d350be2fe17de3bbda1ad154ff77c6d08b42a0c1fd0db39caa5e4fd",
+      "optimizer_sha256": "8bd4f076688f69f63761cede39c2f6bbe8dcf78558bf04cd2e475546304507fc",
+      "updates": 4800,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 4800.0,
+        "step_max": 4800.0,
+        "complete": true
+      }
+    },
+    "200": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_200.pt",
+      "sha256": "0494324e122037777dfb306589142b8ef8d4901063e46a73d89082aa34c09d89",
+      "weights_sha256": "8d1e4d27fda281101357eed27b2926274f8d2af30c7fd23054e131307285d921",
+      "optimizer_sha256": "b29367cebba28950dbe49f3676a6c6c0d5ac1d3217d59e31b6952383eadf3a9c",
+      "updates": 6400,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 6400.0,
+        "step_max": 6400.0,
+        "complete": true
+      }
+    },
+    "250": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_250.pt",
+      "sha256": "091cb77c7a36d9eb0be13d86b761869214126c5663aea8058e98cf0e19f3cc8a",
+      "weights_sha256": "3b084ef9dcf734bfa7e1aaba47090135339a2e215ccd9c3c2c4e4ae9ffb495ee",
+      "optimizer_sha256": "71f3ffee132e276998c352d400d7212dfa2b2d54b605c5e6de55a830f7c6d7c0",
+      "updates": 8000,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 8000.0,
+        "step_max": 8000.0,
+        "complete": true
+      }
+    },
+    "300": {
+      "path": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/epoch_300.pt",
+      "sha256": "b7fb020e3d133480fe0b71264c4be3e3cc7e4b78a3c728725113311ec0bd7293",
+      "weights_sha256": "17988ddbd167aa215dbf660fb47c6a0869415c549b098dd143c87912d75247cb",
+      "optimizer_sha256": "e6d5bb66a7b2dd9b6b87c9329ff31725a03271f676074c6bd9554d5fc0d82c04",
+      "updates": 9600,
+      "optimizer": {
+        "n_param_tensors": 35,
+        "n_states": 35,
+        "state_keys": [
+          "exp_avg",
+          "exp_avg_sq",
+          "step"
+        ],
+        "step_min": 9600.0,
+        "step_max": 9600.0,
+        "complete": true
+      }
+    }
+  },
+  "checkpoints_complete": true,
+  "last_checkpoint": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852/arms/SP-CONCAT-S4/checkpoints/last.pt",
+  "device": "cuda",
+  "device_info": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1,
+    "torch": "2.14.0+rocm10.1.0",
+    "deterministic_algorithms": true
+  },
+  "parent_device": "AMD Radeon(TM) 780M Graphics",
+  "train_seconds": 193.73584498611308,
+  "peak_gpu_memory_bytes": 199416320,
+  "peak_rss_mb": 1797.5234375,
+  "loss_after_dc": false,
+  "sparse_only": {
+    "K": 16,
+    "rows": 8,
+    "prediction_unchanged": true,
+    "prediction_finite": true,
+    "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+  },
+  "runtime": {
+    "K": 16,
+    "rows": 512,
+    "seconds": 0.02584000500064576,
+    "waves_per_second": 19814.237651548625,
+    "nfe": 1,
+    "batch": 1024,
+    "device": "cuda",
+    "protocol": "1 warm-up batch, then one timed pass (includes host<->device copies and DC-free model calls)"
+  },
+  "observed_exact": true,
+  "metrics_finite": true
+}

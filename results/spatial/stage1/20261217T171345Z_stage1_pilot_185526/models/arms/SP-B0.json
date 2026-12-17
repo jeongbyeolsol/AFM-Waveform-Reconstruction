@@ -1,0 +1,93 @@
+{
+  "arm": "SP-B0",
+  "context": "none",
+  "source": "none",
+  "stride": null,
+  "ctx_kind": null,
+  "hidden": 128,
+  "input_dim": 1836,
+  "n_params": 428356,
+  "n_params_expected": 428356,
+  "match_target": null,
+  "init_sha256": "44d6cf618c5412a1bacd0bdfe2f8ae213bb1a9996d370608b2c2e6a56a1b5d37",
+  "base_init_sha256": "44d6cf618c5412a1bacd0bdfe2f8ae213bb1a9996d370608b2c2e6a56a1b5d37",
+  "base_init_equals_reference": true,
+  "ctx_proj_zero_init": true,
+  "alpha_zero_init": true,
+  "epochs": 100,
+  "updates": 3200,
+  "plan_updates": 3200,
+  "plan_consumed_ok": true,
+  "consumed_plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "milestones_done": [
+    25,
+    50,
+    100
+  ],
+  "milestones_expected": [
+    25,
+    50,
+    100
+  ],
+  "primary_checkpoint": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-B0/checkpoints/epoch_100.pt",
+  "primary_checkpoint_sha256": "3e9210860f47683ed1570afb29fa6da6d69ab3e1f488f061d9e7e283bde95bb0",
+  "primary_weights_sha256": "29b28a632f347227722cd6f68d54f035811b4228780367e7b0d389626c3754d5",
+  "checkpoints": {
+    "25": {
+      "path": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-B0/checkpoints/epoch_025.pt",
+      "sha256": "e50a77eb7f152cc7b9e7c9dc04d10ac3eaa712132e9883ab6480ecb3f72edc4a",
+      "weights_sha256": "f0dc021af943ab8f368249a8064adced798cb45cb657a23333b82681905703d9"
+    },
+    "50": {
+      "path": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-B0/checkpoints/epoch_050.pt",
+      "sha256": "75ebfee3c747f818cdb298bb6a5474d65300520ffe9397791aaae2c9243c3a42",
+      "weights_sha256": "069e72ed29a06dc2f29b202678bfa75bb1092df7bfbedb8eed358b0a3a78276c"
+    },
+    "100": {
+      "path": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-B0/checkpoints/epoch_100.pt",
+      "sha256": "3e9210860f47683ed1570afb29fa6da6d69ab3e1f488f061d9e7e283bde95bb0",
+      "weights_sha256": "29b28a632f347227722cd6f68d54f035811b4228780367e7b0d389626c3754d5"
+    }
+  },
+  "device": "cuda",
+  "device_info": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1,
+    "torch": "2.14.0+rocm10.1.0",
+    "deterministic_algorithms": true
+  },
+  "train_seconds": 45.89380661999894,
+  "wall_seconds": 45.90299628399953,
+  "peak_gpu_memory_bytes": 117123584,
+  "peak_rss_mb": 1521.8125,
+  "loss_after_dc": false,
+  "sparse_only": {
+    "K": 16,
+    "rows": 8,
+    "prediction_unchanged": true,
+    "prediction_finite": true,
+    "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+  },
+  "runtime": {
+    "K": 16,
+    "rows": 512,
+    "seconds": 0.012345928000286222,
+    "waves_per_second": 41471.16360861088,
+    "nfe": 1,
+    "batch": 1024,
+    "device": "cuda",
+    "protocol": "1 warm-up batch, then one timed pass (includes host<->device copies and DC-free model calls)"
+  },
+  "weights_valid": true,
+  "wmean_logits_updated": null,
+  "wmean_logits_note": null,
+  "observed_exact": true,
+  "metrics_finite": true
+}

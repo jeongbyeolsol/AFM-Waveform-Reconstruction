@@ -1,0 +1,67 @@
+{
+  "P0": {
+    "performed": true,
+    "reference": "results/progressive/20261217T081304Z_spd_pilot_11568_pilot_P0",
+    "epochs_compared": 5,
+    "decoder_init_equal": true,
+    "batch_order_equal": true,
+    "train_noise_equal": true,
+    "val_max_abs_diff": 0.0,
+    "val_bitwise_equal": true,
+    "alpha_max_abs_diff": null,
+    "tolerance": 1e-06,
+    "pass": true
+  },
+  "S0": {
+    "performed": true,
+    "reference": "results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S0",
+    "epochs_compared": 5,
+    "decoder_init_equal": true,
+    "batch_order_equal": true,
+    "train_noise_equal": true,
+    "val_max_abs_diff": 0.0,
+    "val_bitwise_equal": true,
+    "alpha_max_abs_diff": null,
+    "tolerance": 1e-06,
+    "pass": true
+  },
+  "S1": {
+    "performed": true,
+    "reference": "results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S1",
+    "epochs_compared": 5,
+    "decoder_init_equal": true,
+    "batch_order_equal": true,
+    "train_noise_equal": true,
+    "val_max_abs_diff": 0.0,
+    "val_bitwise_equal": true,
+    "alpha_max_abs_diff": null,
+    "tolerance": 1e-06,
+    "pass": true
+  },
+  "S2": {
+    "performed": true,
+    "reference": "results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S2",
+    "epochs_compared": 5,
+    "decoder_init_equal": true,
+    "batch_order_equal": true,
+    "train_noise_equal": true,
+    "val_max_abs_diff": 0.0,
+    "val_bitwise_equal": true,
+    "alpha_max_abs_diff": null,
+    "tolerance": 1e-06,
+    "pass": true
+  },
+  "S3": {
+    "performed": true,
+    "reference": "results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S3",
+    "epochs_compared": 5,
+    "decoder_init_equal": true,
+    "batch_order_equal": true,
+    "train_noise_equal": true,
+    "val_max_abs_diff": 0.0,
+    "val_bitwise_equal": true,
+    "alpha_max_abs_diff": 0.0,
+    "tolerance": 1e-06,
+    "pass": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "executable": "<CONDA_ROOT>/envs/microscopy/bin/python",
+  "environment": {
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "CONDA_PREFIX": "<CONDA_ROOT>/envs/microscopy",
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "version": "0.3.31.dev"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "version": "0.3.34.106.0"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 16,
+      "version": null
+    }
+  ],
+  "torch_interop_threads": 16,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "numpy": "2.5.3",
+  "torch": "2.14.0+rocm10.1.0",
+  "scipy": "1.18.1",
+  "h5py": "3.16.0",
+  "yaml": "6.0.5",
+  "torch_threads": 16,
+  "commit": "2c7401b5bd872d4752d923dfdfc0694e869e3bbc",
+  "branch": "main",
+  "dirty": true,
+  "dirty_files": [
+    "M experiments/spatial_stage1.py",
+    " M results/spatial/STAGE1_NOTES.md",
+    " M src/spatial/plots_stage1.py",
+    " M src/spatial/stage1_model.py",
+    " M tests/test_spatial_stage1.py",
+    "?? results/spatial/stage1/"
+  ],
+  "argv": [
+    "experiments/spatial_stage1.py",
+    "--config",
+    "<REPO>/runs/spatial/suites/20261217T171345Z_stage1_pilot_185526/spatial_stage1.yaml",
+    "--mode",
+    "pilot",
+    "--run-id",
+    "20261217T171345Z_stage1_pilot_185526",
+    "--stage",
+    "prepare"
+  ],
+  "cwd": "<REPO>",
+  "time": "2026-12-18T02:13:49+0900"
+}

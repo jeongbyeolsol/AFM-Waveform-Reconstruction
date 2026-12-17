@@ -1,0 +1,3 @@
+fold,predicted_positions,training_centers,removed_by_buffer,min_chebyshev_train_to_predicted,optimizer_updates
+0,21492,505,14,3,1500
+1,22252,494,11,3,1500

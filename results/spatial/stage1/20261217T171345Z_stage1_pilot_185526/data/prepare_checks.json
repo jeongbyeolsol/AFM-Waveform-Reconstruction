@@ -1,0 +1,20 @@
+{
+  "stage0_contract_ok": true,
+  "geometry_ok": true,
+  "fb_pairing_ok": true,
+  "unit_volt": true,
+  "label_map_matches": true,
+  "masks_match_stage0": true,
+  "nhf_metadata_matches_stage0": true,
+  "max_stride_eligible": true,
+  "stride_rings_exact": true,
+  "selection_targets_met": true,
+  "qc_inputs_valid": true,
+  "split_context_disjoint": true,
+  "random_controls_ok": true,
+  "eval_masks_equal_forward": true,
+  "masks_nested": true,
+  "norm_train_only": true,
+  "no_test_waveform_read": true,
+  "capacity_within_tolerance": true
+}

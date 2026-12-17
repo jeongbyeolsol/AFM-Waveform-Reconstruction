@@ -1,0 +1,7 @@
+source,arm,epochs,mismatching,first_mismatch
+extension,SP-B0,300,0,NA
+extension,SP-CONCAT-S16,300,0,NA
+extension,SP-CONCAT-S1,300,0,NA
+extension,SP-CONCAT-S4,300,0,NA
+stage2,MS-CONCAT-S16-EXT,300,0,NA
+stage2,MS-CONCAT-S4-S16,300,0,NA

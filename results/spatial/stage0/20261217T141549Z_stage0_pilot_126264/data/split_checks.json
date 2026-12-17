@@ -1,0 +1,86 @@
+{
+  "label_map_sha256": "e36d3a45c5e76f42647ad47b5bf6dee994c4ca79783b69a9326eb44ee3206c1f",
+  "centers_sha256": "89851db90ff622c9308d84e1aaa62b2f22795ae05fbeeb48362f97b29884f7ea",
+  "contexts_sha256": "8d836323ef38a253bfc780ab6a345bed246ff134cab965eb84a12dd585d16ef9",
+  "label_counts": {
+    "train": 178252,
+    "val": 36844,
+    "test": 33368,
+    "buffer": 13680
+  },
+  "eligible_radius": 2,
+  "erosion": "all (2R+1)^2 labels equal and >= 0",
+  "selection": {
+    "eligible_pool": {
+      "train": 168940,
+      "val": 32596,
+      "test": 29584
+    },
+    "selected": {
+      "train": 1024,
+      "val": 256
+    },
+    "rejected_qc": {
+      "train": {
+        "count": 0,
+        "blocks": [],
+        "reason": "invalid raw sample (out of signal_minmax / non-finite) in a patch position"
+      },
+      "val": {
+        "count": 0,
+        "blocks": [],
+        "reason": "invalid raw sample (out of signal_minmax / non-finite) in a patch position"
+      }
+    },
+    "targets": {
+      "train": 1024,
+      "val": 256
+    },
+    "shortfall": {
+      "train": 0,
+      "val": 0
+    },
+    "test_geometry_only": {
+      "n_eligible": 29584,
+      "sha256": "be6626e64719d66ce6a3adbc506a628e4a91889eb11847fae80aaae3fd48019a",
+      "note": "test centers are a geometry-only reservation; no test values are read"
+    }
+  },
+  "random": {
+    "seed": 4201,
+    "min_chebyshev": 16,
+    "candidates_per_center": 256,
+    "invalid_replaced": 0,
+    "relaxed_distance": 0
+  },
+  "context_checks": {
+    "n_positions": {
+      "train": 43744,
+      "val": 10674
+    },
+    "intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "label_purity": {
+      "train": true,
+      "val": true
+    },
+    "test_reserved_positions": 33368,
+    "split_context_disjoint": true,
+    "local_unique": true,
+    "random_unique": true,
+    "random_min_chebyshev": 16,
+    "random_not_local": true
+  },
+  "patch_membership_ok": true,
+  "random_controls_ok": true,
+  "counts": {
+    "train_groups": 1024,
+    "val_groups": 256,
+    "train_center_waves": 2048,
+    "val_center_waves": 512
+  },
+  "note": "Point-wise v0.x splits (5734/1228/1228) are a different subset; do not compare numbers directly."
+}

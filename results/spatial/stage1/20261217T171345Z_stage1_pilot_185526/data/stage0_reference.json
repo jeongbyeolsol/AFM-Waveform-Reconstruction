@@ -1,0 +1,70 @@
+{
+  "stage0_run": "20261217T141549Z_stage0_pilot_126264",
+  "stage0_commit": "7c392e773db249ff82edf7006ac6650499be14f1",
+  "stage0_dirty": true,
+  "stage0_hashes": {
+    "label_map_sha256": "e36d3a45c5e76f42647ad47b5bf6dee994c4ca79783b69a9326eb44ee3206c1f",
+    "centers_sha256": "89851db90ff622c9308d84e1aaa62b2f22795ae05fbeeb48362f97b29884f7ea",
+    "contexts_sha256": "8d836323ef38a253bfc780ab6a345bed246ff134cab965eb84a12dd585d16ef9",
+    "masks": {
+      "16": "9def2fe39a931a277e1b49cb786ebf0b20217aa39d692a4f72fc691972ff6811",
+      "32": "b4d2ad4ec73182ffa50bd338ef52aae5e6dc406d78a633797acd2af8f14578a7",
+      "64": "3bf12d4ddaa8baf3b52310c8d0685076acc64d32d48946fa709ea1c8dec3f7fb",
+      "128": "4c181a53c60488588ba682653ed6fd666168d498ccca33fa09ccd07bdc9cc647"
+    },
+    "stage0_preprocessing_sha256": "357ec01c6c111ecad37a58238645a292e5808493ee96bc1c000970f15a015ccc",
+    "pod_basis_sha256": "d271a4effe86247ef4e12b4dfda7b30444e7c96cfa9dadde4cb183f02577067a"
+  },
+  "stage0_contract_checks": {
+    "nhf_metadata_matches_stage0": true,
+    "unit_volt": true,
+    "geometry_ok": true,
+    "fb_pairing_ok": true,
+    "label_map_matches": true,
+    "centers_hash_matches": true,
+    "contexts_hash_matches": true,
+    "manifest_order_canonical": true,
+    "coordinates_consistent": true,
+    "patch_split_purity": true,
+    "split_context_disjoint": true,
+    "random_controls_ok": true,
+    "masks_match_stage0": true,
+    "normalization_artifact_consistent": true,
+    "pod_artifact_consistent": true,
+    "stage0_contract_ok": true
+  },
+  "nhf": "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf",
+  "source": "nhf",
+  "selection_sha256": "3a5d8b61e6355f3d2f938f1f48d8fa786d00eb86d9854af8833edc2a085830ec",
+  "arrays_sha256": {
+    "train": "130b84a7570228bd1af6cbd2f790158b3ac6715b5004ecd725590754b2f925d2",
+    "val": "194eaaff17f8c066c41dfae9e2c39ad93b06adc7b5c06a82f9a28a06f4b75ba6"
+  },
+  "data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "union_budget": 306,
+  "union_indices_sha256": "2f2e88a49b17d51a6abc32e4306a4b018442192dad1331b4eea830433f000345",
+  "reader": {
+    "requests": 1337,
+    "h5_reads": 55628,
+    "blocks_read": 37605,
+    "refused_requests": 0,
+    "blocks_cached": 37605,
+    "cache_bytes": 320995328,
+    "seconds": 0.14132636000431376
+  },
+  "strides": [
+    1,
+    4,
+    16
+  ],
+  "segments": [
+    "scan_forward",
+    "scan_backward"
+  ],
+  "counts": {
+    "train_groups": 1024,
+    "val_groups": 256,
+    "train_waves": 2048,
+    "val_waves": 512
+  }
+}

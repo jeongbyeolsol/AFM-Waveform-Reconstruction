@@ -1,0 +1,80 @@
+{
+  "kinds": {
+    "center_only": {
+      "train": {
+        "unique_xy": 1024,
+        "references": 1024
+      },
+      "val": {
+        "unique_xy": 256,
+        "references": 256
+      }
+    },
+    "S1": {
+      "train": {
+        "unique_xy": 8964,
+        "references": 9216,
+        "reuse_factor": 1.0281124497991967,
+        "context_positions_that_are_also_centers": 55,
+        "observed_samples_per_center_per_segment": "9K"
+      },
+      "val": {
+        "unique_xy": 2067,
+        "references": 2304,
+        "reuse_factor": 1.1146589259796806,
+        "context_positions_that_are_also_centers": 60,
+        "observed_samples_per_center_per_segment": "9K"
+      }
+    },
+    "S4": {
+      "train": {
+        "unique_xy": 8870,
+        "references": 9216,
+        "reuse_factor": 1.0390078917700112,
+        "context_positions_that_are_also_centers": 85,
+        "observed_samples_per_center_per_segment": "9K"
+      },
+      "val": {
+        "unique_xy": 2128,
+        "references": 2304,
+        "reuse_factor": 1.0827067669172932,
+        "context_positions_that_are_also_centers": 35,
+        "observed_samples_per_center_per_segment": "9K"
+      }
+    },
+    "S16": {
+      "train": {
+        "unique_xy": 8975,
+        "references": 9216,
+        "reuse_factor": 1.0268523676880223,
+        "context_positions_that_are_also_centers": 62,
+        "observed_samples_per_center_per_segment": "9K"
+      },
+      "val": {
+        "unique_xy": 2221,
+        "references": 2304,
+        "reuse_factor": 1.0373705538045925,
+        "context_positions_that_are_also_centers": 24,
+        "observed_samples_per_center_per_segment": "9K"
+      }
+    },
+    "RAND": {
+      "train": {
+        "unique_xy": 8990,
+        "references": 9216,
+        "reuse_factor": 1.025139043381535,
+        "context_positions_that_are_also_centers": 41,
+        "observed_samples_per_center_per_segment": "9K"
+      },
+      "val": {
+        "unique_xy": 2235,
+        "references": 2304,
+        "reuse_factor": 1.0308724832214766,
+        "context_positions_that_are_also_centers": 19,
+        "observed_samples_per_center_per_segment": "9K"
+      }
+    }
+  },
+  "note": "An isolated center measurement needs 9K observed samples per segment (center + 8 neighbours) versus K for the center-only P. When the whole map is already observed with the same K, the context reuses existing observations (no extra acquisition). No acquisition-speed claim is made.",
+  "segments": 2
+}

@@ -1,0 +1,152 @@
+config:
+  seed: 42
+  run:
+    output: results/progressive
+    tag: airp_A
+    progress: log
+    progress_interval: 30
+  data:
+    source: nhf
+    root: datasets/Polzmer_WMNMA
+    files:
+    - fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf
+    signal_id: fast_in_deflection_16bit
+    segments:
+    - scan_forward
+    - scan_backward
+    unit: V
+    max_waveforms: 8192
+    out_of_range: drop_position
+    split:
+      mode: spatial_block
+      block_size: 64
+      buffer: 2
+      fractions:
+      - 0.7
+      - 0.15
+      - 0.15
+      max_fb_offset_pitch: 2.0
+      files:
+        train: []
+        val: []
+        test: []
+    synthetic:
+      grid: 48
+      n: 612
+      seed: 0
+      block_size: 8
+      buffer: 1
+  forward:
+    pattern: nested_uniform
+    schedule: explicit
+    budgets:
+    - 612
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    k_min: 16
+    steps: 8
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+  model:
+    name: mlp
+    hidden: 128
+    depth: 3
+    cond: log_budget
+    cond_dim: 32
+    n_freq: 6
+    dropout: 0.0
+    interpolation_residual:
+      interpolation: linear
+      input_mode: xmp
+      zero_init: true
+    input_encoding:
+      mode: legacy
+  train:
+    batch_size: 64
+    epochs: 100
+    lr: 0.001
+    weight_decay: 0.0
+    grad_clip: 1.0
+    loss: full_mse
+    include_full_budget: false
+    exclude_budgets: []
+    val_budgets: null
+    val_max_waveforms: 2048
+    subset_seed: 42
+    state_mode: teacher_forced
+    rollout_prob: 0.25
+    rollout_steps: 1
+    rollout_warmup_epochs: 1
+    rollout_weight: 1.0
+    rollout_method: refresh
+    max_batches_per_epoch: null
+    device: auto
+    cpu_threads: 1
+    deterministic: true
+    smoke: false
+    save_epochs:
+    - 5
+    - 10
+    - 20
+    - 25
+    - 30
+    - 50
+    - 75
+    - 100
+    extra_val_criteria: []
+    schedule_lr: null
+  eval:
+    budgets:
+    - 16
+    - 32
+    - 64
+    - 128
+    heldout_budgets:
+    - 24
+    - 48
+    - 96
+    methods:
+    - linear
+    - pchip
+    - direct
+    - cold
+    - refresh
+    reverse_steps:
+    - 2
+    - 4
+    - all
+    extra_patterns:
+    - independent_uniform
+    batch_size: 512
+    max_test_waveforms: null
+    subset_seed: 42
+    subset_manifest: null
+    device: cpu
+    reverse_budgets: null
+    feature_max_shift: 40
+    diagnostic_max_waveforms: 256
+    plot_waveforms: 2
+    plot_budgets:
+    - 16
+    - 32
+    nearest_path_nfe: []
+    trajectory_metrics: false
+  smoke:
+    data.max_waveforms: 1024
+    train.epochs: 2
+    train.max_batches_per_epoch: 15
+    train.val_max_waveforms: 256
+    eval.max_test_waveforms: 128
+    eval.diagnostic_max_waveforms: 32
+    run.tag: smoke
+cli_overrides: []
+smoke_overrides_applied: []
+checkpoint: results/progressive/20261217T133830Z_airp_sweep_e100_110862_train_A/checkpoints/best_through_025.pt
+track_version: 0.2.0

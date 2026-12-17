@@ -1,0 +1,10 @@
+{
+  "center_ids": [
+    1046,
+    1136,
+    1190,
+    1220
+  ],
+  "rule": "seeded choice among val centers at prepare time (before training)",
+  "seed": 42
+}

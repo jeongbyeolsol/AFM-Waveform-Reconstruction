@@ -1,0 +1,137 @@
+config:
+  seed: 42
+  stage0:
+    run_dir: results/spatial/stage0/20261217T141549Z_stage0_pilot_126264
+  data:
+    read_slab_blocks: 4096
+    out_of_range: drop_position
+    subset: null
+    chunk_centers: 128
+  p_model:
+    name: interpolation_residual
+    hidden: 128
+    depth: 3
+    cond: log_budget
+    cond_dim: 32
+    n_freq: 6
+    dropout: 0.0
+    interpolation_residual:
+      interpolation: linear
+      input_mode: xmp
+      zero_init: true
+    input_encoding:
+      mode: legacy
+  p_forward:
+    pattern: nested_uniform
+    schedule: explicit
+    budgets:
+    - 612
+    - 306
+    - 153
+    - 128
+    - 77
+    - 64
+    - 39
+    - 32
+    - 16
+    k_min: 16
+    steps: 8
+    include_endpoints: true
+    priority_seed: 0
+    noise_std: 0.0
+    synthetic_budgets:
+    - 160
+    - 128
+    - 64
+    - 32
+    - 16
+  p_train:
+    batch_size: 64
+    epochs: 100
+    lr: 0.001
+    weight_decay: 0.0
+    grad_clip: 1.0
+    loss: full_mse
+    state_mode: teacher_forced
+    include_full_budget: false
+    exclude_budgets: []
+    save_epochs:
+    - 25
+    - 50
+    - 100
+    primary_epoch: 100
+    max_batches_per_epoch: null
+    device: auto
+    cpu_threads: 1
+    deterministic: true
+    infer_batch: 2048
+  oof:
+    folds: 2
+    fold_seed: 42
+    buffer: 2
+    model_seed: same
+  eval:
+    budgets:
+    - 16
+    - 32
+    - 64
+    - 128
+    primary:
+    - 16
+    - 32
+  similarity:
+    norm_threshold: 1.0e-12
+    saturation:
+    - 0.99
+    - 0.999
+    analysis_radii:
+    - 1
+    - 2
+    oracle_flat_range: 0.05
+  probe:
+    ridge_lambda: 0.01
+    softmax_beta: 4.0
+    scale_floor: 1.0e-08
+    radii:
+    - 1
+    descs_a:
+    - RAW
+    - RES
+    - POD8
+    - PRES
+    - LOORES
+    descs_b:
+    - RAW
+    - RES
+    - POD8
+    - PRES
+    - LOORES
+    beta_sweep: []
+    bootstrap:
+      seed: 42
+      draws: 2000
+      block_size: 64
+    heuristic_rel_gain: 0.01
+  oracle:
+    enabled: true
+  analysis:
+    example_centers: 4
+  run:
+    output: results/spatial/stage05
+    raw_output: runs/spatial/stage05
+  modes:
+    smoke:
+      data.subset:
+        train_groups: 48
+        val_groups: 24
+        seed: 42
+      p_train.epochs: 2
+      p_train.save_epochs:
+      - 1
+      - 2
+      p_train.primary_epoch: 2
+      probe.bootstrap.draws: 200
+    pilot: {}
+applied_overrides: []
+mode: pilot
+version: 0.1.0

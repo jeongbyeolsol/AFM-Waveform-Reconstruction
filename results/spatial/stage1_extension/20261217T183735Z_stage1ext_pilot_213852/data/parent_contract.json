@@ -1,0 +1,58 @@
+{
+  "parent_run": "20261217T171345Z_stage1_pilot_185526",
+  "parent_commit_recorded": "5799be4a4fef35b9cc9643c771ce26274263fac0",
+  "parent_provenance": "2c7401b5bd872d4752d923dfdfc0694e869e3bbc",
+  "parent_status": "complete",
+  "parent_data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "expected_data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "parent_plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "expected_plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "recomputed_prefix_digest": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "arrays_source": "parent_raw_cache (read-only)",
+  "arrays_dir": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+  "reader_stats": null,
+  "stage0_contract_checks": {
+    "nhf_metadata_matches_stage0": true,
+    "unit_volt": true,
+    "geometry_ok": true,
+    "fb_pairing_ok": true,
+    "label_map_matches": true,
+    "centers_hash_matches": true,
+    "contexts_hash_matches": true,
+    "manifest_order_canonical": true,
+    "coordinates_consistent": true,
+    "patch_split_purity": true,
+    "split_context_disjoint": true,
+    "random_controls_ok": true,
+    "masks_match_stage0": true,
+    "normalization_artifact_consistent": true,
+    "pod_artifact_consistent": true,
+    "stage0_contract_ok": true
+  },
+  "config_differences": {},
+  "parent_strides": [
+    1,
+    4,
+    16
+  ],
+  "normalization": {
+    "mean": 0.1370011388793652,
+    "std": 1.0828900789458937,
+    "recomputed_mean": 0.1370011388793652,
+    "recomputed_std": 1.0828900789458937,
+    "equal": true
+  },
+  "counts": {
+    "train_groups": 1024,
+    "val_groups": 256,
+    "train_waves": 2048,
+    "val_waves": 512
+  },
+  "used": {
+    "subset": false,
+    "train_groups": 1024,
+    "val_groups": 256,
+    "data_digest": "2a01b364fbea1f199c611189f28bdf017ec5ee0b20a494ead7049e3ba93d7bd0"
+  },
+  "note": "the data digest is the parent definition (P1.Prepared: selection, arrays, union indices, normalization); random contexts stay in the verified contract but are not model inputs"
+}

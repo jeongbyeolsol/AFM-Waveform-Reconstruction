@@ -1,0 +1,4 @@
+comparison,reason
+F05-S2,not evaluated: F05 (optional stage not run or not included in the manifest)
+F2-S2,not evaluated: F2 (optional stage not run or not included in the manifest)
+L10-S3,not evaluated: L10 (optional stage not run or not included in the manifest)

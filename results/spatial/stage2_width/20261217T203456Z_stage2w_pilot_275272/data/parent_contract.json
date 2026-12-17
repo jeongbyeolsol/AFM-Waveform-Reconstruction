@@ -1,0 +1,94 @@
+{
+  "parent_run": "20261217T171345Z_stage1_pilot_185526",
+  "extension_run": "20261217T183735Z_stage1ext_pilot_213852",
+  "stage2_run": "20261217T195350Z_stage2_pilot_250636",
+  "commits_recorded": {
+    "parent": "5799be4a4fef35b9cc9643c771ce26274263fac0",
+    "extension": "2583fc2312132a960bd466d20c71b8de9c0b8178",
+    "stage2": "005197d72446086a269b365ff19584054e4d019a"
+  },
+  "parent_data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "expected_data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+  "recomputed_prefix_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "full_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "extension_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "stage2_plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8",
+  "arrays_source": "parent_raw_cache (read-only)",
+  "config_differences": {},
+  "width": 256,
+  "reference_width": 128,
+  "normalization": {
+    "mean": 0.1370011388793652,
+    "std": 1.0828900789458937,
+    "equal": true
+  },
+  "used": {
+    "subset": false,
+    "train_groups": 1024,
+    "val_groups": 256,
+    "used_digest": "2a01b364fbea1f199c611189f28bdf017ec5ee0b20a494ead7049e3ba93d7bd0"
+  },
+  "combined_data_sha256": "1f2324541beabe0da4fba71adc01016491e068d17a86ce359b1eef7632d541df",
+  "identity": {
+    "parent": "<REPO>/results/spatial/stage1/20261217T171345Z_stage1_pilot_185526",
+    "parent_expected": {
+      "data_sha256": "ff42778b5fb4d3a6bdda5680a934940a46e37c5ca6b519f6561b1b60d581f59a",
+      "plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95"
+    },
+    "extension": "<REPO>/results/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852",
+    "stage2": "<REPO>/results/spatial/stage2/20261217T195350Z_stage2_pilot_250636",
+    "references": [
+      {
+        "id": "SP-B0",
+        "run": "extension"
+      },
+      {
+        "id": "SP-CONCAT-S16",
+        "run": "extension"
+      },
+      {
+        "id": "MS-CONCAT-S4-S16",
+        "run": "stage2"
+      }
+    ],
+    "hidden": 256
+  },
+  "input_positions": {
+    "label_purity": {
+      "train": true,
+      "val": true
+    },
+    "n_input_positions": {
+      "train": 16467,
+      "val": 3918
+    },
+    "kinds": [
+      "S16",
+      "S4"
+    ],
+    "same_split_center_overlap": {
+      "train": 141,
+      "val": 52
+    },
+    "train_val_intersection": 0,
+    "test_or_buffer_positions": 0,
+    "per_center_positions_distinct": true,
+    "ok": true,
+    "note": "same-split overlap (a context position that is also a center, or shared between centers) is allowed and counted; such rows are not independent samples"
+  },
+  "references": [
+    {
+      "id": "SP-B0",
+      "run": "extension"
+    },
+    {
+      "id": "SP-CONCAT-S16",
+      "run": "extension"
+    },
+    {
+      "id": "MS-CONCAT-S4-S16",
+      "run": "stage2"
+    }
+  ],
+  "note": "same parent arrays / centers / normalization / masks / plan as Stage 2; no new waveform read"
+}

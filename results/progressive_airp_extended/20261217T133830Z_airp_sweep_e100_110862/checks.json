@@ -1,0 +1,20 @@
+{
+  "historical_split_norm_mask_match": true,
+  "matched_AIR_initialization": true,
+  "matched_AIP_batch_order": true,
+  "R_warmup_batch_order_match": true,
+  "matched_updates": true,
+  "validation_checkpoint_lock_match": true,
+  "all_observed_errors_zero": true,
+  "interpolation_baselines_match": true,
+  "finite_missing_rmse": true,
+  "all_invariants_pass": true,
+  "epoch_caps": [
+    25,
+    50,
+    100
+  ],
+  "evaluation_runs": 12,
+  "scope": "single seed, exploratory in-file; same test file previously examined; train-only runner loads test values for metadata/plots but computes no test metrics before lock",
+  "cost_note": "R has additional gradient/no-grad forward work and shares batch RNG with rollout selection; matched optimizer updates, not compute or post-warmup R batch order; P has more parameters"
+}

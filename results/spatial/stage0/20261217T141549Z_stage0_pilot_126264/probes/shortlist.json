@@ -1,0 +1,145 @@
+{
+  "rule": "first = gated LOCAL_{descriptor}_R1 with lowest validation primary (mean K=16/32 pooled missing RMSE, V); second = lowest of a different descriptor family; R2 arms are reference only",
+  "gates": {
+    "RAW": {
+      "valid_fraction": {
+        "16": 1.0,
+        "32": 1.0
+      },
+      "valid_gate": true,
+      "pod_condition_gate": true,
+      "invariants": true,
+      "pass": true
+    },
+    "RES": {
+      "valid_fraction": {
+        "16": 1.0,
+        "32": 1.0
+      },
+      "valid_gate": true,
+      "pod_condition_gate": true,
+      "invariants": true,
+      "pass": true
+    },
+    "POD3": {
+      "valid_fraction": {
+        "16": 1.0,
+        "32": 1.0
+      },
+      "valid_gate": true,
+      "pod_condition_gate": true,
+      "invariants": true,
+      "pass": true
+    },
+    "POD8": {
+      "valid_fraction": {
+        "16": 1.0,
+        "32": 1.0
+      },
+      "valid_gate": true,
+      "pod_condition_gate": true,
+      "invariants": true,
+      "pass": true
+    },
+    "POD16": {
+      "valid_fraction": {
+        "16": 1.0,
+        "32": 1.0
+      },
+      "valid_gate": true,
+      "pod_condition_gate": true,
+      "invariants": true,
+      "pass": true
+    }
+  },
+  "candidates": [
+    {
+      "arm": "LOCAL_RAW_R1",
+      "descriptor": "RAW",
+      "primary_rmse_V": 0.019618402922293925,
+      "rel_gain_vs_LIN": 0.5304220976710298,
+      "rel_gain_vs_CENTER": 0.060850881087885986,
+      "rel_gain_vs_LOCAL_MEAN_R1": 2.7400312331498428e-05,
+      "rel_gain_vs_POD_RECON_8": 0.47370585887883115,
+      "rel_gain_vs_matched_random": 0.06385130224841443
+    },
+    {
+      "arm": "LOCAL_RES_R1",
+      "descriptor": "RES",
+      "primary_rmse_V": 0.01963440329120516,
+      "rel_gain_vs_LIN": 0.5300391195203829,
+      "rel_gain_vs_CENTER": 0.0600849302393499,
+      "rel_gain_vs_LOCAL_MEAN_R1": -0.0007881569254060336,
+      "rel_gain_vs_POD_RECON_8": 0.4732766241216945,
+      "rel_gain_vs_matched_random": 0.06260020437768901
+    },
+    {
+      "arm": "LOCAL_POD3_R1",
+      "descriptor": "POD3",
+      "primary_rmse_V": 0.019637203600960378,
+      "rel_gain_vs_LIN": 0.5299720924751165,
+      "rel_gain_vs_CENTER": 0.05995087710313329,
+      "rel_gain_vs_LOCAL_MEAN_R1": -0.0009308919399201193,
+      "rel_gain_vs_POD_RECON_8": 0.4732015014614385,
+      "rel_gain_vs_matched_random": 0.07220424537787644
+    },
+    {
+      "arm": "LOCAL_POD8_R1",
+      "descriptor": "POD8",
+      "primary_rmse_V": 0.019638334869008064,
+      "rel_gain_vs_LIN": 0.5299450149153931,
+      "rel_gain_vs_CENTER": 0.05989672236921096,
+      "rel_gain_vs_LOCAL_MEAN_R1": -0.0009885539756663028,
+      "rel_gain_vs_POD_RECON_8": 0.4731711534383149,
+      "rel_gain_vs_matched_random": 0.0711990481549493
+    },
+    {
+      "arm": "LOCAL_POD16_R1",
+      "descriptor": "POD16",
+      "primary_rmse_V": 0.019659415021224536,
+      "rel_gain_vs_LIN": 0.5294404491921896,
+      "rel_gain_vs_CENTER": 0.05888759810669847,
+      "rel_gain_vs_LOCAL_MEAN_R1": -0.0020630336209876187,
+      "rel_gain_vs_POD_RECON_8": 0.472605645601137,
+      "rel_gain_vs_matched_random": 0.06904440886129833
+    }
+  ],
+  "first": {
+    "arm": "LOCAL_RAW_R1",
+    "descriptor": "RAW",
+    "primary_rmse_V": 0.019618402922293925,
+    "rel_gain_vs_LIN": 0.5304220976710298,
+    "rel_gain_vs_CENTER": 0.060850881087885986,
+    "rel_gain_vs_LOCAL_MEAN_R1": 2.7400312331498428e-05,
+    "rel_gain_vs_POD_RECON_8": 0.47370585887883115,
+    "rel_gain_vs_matched_random": 0.06385130224841443
+  },
+  "second": {
+    "arm": "LOCAL_RES_R1",
+    "descriptor": "RES",
+    "primary_rmse_V": 0.01963440329120516,
+    "rel_gain_vs_LIN": 0.5300391195203829,
+    "rel_gain_vs_CENTER": 0.0600849302393499,
+    "rel_gain_vs_LOCAL_MEAN_R1": -0.0007881569254060336,
+    "rel_gain_vs_POD_RECON_8": 0.4732766241216945,
+    "rel_gain_vs_matched_random": 0.06260020437768901
+  },
+  "top_two_within_1pct": true,
+  "references": {
+    "LIN": 0.04177880352757729,
+    "PCHIP": 0.0432345908915045,
+    "CENTER": 0.020889550474177492,
+    "CENTER_DUP": 0.019755476998952158,
+    "LOCAL_MEAN_R1": 0.019618940487390893,
+    "RAND_MEAN_R1": 0.02095687282499131,
+    "POD_RECON_3": 0.04902322681301644,
+    "POD_RECON_8": 0.037276498804453106,
+    "POD_RECON_16": 0.04543662215493471
+  },
+  "decision_notes": [
+    "LOCAL_MEAN_R1 < CENTER and < RAND_MEAN_R1: preliminary evidence for spatial context (both >= 1 %: strong exploratory candidate)",
+    "LOCAL_RAW_R1 vs LOCAL_MEAN_R1: relative gain +0.00% -> similarity weighting not separated from uniform weighting (< 1 % heuristic)"
+  ],
+  "automatic_model_selection": false,
+  "note": "Exploratory heuristic (1 %), not a significance test; no complex / phase model is evaluated in Stage 0; the user decides the next step."
+}

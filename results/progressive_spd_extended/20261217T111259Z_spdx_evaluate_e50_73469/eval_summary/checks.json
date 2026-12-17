@@ -1,0 +1,36 @@
+{
+  "scope": "test evaluation of manifest checkpoints",
+  "manifest": "<REPO>/runs/progressive_spd_extended/20261217T111259Z_spdx_evaluate_e50_73469/selection_manifest.json",
+  "manifest_locked_utc": "2026-12-17T11:13:02Z",
+  "checkpoint_matches_manifest": {
+    "direct:P0": true,
+    "direct:S0": true,
+    "direct:S1": true,
+    "direct:S2": true,
+    "direct:S3": true,
+    "direct:A01": true,
+    "direct:A025": true,
+    "progressive:P0": true,
+    "progressive:S0": true
+  },
+  "checkpoints_ok": true,
+  "all_manifest_arms_evaluated": true,
+  "missing_arms": [],
+  "progressive_arms_match_manifest": true,
+  "split_hash_equal": true,
+  "test_subset_hash_equal": true,
+  "n_test_waveforms_equal": true,
+  "noise_arms": [
+    "S2",
+    "S3",
+    "A01",
+    "A025"
+  ],
+  "eval_noise_bank_matched": true,
+  "eval_draws_equal": true,
+  "deterministic_arms_single_draw": true,
+  "hard_dc_exact": true,
+  "metrics_finite": true,
+  "all_invariants_pass": true,
+  "note": "Exploratory in-file test (already inspected in earlier experiments); single training seed; noise-draw spread is not training-seed variance; paired CIs are F/B-group bootstraps without multiplicity correction or spatial-correlation adjustment."
+}

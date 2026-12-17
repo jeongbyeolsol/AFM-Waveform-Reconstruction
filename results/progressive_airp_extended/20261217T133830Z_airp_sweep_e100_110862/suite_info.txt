@@ -1,0 +1,9 @@
+suite_id=20261217T133830Z_airp_sweep_e100_110862
+started_utc=2026-12-17T13:38:30Z
+git_commit=b8dbe7cfd47ce463574ced5e36104e500ee38406
+source_content_sha256=a1a70f965eeef9082c17fa7a9083f29d7d7eb1ecda194909c4b9ec4ed6d2abed
+epochs=100
+mode=legacy_AIRP_milestone_sweep
+finished_utc=2026-12-17T13:59:59Z
+exit_code=0
+last_stage=done

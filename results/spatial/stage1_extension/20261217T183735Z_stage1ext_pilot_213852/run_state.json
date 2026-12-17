@@ -1,0 +1,31 @@
+{
+  "run_id": "20261217T183735Z_stage1ext_pilot_213852",
+  "mode": "pilot",
+  "status": "complete",
+  "config_sha256": "3421df760240ecb3aa28e5e13faa62cb5a4b219c014309b6293e59d0ac5cf3b0",
+  "base_config_sha256": "3421df760240ecb3aa28e5e13faa62cb5a4b219c014309b6293e59d0ac5cf3b0",
+  "code_sha256": "224f06b09b84ee811a3f25c7468bd17636335b0512ee28de43fe7d8971076b27",
+  "raw_dir": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852",
+  "completed": [
+    "prepare",
+    "report"
+  ],
+  "arms_done": {
+    "SP-B0": {
+      "train_seconds": 147.43839492104598
+    },
+    "SP-CONCAT-S1": {
+      "train_seconds": 177.6514060979316
+    },
+    "SP-CONCAT-S4": {
+      "train_seconds": 193.73584498611308
+    },
+    "SP-CONCAT-S16": {
+      "train_seconds": 181.9628852450187
+    }
+  },
+  "arms_failed": {},
+  "arms_progress": {},
+  "data_sha256": "2a01b364fbea1f199c611189f28bdf017ec5ee0b20a494ead7049e3ba93d7bd0",
+  "plan_sha256": "5fc81af0cd1f2451f3b162d9b62479ec99adade56f5db5efa695e1001d1dc0c8"
+}

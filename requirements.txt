@@ -1,0 +1,11 @@
+# Portable dependency list (direct imports of src/, experiments/, tests/, datasets/scripts/).
+# Versions are the ones used for every reported run (see lock/microscopy/ for the full frozen environment).
+# PyTorch: install the build that matches your hardware first (CPU, CUDA or ROCm), see README "Installation".
+numpy==2.5.3
+scipy==1.18.1
+h5py==3.16.0
+PyYAML==6.0.5
+matplotlib==3.11.2
+tqdm==4.70.1
+threadpoolctl==3.8.0   # optional: only used to record BLAS thread pools in provenance.json
+# torch==2.14.0        # reported runs: 2.14.0+rocm10.1.0 (AMD ROCm build); see README

@@ -1,0 +1,64 @@
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Raw datasets
+datasets/Polzmer_WMNMA
+
+# Compressed files
+*.zst
+*.zip
+*.tar
+*.tar.gz
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+
+# Experiment outputs
+runs/
+wandb/
+outputs/
+*.log
+
+# Build & packaging
+build/
+dist/
+*.egg-info/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+
+instruction.md
+
+# Large per-waveform experiment metrics
+results/**/per_waveform_metrics.csv
+
+# Local run logs and agent instructions (not published)
+logs/
+instruction*.md

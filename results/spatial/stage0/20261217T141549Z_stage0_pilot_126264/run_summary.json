@@ -1,0 +1,41 @@
+{
+  "run_id": "20261217T141549Z_stage0_pilot_126264",
+  "mode": "pilot",
+  "source": "nhf",
+  "version": "0.1.0",
+  "timings_seconds": {
+    "inspect": 1.7518046289987979,
+    "split_select_read": 5.299919286000659,
+    "masks_preprocessing": 1.8852160530004767,
+    "chunks": 13.173934949001705,
+    "analysis": 5.863507748999837,
+    "probes": 36.155246240999986,
+    "figures": 3.368010687001515
+  },
+  "peak_rss_mb_by_stage": {
+    "inspect": 793.37890625,
+    "split_select_read": 1218.64453125,
+    "masks_preprocessing": 1234.84375,
+    "chunks": 1891.53125,
+    "analysis": 1891.53125,
+    "probes": 2071.5390625,
+    "figures": 2071.5390625
+  },
+  "total_seconds": 69.38365869300105,
+  "reader": {
+    "requests": 1282,
+    "h5_reads": 60296,
+    "blocks_read": 54418,
+    "refused_requests": 0,
+    "cache_rows": 54418,
+    "cache_bytes": 466642256
+  },
+  "probe_coefficients": {
+    "path": "<REPO>/runs/spatial/20261217T141549Z_stage0_pilot_126264/probe_coefficients.npz",
+    "sha256": "c09e7fa35af792ec6f4a0e1e7c51afa403741e6df62fbba6f0b41a177b93e82a"
+  },
+  "raw_dir": "<REPO>/runs/spatial/20261217T141549Z_stage0_pilot_126264",
+  "all_invariants_pass": true,
+  "no_test_evaluation": true,
+  "neural_network_trained": false
+}

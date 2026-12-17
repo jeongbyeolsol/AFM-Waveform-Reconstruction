@@ -1,0 +1,14 @@
+suite_id=20261217T081304Z_spd_pilot_11568
+started_utc=2026-12-17T08:13:04Z
+git_commit=63b032b548f3d3186ab74d44b3ddbc5e75c4ba42
+git_branch=main
+conda_env=microscopy
+mode=pilot
+direct_only=0
+preflight=1
+arms=P0 S0 S1 S2 S3
+source_content_sha256=f0cf3337d01458bbca191be492fbf803a8039e75974a945009cac15fd2ab0b41
+worktree_dirty=no
+finished_utc=2026-12-17T08:23:50Z
+exit_code=0
+last_stage=complete

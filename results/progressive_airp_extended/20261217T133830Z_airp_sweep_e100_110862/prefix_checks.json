@@ -1,0 +1,30 @@
+{
+  "A": {
+    "exact_first5": true,
+    "max_abs_val_diff": 0.0
+  },
+  "I": {
+    "exact_first5": true,
+    "max_abs_val_diff": 0.0
+  },
+  "R": {
+    "exact_first5": true,
+    "max_abs_val_diff": 0.0
+  },
+  "P": {
+    "exact_first5": true,
+    "max_abs_val_diff": 0.0
+  },
+  "batch_rng": {
+    "A_I_P_all_epochs_match": true,
+    "R_epoch1_match": true,
+    "R_all_epochs_match": false,
+    "note": "Original rollout uses the same generator for batch order, budgets, and rollout selection. R may diverge after warmup; preserving historical implementation rather than changing RNG."
+  },
+  "P_vs_Log06_P0": {
+    "epochs_compared": 50,
+    "exact_shared_history": true,
+    "max_abs_val_diff": 0.0
+  },
+  "local_completed_50epoch_suites": []
+}

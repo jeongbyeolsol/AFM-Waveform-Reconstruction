@@ -1,0 +1,51 @@
+{
+  "geometry_ok": true,
+  "fb_pairing_ok": true,
+  "patch_membership_ok": true,
+  "split_context_disjoint": true,
+  "same_centers_all_arms": true,
+  "same_masks_all_positions": true,
+  "random_controls_ok": true,
+  "train_only_preprocessing": true,
+  "no_test_waveform_read": true,
+  "no_test_evaluation": true,
+  "sparse_input_only": true,
+  "hard_dc_exact": true,
+  "metrics_finite_for_valid_arms": true,
+  "masks_match_progressive_rule": true,
+  "counts_meet_targets": true,
+  "all_invariants_pass": true,
+  "descriptor_flags": {
+    "RAW": {
+      "unavailable": false,
+      "pod_unreliable_K": []
+    },
+    "RES": {
+      "unavailable": false,
+      "pod_unreliable_K": []
+    },
+    "POD3": {
+      "unavailable": false,
+      "pod_unreliable_K": []
+    },
+    "POD8": {
+      "unavailable": false,
+      "pod_unreliable_K": []
+    },
+    "POD16": {
+      "unavailable": false,
+      "pod_unreliable_K": []
+    }
+  },
+  "shortfall": {
+    "train": 0,
+    "val": 0
+  },
+  "notes": {
+    "same_masks_all_positions": "by construction: one SparseView.observe(x, mask) per K over [center, 24 local, 24 random]",
+    "diagnostics_are_not_failures": "negative data findings (low similarity, unstable RES, ill-conditioned POD) are reported, not failed",
+    "epochs": "no neural network: no epochs / optimizer updates"
+  },
+  "required_outputs_present": true,
+  "missing_outputs": []
+}

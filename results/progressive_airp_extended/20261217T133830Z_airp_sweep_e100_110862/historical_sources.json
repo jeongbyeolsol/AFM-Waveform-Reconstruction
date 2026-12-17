@@ -1,0 +1,18 @@
+{
+  "A": {
+    "path": "results/progressive/20261216-213737_pilot_A_20261216T123715Z_59788_nhf",
+    "config_sha256": "0263c9e0a73b8f9d7ec562a986154b0bf7e84a264c70c1889c2964e20bf93b36"
+  },
+  "I": {
+    "path": "results/progressive/20261216-213815_pilot_I_20261216T123715Z_59788_nhf",
+    "config_sha256": "651ad1d142658a7eedb408d94f32f7d1dd19b3da3f973d3ac7046e2c488d87c7"
+  },
+  "R": {
+    "path": "results/progressive/20261216-213850_pilot_R_20261216T123715Z_59788_nhf",
+    "config_sha256": "1d558f4ef60b2f2383a29c944e4a1ad6e4da996d8302100aa6cbcab5ea334b7a"
+  },
+  "P": {
+    "path": "results/progressive/20261216-213940_pilot_P_20261216T123715Z_59788_nhf",
+    "config_sha256": "754ed5e4fea852c07939d6cd3e0534ff028d32a91499c95add7417f87494761b"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "20261217T183735Z_stage1ext_pilot_213852",
+  "mode": "pilot",
+  "version": "0.1.0",
+  "status": "complete",
+  "completed": [
+    "prepare",
+    "report"
+  ],
+  "arms_done": [
+    "SP-B0",
+    "SP-CONCAT-S1",
+    "SP-CONCAT-S16",
+    "SP-CONCAT-S4"
+  ],
+  "arms_failed": {},
+  "all_invariants_pass": true,
+  "reproduction": {
+    "note": "informational (not part of all_invariants_pass): numeric reproduction of the parent run; plan / data / config / init identity are hard checks above",
+    "prefix_weights_exact": [
+      "SP-B0@25",
+      "SP-B0@50",
+      "SP-B0@100",
+      "SP-CONCAT-S1@25",
+      "SP-CONCAT-S1@50",
+      "SP-CONCAT-S1@100",
+      "SP-CONCAT-S4@25",
+      "SP-CONCAT-S4@50",
+      "SP-CONCAT-S4@100",
+      "SP-CONCAT-S16@25",
+      "SP-CONCAT-S16@50",
+      "SP-CONCAT-S16@100"
+    ],
+    "prefix_weights_differ": [],
+    "prefix_metrics_within_tolerance": true,
+    "prefix_metrics_max_rel_diff": 0.0,
+    "probe_exact": null
+  },
+  "stage_seconds_this_invocation": {
+    "prepare": 2.9279346849943977,
+    "train": 950.9759772760008,
+    "report": 3.074167025006318
+  },
+  "total_seconds_this_invocation": 957.0724592820043,
+  "peak_rss_mb": 1797.7421875,
+  "no_test_evaluation": true,
+  "raw_dir": "<REPO>/runs/spatial/stage1_extension/20261217T183735Z_stage1ext_pilot_213852"
+}

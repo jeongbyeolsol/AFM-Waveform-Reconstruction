@@ -1,0 +1,9 @@
+{
+  "mean": 0.13160930470556884,
+  "std": 1.0844571511756902,
+  "n_values": 1253376,
+  "source": "train",
+  "unit": "V",
+  "role": "Stage 0 common normalization (z features, Probe targets / sigma)",
+  "source_file": "20261217T141549Z_stage0_pilot_126264/data/normalization.json"
+}

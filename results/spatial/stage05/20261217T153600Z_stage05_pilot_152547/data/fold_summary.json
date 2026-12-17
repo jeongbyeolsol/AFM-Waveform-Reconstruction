@@ -1,0 +1,29 @@
+{
+  "rule": "seeded permutation of train split blocks, greedy assignment to the fold with fewer train centers so far (ties -> lower fold id)",
+  "seed": 42,
+  "n_folds": 2,
+  "block_size": 64,
+  "buffer": 2,
+  "centers_per_fold": [
+    505,
+    519
+  ],
+  "per_fold": [
+    {
+      "fold": 0,
+      "predicted_train_centers": 505,
+      "training_centers": 505,
+      "removed_by_buffer": 14,
+      "other_fold_centers": 519
+    },
+    {
+      "fold": 1,
+      "predicted_train_centers": 519,
+      "training_centers": 494,
+      "removed_by_buffer": 11,
+      "other_fold_centers": 505
+    }
+  ],
+  "fold_map_sha256": "f1d954e88a2700216b7cab9be058b5a6a3b547284c6d1ee6593a700ed774d5e3",
+  "note": "fold of a position = fold of its split block; F and B share the XY fold"
+}

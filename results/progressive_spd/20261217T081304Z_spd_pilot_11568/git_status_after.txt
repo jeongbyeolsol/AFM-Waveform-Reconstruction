@@ -1,0 +1,10 @@
+?? results/progressive/20261217T081304Z_spd_pilot_11568_pilot_P0/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S0/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S1/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S2/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S3/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_preflight_P0/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_preflight_S0/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_preflight_S1/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_preflight_S2/
+?? results/progressive/20261217T081304Z_spd_pilot_11568_preflight_S3/

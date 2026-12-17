@@ -1,0 +1,93 @@
+{
+  "arm": "SP-WMEAN-S16",
+  "context": "wmean",
+  "source": "local",
+  "stride": 16,
+  "ctx_kind": "S16",
+  "hidden": 128,
+  "input_dim": 2448,
+  "n_params": 506700,
+  "n_params_expected": 506700,
+  "match_target": null,
+  "init_sha256": "d36e1bf77912acd0f4106223693e795cabf32642aed264b49ecc33d72575a51b",
+  "base_init_sha256": "44d6cf618c5412a1bacd0bdfe2f8ae213bb1a9996d370608b2c2e6a56a1b5d37",
+  "base_init_equals_reference": true,
+  "ctx_proj_zero_init": true,
+  "alpha_zero_init": true,
+  "epochs": 100,
+  "updates": 3200,
+  "plan_updates": 3200,
+  "plan_consumed_ok": true,
+  "consumed_plan_sha256": "6f9b0375c2fd95307b6de3673fcd5fa3840b090806a9770c625511bb22ee8d95",
+  "milestones_done": [
+    25,
+    50,
+    100
+  ],
+  "milestones_expected": [
+    25,
+    50,
+    100
+  ],
+  "primary_checkpoint": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-WMEAN-S16/checkpoints/epoch_100.pt",
+  "primary_checkpoint_sha256": "02dede6664999148a568f6ceeb6a3547cd1868c68fd37c7afec194541e384c60",
+  "primary_weights_sha256": "4b147aea944070370cc10eacbb8ed497a67b10140f7c28ea9bcbae16b72a276e",
+  "checkpoints": {
+    "25": {
+      "path": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-WMEAN-S16/checkpoints/epoch_025.pt",
+      "sha256": "b525a27bd99926428715b3c6174fe05fe007f3b5bad683ec5772bd52d4e1b415",
+      "weights_sha256": "8028bd5a621b5076cc5c17d733e53002a74bb1c5fe12dc501c4fd88a8a3dd519"
+    },
+    "50": {
+      "path": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-WMEAN-S16/checkpoints/epoch_050.pt",
+      "sha256": "cfa6f71ca38b1b7b463d165b8b48dca968fcef7b7d5f317fac44e9de6083a02c",
+      "weights_sha256": "bbf4ae407bd78dadd1904637c53671ad909069e373e0178421699870773fa8a4"
+    },
+    "100": {
+      "path": "<REPO>/runs/spatial/stage1/20261217T171345Z_stage1_pilot_185526/arms/SP-WMEAN-S16/checkpoints/epoch_100.pt",
+      "sha256": "02dede6664999148a568f6ceeb6a3547cd1868c68fd37c7afec194541e384c60",
+      "weights_sha256": "4b147aea944070370cc10eacbb8ed497a67b10140f7c28ea9bcbae16b72a276e"
+    }
+  },
+  "device": "cuda",
+  "device_info": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1,
+    "torch": "2.14.0+rocm10.1.0",
+    "deterministic_algorithms": true
+  },
+  "train_seconds": 62.01373175700428,
+  "wall_seconds": 62.02285441300046,
+  "peak_gpu_memory_bytes": 190644736,
+  "peak_rss_mb": 1737.83984375,
+  "loss_after_dc": false,
+  "sparse_only": {
+    "K": 16,
+    "rows": 8,
+    "prediction_unchanged": true,
+    "prediction_finite": true,
+    "note": "unobserved center values and unobserved context values (at U \\ Omega_K) replaced by noise and one NaN column; observed values untouched"
+  },
+  "runtime": {
+    "K": 16,
+    "rows": 512,
+    "seconds": 0.0185624350051512,
+    "waves_per_second": 27582.58816033115,
+    "nfe": 1,
+    "batch": 1024,
+    "device": "cuda",
+    "protocol": "1 warm-up batch, then one timed pass (includes host<->device copies and DC-free model calls)"
+  },
+  "weights_valid": true,
+  "wmean_logits_updated": true,
+  "wmean_logits_note": null,
+  "observed_exact": true,
+  "metrics_finite": true
+}

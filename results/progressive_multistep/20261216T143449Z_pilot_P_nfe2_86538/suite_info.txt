@@ -1,0 +1,13 @@
+suite_id=20261216T143449Z_pilot_P_nfe2_86538
+started_utc=2026-12-16T14:34:49Z
+git_commit=8227f9e3380090e09e714e9dfe9b1f21076d1799
+git_branch=main
+conda_env=microscopy
+mode=pilot
+model=P
+nfe=2
+arms=P0 U-F U-M D-M
+source_content_sha256=01668b476d0aa75e290b93ca360c4a77ecd9d4b007a737a5a51a3d5cf2ee0941
+finished_utc=2026-12-16T14:45:36Z
+exit_code=0
+last_stage=complete

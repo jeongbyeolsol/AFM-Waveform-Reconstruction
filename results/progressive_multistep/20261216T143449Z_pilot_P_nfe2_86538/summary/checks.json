@@ -1,0 +1,24 @@
+{
+  "split_hash_equal": true,
+  "test_subset_hash_equal": true,
+  "validation_subset_hash_equal": true,
+  "init_param_hash_equal": true,
+  "batch_order_equal_every_epoch": true,
+  "unrolled_arms": [
+    "U-F",
+    "U-M",
+    "D-M"
+  ],
+  "unroll_paths_equal": true,
+  "unroll_settings_equal_except_supervision_detach": true,
+  "unroll_cost_equal": {
+    "optimizer_updates": true,
+    "unroll_rows_selected": true,
+    "unroll_rows_skipped_no_path": true,
+    "unroll_step_calls": true,
+    "unroll_step_rows": true,
+    "grad_forward_calls": true,
+    "grad_forward_rows": true
+  },
+  "note": "cost equality is expected between unrolled arms (same rows/paths); P0 has no trajectory calls. Single seed, 5 epochs: convergence and seed variance are NOT established."
+}

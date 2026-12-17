@@ -1,0 +1,17 @@
+suite_id=20261217T095932Z_spdx_evaluate_e25_51530
+stage=evaluate
+mode=pilot
+epochs=25
+base_suite=20261217T094732Z_spdx_core_e25_45125
+include=
+progressive=1
+started_utc=2026-12-17T09:59:32Z
+git_commit=b75455523aa5ecf2e8a4546b0b23cc1597822ddc
+git_branch=main
+conda_env=microscopy
+source_content_sha256=392306eaf7d37f2690b288aba6eae7ba749e0d724f42fbe6d42cfa066f2bcb1f
+config_sha256=296f37ec6ea5cdcc234bce36f391ddde354d11d8dec9958ae8771ac114dda3a8
+worktree_dirty=no
+finished_utc=2026-12-17T10:02:48Z
+exit_code=0
+last_stage=complete

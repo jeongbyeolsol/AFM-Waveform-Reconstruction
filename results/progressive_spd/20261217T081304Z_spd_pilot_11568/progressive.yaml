@@ -1,0 +1,132 @@
+# Progressive (Cold/Dirac-inspired) AFM waveform benchmark — track `progressive`, v0.2.
+# Every value here is an initial experimental setting (instructions.md §3), NOT a project
+# constant or instrument specification. Override from the CLI with --set key.sub=value.
+seed: 42
+
+run:
+  output: results/progressive      # each run -> results/progressive/<run_id>/ (never overwritten)
+  tag: bench
+  progress: auto                   # auto: live bars only on a terminal | log: plain timestamped PROGRESS lines for pipes/log files | true: live bars always | false
+  progress_interval: 30            # log mode: at most one PROGRESS line per bar every N seconds (+ a final line); display only
+
+data:
+  source: nhf                      # nhf | synthetic (synthetic = pipeline test only, not a result)
+  root: datasets/Polzmer_WMNMA
+  # Representative file = already explored in steps 07-09 -> results are exploratory / in-file.
+  files: [fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf]
+  signal_id: fast_in_deflection_16bit
+  segments: [scan_forward, scan_backward]
+  unit: V
+  max_waveforms: 8192              # total cap over splits; allocated by split fractions; F+B per position
+  out_of_range: drop_position      # drop_position | error   (never clip)
+  split:
+    mode: spatial_block            # spatial_block | file
+    block_size: 64                 # storage-grid positions per block side (512/64 -> 8x8 blocks)
+    buffer: 2                      # Chebyshev buffer (grid positions) removed around split borders
+    fractions: [0.7, 0.15, 0.15]   # train / val / test
+    max_fb_offset_pitch: 2.0       # required p99 F/B same-index XY offset (grid pitches)
+    files: {train: [], val: [], test: []}   # used only when mode: file (unexplored-file holdout)
+  synthetic: {grid: 48, n: 612, seed: 0, block_size: 8, buffer: 1}   # pipeline test only
+
+forward:
+  pattern: nested_uniform          # nested_uniform | nested_random | independent_uniform
+  schedule: explicit               # explicit | exponential | linear
+  budgets: [612, 306, 153, 128, 77, 64, 39, 32, 16]
+  k_min: 16
+  steps: 8                         # used by exponential / linear only
+  include_endpoints: true
+  priority_seed: 0                 # nested_random only
+  noise_std: 0.0                   # only 0.0 implemented (noiseless point removal)
+
+model:
+  name: mlp
+  hidden: 128
+  depth: 3
+  cond: log_budget                 # log_budget | linear_budget | none  (deterministic function of K)
+  cond_dim: 32
+  n_freq: 6
+  dropout: 0.0
+  # model-specific settings: used only when model.name selects that model
+  interpolation_residual:          # x_hat = DC(Interp(z_t, m_t) + R_theta(...)) (v0.2 option)
+    interpolation: linear          # linear | pchip (same interpolation in training and inference)
+    input_mode: xmp                # xmp: [z_t, m_t, p] | mp: [m_t, p]
+    zero_init: true                # zero output layer -> untrained model == interpolation baseline
+  # v0.4 option (SPD, src/progressive/spd.py): replaces ONLY the first residual-network channel of
+  # interpolation_residual/xmp by q = where(m, u(v), fill), u = (v - v_min)/(v_max - v_min) + delta.
+  # legacy = unchanged P0 path (omitted from checkpoint model cfg). Teacher forcing only.
+  input_encoding:
+    mode: legacy                   # legacy | positive_zero (S0) | negative_constant (S1: -g(t)) | negative_noise (S2/S3: -g(t)*eps)
+    schedule: fixed                # fixed: g = t | learned_power: g = t**alpha, alpha = a_min + (a_max - a_min)*sigmoid(rho)  (ignored by positive_zero)
+    alpha_min: 0.25                # learned_power only
+    alpha_max: 4.0
+    alpha_init: 1.0                # rho_init = logit((alpha_init - a_min)/(a_max - a_min))
+    voltage_min: -5.0              # declared calibration bounds (V); checked against the NHF calibration range
+    voltage_max: 5.0
+    delta: 0.0001                  # u offset: genuine samples map to [delta, 1 + delta]
+    mask_channel: explicit         # explicit (zero_placeholder = optional S5-S7, not implemented)
+    eps_floor: 0.000001            # negative_noise: eps = max(|N(0,1)|/sqrt(2/pi), eps_floor)
+
+train:
+  batch_size: 64
+  epochs: 5
+  lr: 0.001
+  weight_decay: 0.0
+  grad_clip: 1.0
+  loss: full_mse                   # full_mse | missing_mse | incremental (Dirac-inspired)
+  include_full_budget: false       # K=N is identity under hard DC
+  exclude_budgets: []              # schedule budgets to hold out from training (in addition to eval.heldout_budgets, which are off-schedule)
+  val_budgets: null                # null -> training budgets
+  val_max_waveforms: 2048          # whole F/B position groups (floor(cap/2) positions); null = all val
+  subset_seed: 42                  # seed of the validation group subset (independent of storage order)
+  state_mode: teacher_forced       # teacher_forced (v0.1 behaviour) | rollout (v0.2 option) | unrolled (v0.3 option)
+  rollout_prob: 0.25               # rollout only: per-row probability after warm-up
+  rollout_steps: 1                 # rollout only: reverse steps from K_obs along the training schedule
+  rollout_warmup_epochs: 1         # rollout only: epochs of pure teacher forcing first
+  rollout_weight: 1.0              # rollout only: loss = loss_tf + weight * loss_rollout
+  rollout_method: refresh          # rollout only: refresh | cold (same update rules as inference)
+  # v0.3 option: state_mode: unrolled = supervise the ACTUAL reverse trajectory (gradients through all steps)
+  unroll:
+    supervision: final             # final: e_L only (U-F) | multi: final_weight*e_L + (1-final_weight)*mean(e_<L) (U-M)
+    detach_between_steps: false    # true: next-step input detached (D-M, local gradients only)
+    reverse_method: refresh        # refresh | cold (same reverse_step + hard DC as inference)
+    nfe: 2                         # 2 -> [K_obs, next larger training K < N, N]; n -> n-1 nearest intermediates; all
+    prob: 0.25                     # per-row selection probability (separate generator: batch order == teacher_forced)
+    warmup_epochs: 1               # epochs of pure teacher forcing first
+    weight: 1.0                    # loss = loss_TF + weight * trajectory_loss
+    final_weight: 0.5              # multi only
+  extra_val_criteria: []           # [refresh2]: also select checkpoints/best_refresh2.pt by validation 2-NFE refresh missing RMSE
+  max_batches_per_epoch: null
+  device: auto                     # TRAINING device: auto | cpu | cuda (ROCm: 'cuda' = AMD GPU via HIP; auto tests a real kernel, falls back to CPU)
+  cpu_threads: 1                   # torch CPU threads; measured on this WSL/ROCm build: 1 thread ~80x faster than 16 for this MLP (null = torch default)
+  deterministic: true
+  smoke: true                      # true -> apply the `smoke:` overrides below (recorded in resolved config)
+
+eval:
+  budgets: [16, 32, 64, 128]
+  heldout_budgets: [24, 48, 96]    # not in the schedule -> never seen in training (budget generalization)
+  methods: [linear, pchip, direct, cold, refresh]
+  reverse_steps: [2, 4, all]       # NFE for cold/refresh; unrealizable values are skipped and recorded
+  nearest_path_nfe: []             # v0.3: e.g. [2] adds cold/refresh on the TRAINING path rule [K, next training K, N] (label near2)
+  extra_patterns: [independent_uniform]   # baselines + direct (flagged: checkpoint trained on forward.pattern)
+  batch_size: 512
+  max_test_waveforms: null         # whole F/B position groups (floor(cap/2) positions); null = all test
+  subset_seed: 42                  # seed of the evaluation group subset (separate from the split seed)
+  subset_manifest: null            # optional CSV (file, segment, block) from a previous run's data/subsets/test_eval.csv
+  device: cpu                      # EVALUATION device (recorded separately from the training device)
+  reverse_budgets: null            # evaluation-only reverse path budgets (null -> training schedule); training K_min/c(K) unchanged
+  feature_max_shift: 40            # 07 fit: core 40..571, non-circular integer shift, a >= 0
+  trajectory_metrics: false        # v0.3: per-step RMSE/MAE on (active & originally unobserved) positions -> eval/trajectory_metrics.csv
+  spd_noise_draws: [0, 1, 2]       # v0.4 negative_noise only: keyed eval eps banks, each reported separately (diagnostics use the first)
+  diagnostic_max_waveforms: 256    # exposure-bias diagnostic, groups drawn from the eval subset (uses x0: analysis only)
+  plot_waveforms: 2
+  plot_budgets: [16, 32]
+
+# Applied only when train.smoke is true. Dotted keys.
+smoke:
+  data.max_waveforms: 1024
+  train.epochs: 2
+  train.max_batches_per_epoch: 15
+  train.val_max_waveforms: 256
+  eval.max_test_waveforms: 128
+  eval.diagnostic_max_waveforms: 32
+  run.tag: smoke

@@ -1,0 +1,11 @@
+{
+  "mean": 0.1370011388793652,
+  "std": 1.0828900789458937,
+  "n_values": 1253376,
+  "source": "train",
+  "unit": "V",
+  "role": "Stage 1 train-only scalar normalization (common train centers, F + B, full-rate supervision); used for every arm and every position",
+  "n_waves": 2048,
+  "source_arrays_sha256": "130b84a7570228bd1af6cbd2f790158b3ac6715b5004ecd725590754b2f925d2",
+  "not_reused": "Stage 0 / 0.5 normalization is NOT reused (different center set)"
+}

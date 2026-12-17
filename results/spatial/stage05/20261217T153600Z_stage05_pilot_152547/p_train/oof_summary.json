@@ -1,0 +1,21 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "training_centers": 505,
+      "removed_buffer": 14,
+      "updates": 1500,
+      "seconds": 44.57652819199939
+    },
+    {
+      "fold": 1,
+      "training_centers": 494,
+      "removed_buffer": 11,
+      "updates": 1500,
+      "seconds": 49.38917540900002
+    }
+  ],
+  "full_updates": 3200,
+  "model_seed": 42,
+  "note": "same epochs as full P; fewer samples -> fewer optimizer updates (reported, not equalized)"
+}

@@ -1,0 +1,8 @@
+arm	kind	run_dir
+P0	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_P0
+S0	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_S0
+S1	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_S1
+S2	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_S2
+S3	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_S3
+A01	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_A01
+A025	train	results/progressive/20261217T094732Z_spdx_core_e25_45125_train_A025

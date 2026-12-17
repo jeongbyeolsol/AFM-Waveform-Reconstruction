@@ -1,0 +1,494 @@
+{
+  "run_dir": "<REPO>/results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S0",
+  "seconds": 51.320692194,
+  "train_device": {
+    "requested": "auto",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cuda",
+    "name": "AMD Radeon(TM) 780M Graphics",
+    "torch_cpu_threads": 1
+  },
+  "eval_device": {
+    "requested": "cpu",
+    "torch_hip": "7.16.26385",
+    "torch_cuda": null,
+    "HSA_OVERRIDE_GFX_VERSION": "11.0.3",
+    "CONDA_DEFAULT_ENV": "microscopy",
+    "note": "ROCm build: device name 'cuda' refers to the AMD GPU via HIP",
+    "device": "cpu"
+  },
+  "data_source": "nhf",
+  "smoke": false,
+  "counts": {
+    "train": {
+      "waveforms": 5734,
+      "positions": 2867
+    },
+    "val": {
+      "waveforms": 1228,
+      "positions": 614
+    },
+    "test": {
+      "waveforms": 1228,
+      "positions": 614
+    }
+  },
+  "split_hash": "90886218b85caa76c9534ee690c766c2a0cd7d71ceb34ef3f9770fd302a6ab95",
+  "subset_hashes": {
+    "test_eval": "d504757b9652c1e928f18e5dbaeb4dab62a37a46e51aeca01f2d9e6c548cff51",
+    "validation": "758894ed4b2bd80790c496209f7a157f7bf4fa5fabcbfe4d3fa2fef339cd0623",
+    "diagnostic": "a98211d8998b941b16ee2b7ec6232f98522ab9783880fc7a40760d9e53c542b4"
+  },
+  "subset_counts": {
+    "test_eval": {
+      "n_waveforms": 1228,
+      "segments": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      }
+    },
+    "validation": {
+      "n_waveforms": 1228,
+      "segments": {
+        "scan_forward": 614,
+        "scan_backward": 614
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 1228
+      }
+    },
+    "diagnostic": {
+      "n_waveforms": 256,
+      "segments": {
+        "scan_forward": 128,
+        "scan_backward": 128
+      },
+      "files": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08": 256
+      }
+    }
+  },
+  "forward_checks": {
+    "nested_uniform": {
+      "exact_k_binary_all_budgets": true,
+      "nested_over_all_K": true,
+      "claimed_nested": true,
+      "endpoints_kept_for_K_ge_2": true,
+      "full_rate_mask_all_ones": true,
+      "schedule_masks_nested": true
+    },
+    "independent_uniform": {
+      "exact_k_binary_all_budgets": true,
+      "nested_over_all_K": false,
+      "claimed_nested": false,
+      "endpoints_kept_for_K_ge_2": true,
+      "full_rate_mask_all_ones": true,
+      "schedule_masks_nested": false
+    }
+  },
+  "train": {
+    "history": [
+      {
+        "epoch": 1,
+        "batches": 89,
+        "train_loss": 0.0005561787935282533,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.018908105710274382,
+        "val_per_budget": {
+          "306": 0.010444673266869653,
+          "153": 0.009909932066553747,
+          "128": 0.010089638830411345,
+          "77": 0.011370529880225876,
+          "64": 0.012906478041607924,
+          "39": 0.02113352311754871,
+          "32": 0.028612265821179296,
+          "16": 0.046797804657798515
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 2.84859642299989,
+        "batch_order_sha256": "8d689f81a4c8bcf03bd333f6e5c4c05dfb93caed73de3930ace2d433e400e2b0",
+        "spd": {
+          "schedule": null,
+          "g_by_K": {
+            "612": 0.0,
+            "306": 0.0,
+            "153": 0.0,
+            "128": 0.0,
+            "77": 0.0,
+            "64": 0.0,
+            "39": 0.0,
+            "32": 0.0,
+            "16": 0.0
+          },
+          "fill_abs_val_bank_by_K": {},
+          "rho_grad": null,
+          "train_noise_sha256": null
+        }
+      },
+      {
+        "epoch": 2,
+        "batches": 89,
+        "train_loss": 0.00044365332208788334,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.017099427626023643,
+        "val_per_budget": {
+          "306": 0.00710764082369864,
+          "153": 0.007538833935501174,
+          "128": 0.007854338651627674,
+          "77": 0.009744049544761534,
+          "64": 0.011428800906719052,
+          "39": 0.020502426482091354,
+          "32": 0.027945221300299503,
+          "16": 0.04467410936349021
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.9416605869996602,
+        "batch_order_sha256": "b8ed6c98b26ff27db8c328d912d153b845e4c6e25cca5342d9133f9282427e5b",
+        "spd": {
+          "schedule": null,
+          "g_by_K": {
+            "612": 0.0,
+            "306": 0.0,
+            "153": 0.0,
+            "128": 0.0,
+            "77": 0.0,
+            "64": 0.0,
+            "39": 0.0,
+            "32": 0.0,
+            "16": 0.0
+          },
+          "fill_abs_val_bank_by_K": {},
+          "rho_grad": null,
+          "train_noise_sha256": null
+        }
+      },
+      {
+        "epoch": 3,
+        "batches": 89,
+        "train_loss": 0.000430416506440431,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.017023825204037675,
+        "val_per_budget": {
+          "306": 0.007354116770184472,
+          "153": 0.007587456821815047,
+          "128": 0.007801434501453574,
+          "77": 0.009412428150504944,
+          "64": 0.011281089538474474,
+          "39": 0.02045205730453021,
+          "32": 0.027979363994539153,
+          "16": 0.04432265455079953
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.7652550769998925,
+        "batch_order_sha256": "0ff55a1ed19468e6737bf659747313680dba79ef5124deec2eace456ecaf20f1",
+        "spd": {
+          "schedule": null,
+          "g_by_K": {
+            "612": 0.0,
+            "306": 0.0,
+            "153": 0.0,
+            "128": 0.0,
+            "77": 0.0,
+            "64": 0.0,
+            "39": 0.0,
+            "32": 0.0,
+            "16": 0.0
+          },
+          "fill_abs_val_bank_by_K": {},
+          "rho_grad": null,
+          "train_noise_sha256": null
+        }
+      },
+      {
+        "epoch": 4,
+        "batches": 89,
+        "train_loss": 0.00040132551600507803,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.016339504110219824,
+        "val_per_budget": {
+          "306": 0.005986200818604422,
+          "153": 0.007051386551136127,
+          "128": 0.007121729836446395,
+          "77": 0.00872741413250386,
+          "64": 0.010504996803985976,
+          "39": 0.019877846588128686,
+          "32": 0.027509010101500118,
+          "16": 0.04393744804945301
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.7321144610000374,
+        "batch_order_sha256": "89dd2cf79109fa72515013a2e009b0f2480e2e56e8542e9fd9255655bad3aed4",
+        "spd": {
+          "schedule": null,
+          "g_by_K": {
+            "612": 0.0,
+            "306": 0.0,
+            "153": 0.0,
+            "128": 0.0,
+            "77": 0.0,
+            "64": 0.0,
+            "39": 0.0,
+            "32": 0.0,
+            "16": 0.0
+          },
+          "fill_abs_val_bank_by_K": {},
+          "rho_grad": null,
+          "train_noise_sha256": null
+        }
+      },
+      {
+        "epoch": 5,
+        "batches": 89,
+        "train_loss": 0.0003864999832402329,
+        "rollout_loss": null,
+        "rollout_active": false,
+        "val_missing_rmse_norm": 0.015920322706079577,
+        "val_per_budget": {
+          "306": 0.006879659625485994,
+          "153": 0.0061031153552118704,
+          "128": 0.006005349531155484,
+          "77": 0.008013018139722014,
+          "64": 0.010010344876600387,
+          "39": 0.019702383527008625,
+          "32": 0.02746484272711863,
+          "16": 0.043183867866333624
+        },
+        "val_budgets_skipped_full_rate": [],
+        "epoch_seconds": 1.8201040829999329,
+        "batch_order_sha256": "650bc79077237fb6db89d1136f78df47dd372d814a0d2a03210ea48d394d9a23",
+        "spd": {
+          "schedule": null,
+          "g_by_K": {
+            "612": 0.0,
+            "306": 0.0,
+            "153": 0.0,
+            "128": 0.0,
+            "77": 0.0,
+            "64": 0.0,
+            "39": 0.0,
+            "32": 0.0,
+            "16": 0.0
+          },
+          "fill_abs_val_bank_by_K": {},
+          "rho_grad": null,
+          "train_noise_sha256": null
+        }
+      }
+    ],
+    "best_epoch": 5,
+    "best_val_score": 0.015920322706079577,
+    "train_budgets": [
+      306,
+      153,
+      128,
+      77,
+      64,
+      39,
+      32,
+      16
+    ],
+    "val_budgets": [
+      306,
+      153,
+      128,
+      77,
+      64,
+      39,
+      32,
+      16
+    ],
+    "val_criterion": "direct_missing_rmse (normalized, hard DC)",
+    "loss": "full_mse",
+    "state_mode": "teacher_forced",
+    "n_params": 428356,
+    "train_device": "cuda",
+    "cost": {
+      "grad_forward_calls": 445,
+      "grad_forward_rows": 28480,
+      "nograd_rollout_calls": 0,
+      "nograd_rollout_rows": 0,
+      "rollout_rows_selected": 0,
+      "rollout_rows_skipped_no_intermediate": 0,
+      "optimizer_updates": 445
+    },
+    "train_seconds": 10.432832399999825,
+    "best_checkpoint": "<REPO>/results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S0/checkpoints/best.pt",
+    "last_checkpoint": "<REPO>/results/progressive/20261217T081304Z_spd_pilot_11568_pilot_S0/checkpoints/last.pt",
+    "init_param_sha256": "9ae760fe96e1d70ea75d3770c491881a3346fe47578edb6dbe0781e352ae6719",
+    "init_decoder_sha256": "7faf00c7c58596f9652cc382149f5ea267fce472b7f02985f4ca37c9db372005",
+    "unroll": null,
+    "unroll_paths": null,
+    "extra_val_criteria": [],
+    "best_refresh2": null,
+    "spd": {
+      "encoding": {
+        "version": "spd-v1",
+        "mode": "positive_zero",
+        "voltage_min": -5.0,
+        "voltage_max": 5.0,
+        "delta": 0.0001,
+        "mask_channel": "explicit",
+        "schedule": "none"
+      },
+      "learnable": false,
+      "param_groups": [
+        {
+          "index": 0,
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "n_tensors": 34,
+          "contains_rho": false
+        }
+      ],
+      "schedule_init": null,
+      "train_noise_seed": null,
+      "val_eps_sha256": null,
+      "grad_clip_note": "rho is clipped jointly with all parameters (clip_grad_norm_ over model)",
+      "grad_stat_note": "rho gradient statistics are RAW (before clipping), one value per batch",
+      "alpha_by_epoch": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "alpha_best_epoch": null,
+      "alpha_last": null,
+      "train_noise_sha256_by_epoch": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "peak_memory_bytes": 129504256,
+    "peak_memory_note": "torch.cuda.max_memory_allocated on the training device (ROCm/HIP)",
+    "spd_schedule_loaded": null
+  },
+  "train_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "eval_reverse_budgets": [
+    612,
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "model": {
+    "cfg": {
+      "name": "interpolation_residual",
+      "hidden": 128,
+      "depth": 3,
+      "cond": "log_budget",
+      "cond_dim": 32,
+      "n_freq": 6,
+      "dropout": 0.0,
+      "input_encoding": {
+        "version": "spd-v1",
+        "mode": "positive_zero",
+        "voltage_min": -5.0,
+        "voltage_max": 5.0,
+        "delta": 0.0001,
+        "mask_channel": "explicit",
+        "schedule": "none"
+      },
+      "interpolation": "linear",
+      "input_mode": "xmp",
+      "zero_init": true
+    },
+    "input_spec": "interpolation_residual-v1+spd-v1: p=linear(x_t, m_t active); inputs=[q, m_t, p] (3N), q=where(m, u(mu+sigma*x_t), fill) mode=positive_zero schedule=none + Fourier(c(K)); x0_hat = p + r; zero_init=True",
+    "n_params": 428356
+  },
+  "encoding": {
+    "version": "spd-v1",
+    "mode": "positive_zero",
+    "voltage_min": -5.0,
+    "voltage_max": 5.0,
+    "delta": 0.0001,
+    "mask_channel": "explicit",
+    "schedule": "none",
+    "representation_version": "spd-v1",
+    "t_definition": "t(K) = log(N/K) / log(N/K_min) (== log_budget code c(K))",
+    "u_definition": "u = (v - v_min)/(v_max - v_min) + delta; v = mu + sigma*z (train-only norm)",
+    "first_feature": "q = where(m, u(v), fill)",
+    "pseudo_value_policy": "q-only floor max(u, delta) on m & ~m_obs"
+  },
+  "spd": {
+    "encoding": {
+      "version": "spd-v1",
+      "mode": "positive_zero",
+      "voltage_min": -5.0,
+      "voltage_max": 5.0,
+      "delta": 0.0001,
+      "mask_channel": "explicit",
+      "schedule": "none",
+      "representation_version": "spd-v1",
+      "t_definition": "t(K) = log(N/K) / log(N/K_min) (== log_budget code c(K))",
+      "u_definition": "u = (v - v_min)/(v_max - v_min) + delta; v = mu + sigma*z (train-only norm)",
+      "first_feature": "q = where(m, u(v), fill)",
+      "pseudo_value_policy": "q-only floor max(u, delta) on m & ~m_obs"
+    },
+    "bounds_check": {
+      "voltage_min": -5.0,
+      "voltage_max": 5.0,
+      "tolerance_V": 1e-06,
+      "source": "nhf",
+      "calibration": {
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf:scan_forward": {
+          "unit": "volt (V)",
+          "phys_lo": -5.0,
+          "phys_hi": 5.0
+        },
+        "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf:scan_backward": {
+          "unit": "volt (V)",
+          "phys_lo": -5.0,
+          "phys_hi": 5.0
+        }
+      },
+      "data_min_V": -1.5791802406311035,
+      "data_max_V": 1.9962157011032104
+    },
+    "schedule_effective": null,
+    "noise_draws": [
+      null
+    ],
+    "eval_noise_seed_base": null,
+    "rng_algorithm": "torch.Generator(device='cpu') (mt19937) + torch.randn float32",
+    "eval_bank_key": "sha256('spd-eps-v1|base|draw|file|segment|block')[:8] per test row",
+    "diagnostics_draw": null,
+    "eval_bank_sha256": {
+      "None": null
+    }
+  },
+  "n_summary_rows": 94,
+  "n_skipped": 18,
+  "n_exposure_rows": 46,
+  "n_trajectory_rows": 0,
+  "rerun_command": "git checkout <commit> && conda run -n microscopy python experiments/01_progressive_benchmark.py --config <REPO>/runs/progressive_spd/20261217T081304Z_spd_pilot_11568/progressive.yaml --set seed=42 --set data.source=nhf --set run.progress=log --set model.name=interpolation_residual --set model.interpolation_residual.interpolation=linear --set model.interpolation_residual.input_mode=xmp --set model.interpolation_residual.zero_init=true --set train.state_mode=teacher_forced --set train.loss=full_mse --set forward.pattern=nested_uniform --set eval.spd_noise_draws=[0,1,2] --no-smoke --set data.max_waveforms=8192 --set train.epochs=5 --set train.batch_size=64 --set train.lr=0.001 --set train.weight_decay=0.0 --set train.grad_clip=1.0 --set train.deterministic=true --set train.subset_seed=42 --set eval.subset_seed=42 --set eval.max_test_waveforms=null --set eval.budgets=[16,32,64,128] --set eval.heldout_budgets=[24,48,96] --set eval.extra_patterns=[independent_uniform] --set eval.methods=[linear,pchip,direct,cold,refresh] --set eval.reverse_steps=[2,4,all] --set eval.nearest_path_nfe=[2] --set model.input_encoding.mode=positive_zero --set run.tag=spd_S0 --run-id 20261217T081304Z_spd_pilot_11568_pilot_S0",
+  "comparability_note": "v0.2 evaluation subsets are seeded whole-position groups; numbers are not comparable with v0.1 runs that used test_idx[:cap]",
+  "evaluation_scope": "exploratory / in-file (spatial block split of an explored file)"
+}

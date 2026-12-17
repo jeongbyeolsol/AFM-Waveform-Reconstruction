@@ -1,0 +1,143 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "batches": 89,
+      "train_loss": 0.08095306628959233,
+      "rollout_loss": null,
+      "rollout_active": false,
+      "val_missing_rmse_norm": 0.11485267172485192,
+      "val_per_budget": {
+        "306": 0.11425356160025125,
+        "153": 0.11356487513047372,
+        "128": 0.11322124683507558,
+        "77": 0.11402969712924041,
+        "64": 0.11444725846318402,
+        "39": 0.1156603964687162,
+        "32": 0.11638336158719921,
+        "16": 0.11726097658467491
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 1.8093645600001764
+    },
+    {
+      "epoch": 2,
+      "batches": 89,
+      "train_loss": 0.01647213197658571,
+      "rollout_loss": 0.008454300154502808,
+      "rollout_active": true,
+      "val_missing_rmse_norm": 0.06482014133705419,
+      "val_per_budget": {
+        "306": 0.06917454533377314,
+        "153": 0.06460815078020997,
+        "128": 0.06299059001531031,
+        "77": 0.06357417708166765,
+        "64": 0.0629114669297986,
+        "39": 0.06370491388886801,
+        "32": 0.06380479095627237,
+        "16": 0.06779249571053352
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 4.7986101690003125
+    },
+    {
+      "epoch": 3,
+      "batches": 89,
+      "train_loss": 0.006066698303676388,
+      "rollout_loss": 0.00308693360061165,
+      "rollout_active": true,
+      "val_missing_rmse_norm": 0.04914197248466606,
+      "val_per_budget": {
+        "306": 0.050918336715586265,
+        "153": 0.04678273975127972,
+        "128": 0.04645703379202865,
+        "77": 0.04854179854215343,
+        "64": 0.047002606047591156,
+        "39": 0.04965248568418221,
+        "32": 0.050716008437748,
+        "16": 0.053064770906759054
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 4.560478618001071
+    },
+    {
+      "epoch": 4,
+      "batches": 89,
+      "train_loss": 0.003591834253558282,
+      "rollout_loss": 0.0018329252881322349,
+      "rollout_active": true,
+      "val_missing_rmse_norm": 0.04229525710784249,
+      "val_per_budget": {
+        "306": 0.04750771051228852,
+        "153": 0.041839750784923004,
+        "128": 0.04048005819781464,
+        "77": 0.03951548925017144,
+        "64": 0.039137738819887524,
+        "39": 0.04050121968397186,
+        "32": 0.04321693042079063,
+        "16": 0.046163159192892336
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 4.464492480999979
+    },
+    {
+      "epoch": 5,
+      "batches": 89,
+      "train_loss": 0.0032346099536614808,
+      "rollout_loss": 0.0016541090738970074,
+      "rollout_active": true,
+      "val_missing_rmse_norm": 0.039677189025350126,
+      "val_per_budget": {
+        "306": 0.04143627857324994,
+        "153": 0.03896161982265391,
+        "128": 0.03840226903291098,
+        "77": 0.038712339458271676,
+        "64": 0.03835379716342524,
+        "39": 0.03861298626852457,
+        "32": 0.03901306143088637,
+        "16": 0.043925160452878344
+      },
+      "val_budgets_skipped_full_rate": [],
+      "epoch_seconds": 4.675378751999233
+    }
+  ],
+  "best_epoch": 5,
+  "best_val_score": 0.039677189025350126,
+  "train_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "val_budgets": [
+    306,
+    153,
+    128,
+    77,
+    64,
+    39,
+    32,
+    16
+  ],
+  "val_criterion": "direct_missing_rmse (normalized, hard DC)",
+  "loss": "full_mse",
+  "state_mode": "rollout",
+  "n_params": 350020,
+  "train_device": "cuda",
+  "cost": {
+    "grad_forward_calls": 801,
+    "grad_forward_rows": 33442,
+    "nograd_rollout_calls": 2156,
+    "nograd_rollout_rows": 4962,
+    "rollout_rows_selected": 5684,
+    "rollout_rows_skipped_no_intermediate": 722,
+    "optimizer_updates": 445
+  },
+  "train_seconds": 20.55781621099959,
+  "best_checkpoint": "<REPO>/results/progressive/20261216-213850_pilot_R_20261216T123715Z_59788_nhf/checkpoints/best.pt",
+  "last_checkpoint": "<REPO>/results/progressive/20261216-213850_pilot_R_20261216T123715Z_59788_nhf/checkpoints/last.pt"
+}
